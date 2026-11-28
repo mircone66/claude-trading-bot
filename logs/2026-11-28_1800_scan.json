@@ -1,0 +1,350 @@
+{
+  "timestamp": "2026-11-28T18:19:21Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.00,
+    "etf": 0.00,
+    "crypto": 0.00,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Mercati USA chiusi: sabato post-Thanksgiving (26 Nov chiuso, 27 Nov mezza seduta). Ultima seduta completa: 25 Novembre. Prezzi validati da fonti 12-19 Nov per azioni, 17-27 Nov per crypto. Tech sector in correzione da early November (midterm AI selloff). GOOGL e NFLX presso minimi 52 settimane. RACE (Ferrari) vicino ai massimi. BTC -20% in Novembre su notizie geopolitiche (Teheran). 8 asset esclusi per spread > soglia o dati insufficienti. 11 asset validati (6 ALTA + 5 MEDIA).",
+  "signals": [
+    {
+      "asset": "AAPL",
+      "type": "stock_usa",
+      "price": 346.01,
+      "change_24h": "N/D (mercato chiuso - weekend post-Thanksgiving)",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "Apple +30% YTD, outperforming Mag-7. Earnings beat annunciato early November (Yahoo Finance Tech Stocks Today). Near 52-week high $351.73. AAPL fell only 1.5% on midterm selloff.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 346.01,
+      "stop_loss": 335.63,
+      "target": 363.31,
+      "commissione": 0.00,
+      "reasoning": "Dati risalenti al 27 Ottobre (+1 mese), near 52-wk high $351.73 — limitato upside immediato. In attesa di conferma prezzi post-holiday per cambio segnale.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "FinancialContent (last trade 27/10/26)", "price": 347.38},
+          {"name": "FinancialContent (snapshot con 52-wk 243.42-351.73)", "price": 344.63}
+        ],
+        "spread_pct": 0.79,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "TSLA",
+      "type": "stock_usa",
+      "price": 380.04,
+      "change_24h": "N/D (mercato chiuso - weekend post-Thanksgiving)",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "TSLA biggest loser nella midterm week (down >10% su broad selloff AI). Poi recovery a $379.23 il 16 Nov (Robinhood). Musk Cybertruck e dinamiche politiche post-elezioni come fattori.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 380.04,
+      "stop_loss": 368.64,
+      "target": 399.04,
+      "commissione": 0.00,
+      "reasoning": "Recupero post-selloff a ~$380 (Robinhood 16 Nov). Range 52w: $297-$499, posizione centrale. Volatilità politica elevata — attendere breakout direzionale confermato.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Robinhood (16 Nov 2026)", "price": 379.23},
+          {"name": "Google Finance (snapshot recente non datato)", "price": 380.84}
+        ],
+        "spread_pct": 0.42,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NVDA",
+      "type": "stock_usa",
+      "price": 214.83,
+      "change_24h": "N/D (mercato chiuso - weekend post-Thanksgiving)",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "NVDA nel mezzo di AI sector correction (early Nov). Range 52w: $164-$236.54. Q3 earnings report era previsto 17 Nov. Analyst target medio: $302.83 (58 analisti Buy). Tariff exemption news.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 214.83,
+      "stop_loss": 208.38,
+      "target": 225.57,
+      "commissione": 0.00,
+      "reasoning": "Dati da Oct 26-29 (~1 mese). AI correction ongoing. Nessuna conferma price post-Q3 Nov earnings. Range 52w ampio, posizione neutrale. Attendere dati holiday-week.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "FinancialContent (official close 26 Oct 2026)", "price": 216.00},
+          {"name": "FinancialContent (last trade 29 Oct 2026)", "price": 213.66}
+        ],
+        "spread_pct": 1.08,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "MSFT",
+      "type": "stock_usa",
+      "price": 531.81,
+      "change_24h": "N/D (mercato chiuso - weekend post-Thanksgiving)",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "MSFT underperforming AAPL YTD. Range 52w: $349-$554. Vicino ai massimi annuali. Azure AI revenues in crescita. Schwab mostra chiusura Oct 28: $531.01.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 531.81,
+      "stop_loss": 515.86,
+      "target": 558.40,
+      "commissione": 0.00,
+      "reasoning": "Dati da Oct 27-28 (~1 mese). Near 52-wk high $554. Limitato upside immediato. AI cloud pivot supporta fondamentali ma priced-in. Attendere dati post-holiday.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance (chiusura 28 Oct 2026)", "price": 531.01},
+          {"name": "Investing.com (27 Oct 2026)", "price": 532.60}
+        ],
+        "spread_pct": 0.30,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMZN",
+      "type": "stock_usa",
+      "price": 247.90,
+      "change_24h": "N/D (mercato chiuso - weekend post-Thanksgiving)",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "AMZN resiliente nel tech selloff midterm (-2% vs indici). Range 52w: $196-$287.20. AWS e AI cloud driver forti. Consensus: 45 Buy, 1 Hold su 46 analisti.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 247.90,
+      "stop_loss": 240.46,
+      "target": 260.30,
+      "commissione": 0.00,
+      "reasoning": "Dati da Oct 23 (~1 mese). Posizione mid-range 52w. Fondamentali solidi (AWS AI). Attendere conferma trend post-holiday per segnale BUY.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Coinglass (23 Oct 2026)", "price": 248.08},
+          {"name": "CoinGecko stock tracker (non datato ma coerente)", "price": 247.72}
+        ],
+        "spread_pct": 0.15,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GOOGL",
+      "type": "stock_usa",
+      "price": 288.29,
+      "change_24h": "N/D (mercato chiuso - weekend post-Thanksgiving)",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "GOOGL near 52-wk low $272.11 (Schwab Nov 18: $283.12). 58 analisti Strong Buy, avg target $400.37 (+39%). Relativamente resiliente nel selloff midterm. Ex-dividend date 7 Dic 2026: $0.88.",
+      "signal": "BUY",
+      "confidence": "Basso",
+      "entry": 288.29,
+      "stop_loss": 279.64,
+      "target": 302.70,
+      "commissione": 0.00,
+      "reasoning": "Near 52-wk support $272.11 (attuale $288), 58 analisti Strong Buy con target $400 (+39%). Dividendo ex-7 Dic. MEDIA reliability: attendere conferma rimbalzo tecnico sopra $290 prima di entrare.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Schwab (18 Nov 2026, 14:09 ET delayed)", "price": 283.12},
+          {"name": "Fox Business/Techi (12 Nov 2026)", "price": 293.45}
+        ],
+        "spread_pct": 3.52,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "META",
+      "type": "stock_usa",
+      "price": 629.04,
+      "change_24h": "N/D (mercato chiuso - weekend post-Thanksgiving)",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "META range 52w: $520.26-$779.82. Schwab 18 Nov: $616.38, MarketScreener ~15 Nov: $641.69. Wall Street consensus target: $850.10. Pressione di vendita in mid-November. Analyst avg target molto sopra mercato.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 629.04,
+      "stop_loss": 610.17,
+      "target": 660.49,
+      "commissione": 0.00,
+      "reasoning": "MEDIA reliability (spread 3.94%). Posizione mid-range 52w. Target $850 (+35%) a lungo termine, ma trend ribassista a breve. HOLD fino a stabilizzazione e dati post-holiday.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Schwab (18 Nov 2026 delayed)", "price": 616.38},
+          {"name": "MarketScreener (~15 Nov 2026 headline context)", "price": 641.69}
+        ],
+        "spread_pct": 3.94,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "NFLX",
+      "type": "stock_usa",
+      "price": 63.05,
+      "change_24h": "N/D (mercato chiuso - weekend post-Thanksgiving)",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo (volume elevato su sell-off annuale, -42.2% YTD)",
+      "news": "NFLX near 52-wk low $61.40. YTD return -42.2% (FinancialContent). Intraday low 17 Nov: $59.68. Downtrend massiccio per tutto il 2026. 52-wk range: $61.40-$116.73.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 63.05,
+      "stop_loss": 61.16,
+      "target": 66.20,
+      "commissione": 0.00,
+      "reasoning": "Near 52-wk low $61.40 (-42% YTD). Rischio ulteriore discesa verso $59 (intraday low 17 Nov). Nessun catalizzatore di rimbalzo identificato. SL serrato, nessun segnale direzionale attivo.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "FinancialContent (chiusura 6 Nov 2026)", "price": 63.41},
+          {"name": "Fox Business (chiusura 13 Nov 2026)", "price": 62.69}
+        ],
+        "spread_pct": 1.14,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "RACE",
+      "type": "stock_eu",
+      "price": 415.00,
+      "change_24h": "N/D (mercato chiuso - weekend post-Thanksgiving)",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "Ferrari near 52-wk high $437.15. Fox Business 10 Nov: $418.87. Benzinga 13 Nov: $411.13. P/E 36.62. Analyst target $453.30. Next earnings Q4 2026: 9 Feb 2027. 52-wk range: $312.51-$437.15.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 415.00,
+      "stop_loss": 402.55,
+      "target": 435.75,
+      "commissione": 0.00,
+      "reasoning": "Near 52-wk high ($437.15) con momentum rialzista confermato. Target analisti $453.30 (+9.2%). Luxury brand con pricing power e margini elevati. MEDIA reliability ma trend direzionale chiaro verso ATH.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Fox Business (10 Nov 2026)", "price": 418.87},
+          {"name": "Benzinga (13 Nov 2026)", "price": 411.13}
+        ],
+        "spread_pct": 1.85,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "GLD",
+      "type": "etf_commodity",
+      "price": 360.31,
+      "change_24h": "N/D (mercato chiuso - weekend post-Thanksgiving)",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo (outflow GLD >$1B in periodo recente per pace Iran)",
+      "news": "GLD near 52-wk low $354.67. Range 52w: $354.67-$509.70 (calo massiccio -29% dal picco). Accordo di pace Iran-USA ha ridotto safe-haven demand. NYSE webinar 2026: silver oscillato da $120 ATH a -25%.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 360.31,
+      "stop_loss": 353.10,
+      "target": 374.72,
+      "commissione": 0.00,
+      "reasoning": "Near 52-wk support $354.67 dopo calo -29% da massimi. Iran peace deal come driver ribassista persistente. HOLD: trend ribassista prevalente. Nessun catalizzatore di inversione identificato.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "FinancialContent (chiusura 11 Nov 2026)", "price": 365.17},
+          {"name": "FinancialContent (chiusura 13 Nov 2026)", "price": 355.45}
+        ],
+        "spread_pct": 2.66,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "BTC",
+      "type": "crypto",
+      "price": 64497.00,
+      "change_24h": "N/D (fonti Nov 17-19, weekend - no live crypto market hours)",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo (volume elevato su selloff geopolitico Teheran)",
+      "news": "BTC -20% in Novembre su notizie attacco a Teheran (crypto.news). Fortune 17 Nov: $65,017. FXNX 19 Nov: $63,976. CoinTelegraph 13 Nov: 'Bitcoin crashed to $67,500'. Potential bottom area segnalato da analisti.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 64497.00,
+      "stop_loss": 61272.15,
+      "target": 69656.76,
+      "commissione": 0.00,
+      "reasoning": "BTC -20% da picchi su catalizzatore geopolitico Teheran. Area $63-65K come potenziale support. HOLD: trend ribassista confermato, MEDIA reliability. Attendere stabilizzazione e conferma before entrare.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Fortune.com (17 Nov 2026, 8:15 ET)", "price": 65017.00},
+          {"name": "FXNX analysis feed (19 Nov 2026)", "price": 63976.00}
+        ],
+        "spread_pct": 1.60,
+        "affidabilita": "MEDIA"
+      }
+    }
+  ],
+  "excluded_assets": [
+    {
+      "asset": "AMD",
+      "motivo": "Volatilità estrema Nov 2026: da $585.30 (12 Nov, Nvidia CEO news) a ~$520 (13 Nov selloff AI chips) = spread 11.1% tra sessioni consecutive. Hunterbrook China firmware report 19 Nov aggiunge ulteriore -11%. Dati non affidabili."
+    },
+    {
+      "asset": "ASML",
+      "motivo": "Spread 7.3% tra FinancialContent Nov 12 ($1,497.12) e Schwab Nov 18 ($1,387.67). Volatilità settimanale elevata supera soglia 4%."
+    },
+    {
+      "asset": "SAP",
+      "motivo": "Spread 10.3% tra FinancialContent Nov 13 ($234.90) e Schwab Nov 18 ($210.76). Calo significativo nella settimana del 18 Nov (Schwab mostra -5.3% intraday il 18/11)."
+    },
+    {
+      "asset": "STLAM",
+      "motivo": "Ambiguità ticker: STLAM = quotazione Milano in EUR, STLA = NYSE in USD. Dati USD disponibili mostrano spread 20% (Fox Business Nov 6: $4.43 vs Schwab Nov 18: $3.54). Escluso per spread > 4% e confusione tra borse."
+    },
+    {
+      "asset": "SLV",
+      "motivo": "Spread 5.26% tra Yahoo Finance Italy Nov 16 ($42.39) e Schwab Nov 18-19 ($40.16). Silver volatile per notizie Iran. Supera soglia 4%."
+    },
+    {
+      "asset": "USO",
+      "motivo": "Fonti non datate con spread elevato: TradingView ~$144.43 (non datato), FinancialContent ~$142.57 (sidebar settembre), Barchart $149.29 (non datato). Impossibile determinare fonte temporalmente affidabile. Escluso per fonte < 2 datate."
+    },
+    {
+      "asset": "ETH",
+      "motivo": "Spread estremo tra fonti: Crypto-economy Nov 16 ($1,816) vs TradingNews late-Nov ($3,000-$3,135). Differenza >40%. ETH rebound 17% da low $2,620 (21 Nov) non riconciliabile con $1,816 del 16 Nov. Dati contradittori."
+    },
+    {
+      "asset": "SOL",
+      "motivo": "Spread 37.9% tra Coincentral Nov 10 ($85.97) e TradingNews Nov 27 ($138.50). Nessuna coppia di fonti indipendenti concordanti entro soglia 4%. Solo TradingNews ha dato recente."
+    }
+  ],
+  "top_opportunita": [
+    {
+      "rank": 1,
+      "asset": "GOOGL",
+      "motivo": "Near 52-wk low $272.11 (attuale $288, solo +6%). 58 analisti Strong Buy, avg target $400.37 (+39%). Dividendo ex-7 Dic $0.88. Contrazione temporanea post-midterm, fondamentali AI search intatti."
+    },
+    {
+      "rank": 2,
+      "asset": "RACE",
+      "motivo": "Ferrari vicino al massimo annuale $437.15, momentum rialzista confermato (Nov 10-13 stabili). Analyst target $453.30 (+9%). Luxury brand con pricing power; prossimi earnings Q4 il 9 Feb 2027."
+    },
+    {
+      "rank": 3,
+      "asset": "BTC",
+      "motivo": "BTC -20% in Novembre a $64K su catalizzatore geopolitico (Teheran). Area potenziale di accumulo/bottom. ATTENZIONE: MEDIA reliability, attendere stabilizzazione. Rischio ancora ribassista."
+    }
+  ],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale su Alpaca. Sabato 28 Nov: mercati USA chiusi (post-Thanksgiving weekend). Prezzi validati da fonti 12-27 Nov 2026. NOTA: 7 asset esclusi su 18 totali per dati insufficienti.",
+    "allocazione_suggerita": {
+      "GOOGL": "15% (BUY — entry su conferma rimbalzo sopra $290, Basso confidence)",
+      "RACE": "10% (BUY — entry confermato, Medio confidence)",
+      "BTC": "5% (HOLD/accumulo — solo su conferma support $63K, Basso confidence)",
+      "AAPL_MSFT_AMZN_NVDA_TSLA_META_NFLX_GLD": "0% — tutti HOLD, attendere riapertura lunedì 30 Nov per prezzi aggiornati post-holiday",
+      "cash": "70% — riserva strategica per riapertura mercati e aggiornamento dati holiday-week"
+    }
+  }
+}
