@@ -1,0 +1,528 @@
+{
+  "timestamp": "2026-11-29T12:00:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.00,
+    "etf": 0.00,
+    "crypto": 0.00,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Scansione domenica 29/11/2026 — prezzi basati sul close di venerdi 27/11/2026 (mercato USA chiuso giovedi per Thanksgiving). Settimana tecnologica migliore in 7 mesi: Nasdaq +6.7%, S&P500 +5.6%. NVDA sotto pressione per vicenda CEO Jensen Huang (uscita e reintegro). Metalli preziosi in forte rimbalzo: oro spot +3.5% settimanale a $3.670/oz, argento +6.15% a $44.10/oz, GLD 52wk low il 25/11. Crypto deboli: BTC ~$58.6K (-1.3% 24h), ETH ~$1.639K, Extreme Fear index. NOTA: prompt lista 'STLAM' (ticker Milano) — analizzato ticker NYSE equivalente STLA; asset presente come STLA nel report.",
+  "signals": [
+    {
+      "asset": "AAPL",
+      "type": "stock_usa",
+      "price": 358.54,
+      "change_24h": "+0.84%",
+      "trend_5d": "rialzista",
+      "volume_note": "Volume nella norma; settimana di rimbalzo tech",
+      "news": "Apple +0.8% venerdi nella seduta di rimbalzo tech post-Thanksgiving. Titolo vicino al massimo 52 settimane ($360.83 del 13/11/2026). Nasdaq migliore settimana in 7 mesi (+6.7%). Fonte: CNN Business / Yahoo Finance 2026-11-27.",
+      "signal": "HOLD",
+      "confidence": "Alto",
+      "entry": 358.54,
+      "stop_loss": 347.78,
+      "target": 376.47,
+      "commissione": 0.00,
+      "reasoning": "AAPL tratta a 1.4% dal massimo 52 settimane ($360.83), resistenza tecnica solida con spazio limitato al rialzo. P/E 39.9x alto rispetto al settore; rimbalzo settimanale gia catturato.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "CNBC", "price": 358.54},
+          {"name": "Yahoo Finance", "price": 358.54}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "TSLA",
+      "type": "stock_usa",
+      "price": 399.43,
+      "change_24h": "+5.22%",
+      "trend_5d": "rialzista",
+      "volume_note": "Volume anomalo — forte giornata di recupero dopo Thanksgiving",
+      "news": "Tesla balza +5.22% il 27/11, tornando sopra $400. EV outlook positivo con rimbalzo tech; range 52 settimane $297.38-$498.83, largo potenziale. Fonte: Investing.com / Robinhood 2026-11-27.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 399.43,
+      "stop_loss": 387.45,
+      "target": 419.40,
+      "commissione": 0.00,
+      "reasoning": "Forte momentum +5.22% con rimbalzo dal minimo recente; mercato tech in ripresa post-AI sell-off. Rischio: valutazione P/E ~440x, alto beta. Entry al break di $400.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Investing.com", "price": 400.00},
+          {"name": "Robinhood", "price": 398.85}
+        ],
+        "spread_pct": 0.29,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NVDA",
+      "type": "stock_usa",
+      "price": 150.15,
+      "change_24h": "+0.80%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume anomalo per volatilita legata a notizie CEO",
+      "news": "NVDA +0.8% il 27/11 ma -30% nell'ultimo mese. CEO Jensen Huang si e dimesso e poi reintegrato, generando forte incertezza sull'AI trade. Chips AMD/QCOM/AVGO hanno sovraperformato NVDA nella settimana. Fonte: CNN Business 2026-11-25 / Google Finance.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 150.15,
+      "stop_loss": 145.65,
+      "target": 157.66,
+      "commissione": 0.00,
+      "reasoning": "Incertezza strutturale post-CEO change; stock -38% dal massimo annuale $243.37. Rischio reputazionale su leadership. Aspettare chiarimento governance prima di aumentare esposizione.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Google Finance", "price": 150.49},
+          {"name": "Robinhood", "price": 149.80}
+        ],
+        "spread_pct": 0.46,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "MSFT",
+      "type": "stock_usa",
+      "price": 494.42,
+      "change_24h": "+0.60%",
+      "trend_5d": "rialzista",
+      "volume_note": "Volume nella norma durante rimbalzo tech settimanale",
+      "news": "Microsoft rimbalza nella settimana tech, nega tagli alle quote AI sales. Stock in recupero dopo -12% dai risultati Q1 2026. Market cap $3.66T, 52wk range $349.20-$559.15. Fonte: Barchart / Yahoo Finance 2026-11-27.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 494.42,
+      "stop_loss": 479.59,
+      "target": 519.14,
+      "commissione": 0.00,
+      "reasoning": "MSFT a ~12% dal massimo annuale; fondamentali Azure/AI solidi confermati. Recovery da oversold con rimbalzo tech in corso. Target +5% realistico a breve termine.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis", "price": 492.85},
+          {"name": "Robinhood", "price": 495.98}
+        ],
+        "spread_pct": 0.63,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMZN",
+      "type": "stock_usa",
+      "price": 254.12,
+      "change_24h": "+3.96%",
+      "trend_5d": "rialzista",
+      "volume_note": "Volume 26.4-27.3M, normale per rimbalzo post-selloff",
+      "news": "Amazon +3.96% il 27/11, in recupero dopo sell-off tech (-13% dal massimo ATH). AWS revenue accelerazione prevista per FY2026. YTD +10.09%. Fonte: CNBC / Massive 2026-11-27.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 254.12,
+      "stop_loss": 246.50,
+      "target": 266.83,
+      "commissione": 0.00,
+      "reasoning": "Forte giornata +3.96% con volumi alti; AWS growth e diversificazione supportano upside. Analyst target medio $326 (+28%). Stock a 11.5% dal massimo 52wk ($287.20).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Massive (Nov 27 close)", "price": 254.12},
+          {"name": "CNBC (Nov 27 close)", "price": 254.12}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GOOGL",
+      "type": "stock_usa",
+      "price": 274.96,
+      "change_24h": "+0.68%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume nella norma; debole rimbalzo rispetto ad altri titoli tech",
+      "news": "Alphabet +0.68% il 27/11, ma -31.71% dal massimo di maggio ($402.62) — in bear market. Sotto entrambe le medie mobili 50 e 200 giorni; range 52wk $262.73-$408.61. Fonte: JournalArta / CNBC 2026-11-28.",
+      "signal": "HOLD",
+      "confidence": "Alto",
+      "entry": 274.96,
+      "stop_loss": 266.71,
+      "target": 288.71,
+      "commissione": 0.00,
+      "reasoning": "Titolo in bear market tecnico, sotto MA50 e MA200. Rimbalzo settimanale debole vs peers (+0.68% vs META +3.13%). Incertezza regolatoria antitrust persistente. Attendere rottura di $285 prima di nuovi ingressi.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance", "price": 274.96},
+          {"name": "CNBC", "price": 274.96}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "META",
+      "type": "stock_usa",
+      "price": 628.96,
+      "change_24h": "+3.13%",
+      "trend_5d": "rialzista",
+      "volume_note": "Volume nella norma con forte giornata di acquisti istituzionali",
+      "news": "Meta +3.13% il 27/11, terza seduta positiva consecutiva. P/E ~21x interessante rispetto ai peer tech; analyst target medio $842.54 (+34%). 52wk range $520.26-$779.82. Fonte: Yahoo Finance / CNBC 2026-11-27.",
+      "signal": "BUY",
+      "confidence": "Alto",
+      "entry": 628.96,
+      "stop_loss": 610.09,
+      "target": 660.41,
+      "commissione": 0.00,
+      "reasoning": "META ha valutazione piu bassa dei FAANG (P/E 21x) con forte generazione di cassa. Rimbalzo tecnico solido +3.13%; upside analyst $842 indica repricing positivo. Trend 5gg rialzista confermato.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance / Google Finance", "price": 628.96},
+          {"name": "CNBC / Morningstar", "price": 629.13}
+        ],
+        "spread_pct": 0.03,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NFLX",
+      "type": "stock_usa",
+      "price": 60.93,
+      "change_24h": "+2.56%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume nella norma; rimbalzo modesto",
+      "news": "Netflix +2.56% il 27/11. Titolo vicino alla base del range 52wk ($56.56-$109.73) con forward P/E 17.12x. Market cap $250.2B. Nessun catalizzatore specifico identificato. Fonte: TipRanks / CNBC / Google Finance 2026-11-27.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 60.93,
+      "stop_loss": 59.10,
+      "target": 63.98,
+      "commissione": 0.00,
+      "reasoning": "Titolo a -44% dal massimo 52wk $109.73; rimbalzo tecnico ancora fragile. P/E forward 17x interessante ma nessun catalizzatore chiaro nel breve periodo. Attendere conferma rottura $65.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "TipRanks", "price": 60.93},
+          {"name": "CNBC / Google Finance", "price": 60.93}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMD",
+      "type": "stock_usa",
+      "price": 423.72,
+      "change_24h": "+4.56%",
+      "trend_5d": "rialzista",
+      "volume_note": "Volume anomalo — chip stocks tra i migliori della settimana",
+      "news": "AMD +4.56% il 27/11, secondo miglior performer chip (+4.6%) nella settimana AI-rebound. Analyst target medio $649.89 (+53% upside). Erste Group downgrade a Hold il 27/11. Fonte: CNN Business / CNBC 2026-11-27.",
+      "signal": "BUY",
+      "confidence": "Alto",
+      "entry": 423.72,
+      "stop_loss": 411.01,
+      "target": 444.91,
+      "commissione": 0.00,
+      "reasoning": "AMD leader nel rimbalzo chip (+4.56%); range 52wk $188.22-$658.52 con ampio margine di apprezzamento. Analyst target $649 indica valutazione significativamente superiore. Data center GPU competition in crescita.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Investing.com (Nov 28)", "price": 424.54},
+          {"name": "CNBC (Nov 27)", "price": 422.90}
+        ],
+        "spread_pct": 0.39,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ASML",
+      "type": "stock_eu",
+      "price": 1325.82,
+      "change_24h": "+4.50%",
+      "trend_5d": "rialzista",
+      "volume_note": "Volume nella norma; buyback societario attivo",
+      "news": "ASML +4.5% il 27/11 su ottimismo AI; societa ha riacquistato 445k azioni per €557M nella settimana 16-20/11. Rischio MATCH Act USA (export control chip equipment vs China). -37% dal massimo 52wk $1,999.96. Fonte: GuruFocus / CNBC 2026-11-27.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 1325.82,
+      "stop_loss": 1286.04,
+      "target": 1392.11,
+      "commissione": 0.00,
+      "reasoning": "ASML a -34% dal massimo annuale con forte supporto buyback €557M. Rimbalzo AI-driven +4.5% confermato; monopolio EUV litografia intatto. Attenzione rischio MATCH Act export control Cina.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "CNBC / Motley Fool (Nasdaq)", "price": 1325.82},
+          {"name": "Morningstar (Nasdaq)", "price": 1325.82}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SAP",
+      "type": "stock_eu",
+      "price": 213.78,
+      "change_24h": "+2.04%",
+      "trend_5d": "rialzista",
+      "volume_note": "Volume nella norma; rimbalzo settore EU tech",
+      "news": "SAP +2.04% il 27/11 (NYSE). Analyst target medio $284.5 (+33% upside). Stock -11.63% nell'ultimo mese ma in ripresa da $198 del 20/11. 52wk range $144.97-$255.90. Fonte: StockAnalysis / Morningstar/CNBC 2026-11-27.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 213.78,
+      "stop_loss": 207.37,
+      "target": 224.47,
+      "commissione": 0.00,
+      "reasoning": "SAP in ripresa dal minimo mensile, rimbalzo solido +2.04%; cloud ERP leadership con forte recurring revenue. Analyst target $284 implica +33% upside. Momentum positivo a 5 giorni.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis (Nov 27)", "price": 213.65},
+          {"name": "Morningstar / CNBC (Nov 27)", "price": 213.91}
+        ],
+        "spread_pct": 0.12,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "RACE",
+      "type": "stock_eu",
+      "price": 413.50,
+      "change_24h": "+1.10%",
+      "trend_5d": "rialzista",
+      "volume_note": "Volume nella norma",
+      "news": "Ferrari +1.1% circa il 27/11 (da $409.59 a $413-414). Vicino al massimo 52wk $437.15; P/E 37.4x. Analyst target medio $462.49 (+12% upside). Nessuna notizia specifica identificata oggi. Fonte: Morningstar / Robinhood 2026-11-27.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 413.50,
+      "stop_loss": 401.10,
+      "target": 434.18,
+      "commissione": 0.00,
+      "reasoning": "RACE vicino al massimo 52wk ($437.15 = resistenza chiave), spazio al rialzo limitato nel breve. Brand premium e backlog ordini solidi ma P/E 37x gia scontato. Rischio risk-off su titoli luxury.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Morningstar (Nov 27)", "price": 414.11},
+          {"name": "Robinhood (Nov 28)", "price": 412.88}
+        ],
+        "spread_pct": 0.30,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "STLA",
+      "type": "stock_eu",
+      "price": 3.89,
+      "change_24h": "+6.28%",
+      "trend_5d": "rialzista",
+      "volume_note": "Volume anomalo — +15.67% settimanale con picchi di scambi",
+      "news": "Stellantis (STLA NYSE) +6.28% il 27/11; +15.67% nella settimana. CEO Filosa a Goldman Sachs Industrials il 3/12. Downgrade Morgan Stanley a Underweight, BofA taglia target — outlook cash flow 2027 debole. 52wk range $3.34-$12.22. Fonte: CNBC / ad-hoc-news / DefenseWorld 2026-11-27-28.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 3.89,
+      "stop_loss": 4.01,
+      "target": 3.70,
+      "commissione": 0.00,
+      "reasoning": "Bounce tecnico di breve +15.67% su stock strutturalmente debole: downgrade MS Underweight + BofA target cut + outlook 2027 negativo. Vicino al minimo storico 52wk $3.34; rimbalzo probabile esaurito. Short opportunity su resistenza $4.00.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "CNBC (Nov 27)", "price": 3.89},
+          {"name": "Robinhood (Nov 28-29)", "price": 3.89}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GLD",
+      "type": "etf_commodity",
+      "price": 334.40,
+      "change_24h": "+2.12%",
+      "trend_5d": "rialzista",
+      "volume_note": "Volume nella norma; rimbalzo da 52wk low del 25/11",
+      "news": "GLD +2.12% il 27/11 su rimbalzo oro. Spot gold +2.9% a $3,670/oz dopo toccare minimo da agosto 2025 il 25/11. Gold futures settimanali +3.5%. Bargain hunting dopo correzione da $509.70 (max 52wk 29/01/2026). Fonte: TipRanks / Fidelity / MuggleHead 2026-11-27.",
+      "signal": "BUY",
+      "confidence": "Alto",
+      "entry": 334.40,
+      "stop_loss": 327.71,
+      "target": 347.78,
+      "commissione": 0.00,
+      "reasoning": "GLD a 52wk low il 25/11 ($313.96), forte rimbalzo +2.12% con oro spot recupero $3.670. Inflazione USA attesa sopra target mantiene gold come hedge. Momentum settimanale +3.5% confermato da multiple fonti.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "TipRanks (Nov 27 close)", "price": 334.40},
+          {"name": "Fidelity / CNBC (Nov 27)", "price": 334.40}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SLV",
+      "type": "etf_commodity",
+      "price": 39.40,
+      "change_24h": "+6.20%",
+      "trend_5d": "rialzista",
+      "volume_note": "Volume anomalo — forte spike su rimbalzo argento",
+      "news": "SLV +6.20% il 27/11; silver spot +6.15% a $44.10/oz. Rimbalzo forte da 52wk low $34.48 (25/11/2026). Bargain hunting su metalli preziosi post-correzione massiccia da $109.83 (max 29/01/2026). Fonte: MarketBeat / Fidelity / NewsBytes 2026-11-27.",
+      "signal": "BUY",
+      "confidence": "Alto",
+      "entry": 39.40,
+      "stop_loss": 38.61,
+      "target": 40.98,
+      "commissione": 0.00,
+      "reasoning": "SLV +6.20% con volume anomalo — forte segnale di inversione dal 52wk low del 25/11. Silver futures +6.15% su domanda industriale e safe-haven. Massima coerenza tra fonti (spread 0%). Momentum confermato.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "MarketBeat (Nov 27 close)", "price": 39.40},
+          {"name": "Fidelity / CNBC (Nov 27)", "price": 39.40}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "USO",
+      "type": "etf_commodity",
+      "price": 139.18,
+      "change_24h": "-1.41%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume nella norma; pressione ribassista sul greggio",
+      "news": "USO -1.41% intraday il 27/11. Prezzi petrolio sotto pressione; notizie specifiche oil ETF non identificate. 52wk range $65.99-$171.82. Dati con spread MEDIA (Fidelity $137.92 vs Massive $140.44 = 1.82%). Fonte: Fidelity / Massive 2026-11-27.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 139.18,
+      "stop_loss": 136.40,
+      "target": 144.75,
+      "commissione": 0.00,
+      "reasoning": "Dati USO con affidabilita MEDIA (spread 1.82%); mancanza notizie oil specifiche per oggi. Trend laterale senza catalizzatore chiaro. HOLD prudenziale in attesa di conferma direzionale.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Fidelity (Nov 27 intraday)", "price": 137.92},
+          {"name": "Massive (Nov 27 morning)", "price": 140.44}
+        ],
+        "spread_pct": 1.82,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "BTC",
+      "type": "crypto",
+      "price": 58633.92,
+      "change_24h": "-1.30%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume 24h $13.2B — in calo rispetto alla media",
+      "news": "Bitcoin scende sotto $59K; market cap crypto totale $2.01T. Polymarket: 57% probabilita BTC raggiunga $55K. Sentiment Extreme Fear (11/100 su CoinGecko). Crypto.com ETF outflows preoccupanti. Fonte: CoinGecko / crypto.news 2026-11-29.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 58633.92,
+      "stop_loss": 55702.22,
+      "target": 63324.63,
+      "commissione": 0.00,
+      "reasoning": "BTC in trend ribassista 5gg con sentiment Extreme Fear; prediction markets 57% chance $55K. Nessun segnale tecnico di inversione confermato. HOLD — evitare posizioni direzionali con incertezza elevata.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "CoinGecko", "price": 58600.75},
+          {"name": "CoinMarketCap", "price": 58667.08}
+        ],
+        "spread_pct": 0.11,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ETH",
+      "type": "crypto",
+      "price": 1639.05,
+      "change_24h": "-1.41%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume 24h $6.6B — spot ETF outflows in aumento",
+      "news": "Ethereum cala terzo giorno consecutivo, spot ETF outflows in crescita. Vitalik Buterin avverte su rischio cripto pre-upgrade Glamsterdam. Polymarket: 59% probabilita ETH scenda a $1.500. Fonte: Benzinga / TradersUnion / crypto.news 2026-11-28-29.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 1639.05,
+      "stop_loss": 1721.00,
+      "target": 1507.93,
+      "commissione": 0.00,
+      "reasoning": "ETH terzo giorno di calo con ETF outflows; Vitalik warning pre-Glamsterdam genera incertezza. Prediction markets bearish (59% chance $1.500). Momentum negativo confermato su 5gg; dati affidabilita MEDIA (spread 1.87%).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Coinglass (Nov 29 19:15 UTC+8)", "price": 1623.70},
+          {"name": "Coinbase", "price": 1654.40}
+        ],
+        "spread_pct": 1.87,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "SOL",
+      "type": "crypto",
+      "price": 71.98,
+      "change_24h": "-2.00%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume 24h $1.84B — nella norma per Solana",
+      "news": "Solana laterale $70-$72; DTCC annuncia tokenizzazione azioni/ETF/Treasury su Solana per roadmap 2027 (positivo long-term). SOL rimuove label 'beta' dopo 6 anni. Bearish macro cripto. Fonte: Coinbase / Kraken / crypto.news 2026-11-29.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 71.98,
+      "stop_loss": 68.38,
+      "target": 77.74,
+      "commissione": 0.00,
+      "reasoning": "SOL in trading range stretto $70-$72; DTCC tokenization announcement e bullish long-term ma contesto macro crypto negativo. Nessun segnale tecnico chiaro. HOLD per conferma breakout sopra $74.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Coinbase", "price": 71.87},
+          {"name": "Coinbase converter (Nov 29)", "price": 72.09}
+        ],
+        "spread_pct": 0.31,
+        "affidabilita": "ALTA"
+      }
+    }
+  ],
+  "excluded_assets": [],
+  "top_opportunita": [
+    {
+      "rank": 1,
+      "asset": "SLV",
+      "motivo": "Argento +6.20% con volume anomalo da 52wk low ($34.48 il 25/11); silver spot +6.15% a $44.10/oz. Massima coerenza dati (spread 0%). Momentum ribaltamento confermato."
+    },
+    {
+      "rank": 2,
+      "asset": "AMD",
+      "motivo": "Chip leader settimana AI-rebound (+4.56%); analyst target $649 implica +53% upside. Volume anomalo confermato. 52wk range ampio ($188-$658) con forte margin of safety."
+    },
+    {
+      "rank": 3,
+      "asset": "GLD",
+      "motivo": "Oro rimbalzo da minimo 52wk del 25/11; gold spot +3.5% settimanale su inflazione USA. GLD +2.12% con spread 0%. Safe-haven demand crescente."
+    },
+    {
+      "rank": 4,
+      "asset": "META",
+      "motivo": "P/E 21x — il piu basso tra i FAANG. +3.13% con analyst target $842 (+34%). Trend rialzista 5gg confermato su multipli rimbalzi da oversold."
+    },
+    {
+      "rank": 5,
+      "asset": "SAP",
+      "motivo": "Recovery play EU tech: da $198 a $213 in una settimana. Analyst target $284 (+33%). Cloud ERP leadership con recurring revenue robusta."
+    }
+  ],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale",
+    "allocazione_suggerita": {
+      "BUY_azioni_usa": ["TSLA", "MSFT", "AMZN", "META", "AMD"],
+      "BUY_azioni_eu": ["ASML", "SAP"],
+      "BUY_etf_commodity": ["GLD", "SLV"],
+      "SELL_azioni_eu": ["STLA"],
+      "SELL_crypto": ["ETH"],
+      "HOLD": ["AAPL", "NVDA", "GOOGL", "NFLX", "RACE", "USO", "BTC", "SOL"]
+    }
+  }
+}
