@@ -1,0 +1,513 @@
+{
+  "timestamp": "2026-11-30T18:00:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.00,
+    "etf": 0.00,
+    "crypto": 0.00,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Giornata di recupero selettivo per il tech USA: TSLA guida con +1.67% su voci di merger all-share con SpaceX, AMZN avanza su Trainium chip news e dati Black Friday positivi. GOOGL +4.3% senza catalyst specifico (AI sector rotation). NVDA quasi flat con GTC conference iniziata oggi. Lato europeo: SAP sotto pressione per security incident nei sistemi di sviluppo (-1.39% Xetra); ASML volatilità su MATCH Act (-7% settimanale). Commodities: silver +3.7% su AI demand narrative, oro recovery modesto, petrolio in caduta mensile -20%. Crypto: BTC/ETH con outflow record da ETF (BTC -$5.78B in novembre), sentiment debole nonostante breve recupero sopra $60K.",
+  "signals": [
+    {
+      "asset": "TSLA",
+      "type": "stock_usa",
+      "price": 407.09,
+      "change_24h": "+1.67%",
+      "trend_5d": "rialzista",
+      "volume_note": "anomalo - volume elevato su voci merger SpaceX",
+      "news": "WSJ riporta SpaceX-Tesla all-share merger nearing; Elon Musk commenta positivamente. TSLA +2.7% pre-market, stabilizza a +1.67% intraday.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 407.09,
+      "stop_loss": 394.88,
+      "target": 427.44,
+      "commissione": 0.00,
+      "reasoning": "Merger SpaceX-Tesla all-share crea catalizzatore asimmetrico con potenziale premium >20% su azioni Tesla. Volume anomalo conferma institutional interest. (JournalArta / Newsquawk Nov 30 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Robinhood", "price": 407.49},
+          {"name": "JournalArta", "price": 406.68}
+        ],
+        "spread_pct": 0.20,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMZN",
+      "type": "stock_usa",
+      "price": 256.82,
+      "change_24h": "+1.30%",
+      "trend_5d": "rialzista",
+      "volume_note": "anomalo - Trainium announcement + Black Friday data",
+      "news": "Amazon annuncia vendita chip Trainium AI a clienti esterni da 2027 (competizione diretta con NVDA/AMD). Black Friday e-commerce sopra attese secondo Schaeffer's.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 256.82,
+      "stop_loss": 249.12,
+      "target": 269.66,
+      "commissione": 0.00,
+      "reasoning": "Espansione ecosistema AI silicon apre nuovo revenue stream stimato multi-miliardario. Black Friday positivo supporta Q4 guidance. Trend 5d confermato rialzista. (Schaeffer's Investment Research / Newsquawk Nov 30 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Massive.com", "price": 256.58},
+          {"name": "Schaeffer's Investment Research", "price": 257.06}
+        ],
+        "spread_pct": 0.19,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SLV",
+      "type": "etf_commodity",
+      "price": 39.40,
+      "change_24h": "+3.68% (spot silver)",
+      "trend_5d": "rialzista",
+      "volume_note": "anomalo - silver +3.7% su AI demand narrative",
+      "news": "Silver +3.7% a $42.93/oz su AI infrastructure demand. Physical buyers estendono rebound dal 52-week low ($34.48 su Nov 25). Silver considerato componente chiave AI infrastruttura.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 39.40,
+      "stop_loss": 38.61,
+      "target": 40.98,
+      "commissione": 0.00,
+      "reasoning": "Silver rimbalza sharply da 52-week low con narrative AI demand. Spot silver +3.7% suggerisce SLV intraday Nov 30 significativamente sopra entry $39.40 (last close Nov 27). Entry conservativa su ultimo close confermato. (USAGold Nov 30 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis (Nov 27 close)", "price": 39.40},
+          {"name": "CNBC (Nov 27 close)", "price": 39.40}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA",
+        "nota": "Prezzi da chiusura Nov 27; intraday Nov 30 non confermato, spot silver +3.7%"
+      }
+    },
+    {
+      "asset": "GOOGL",
+      "type": "stock_usa",
+      "price": 283.92,
+      "change_24h": "+2.75%",
+      "trend_5d": "laterale/rialzista",
+      "volume_note": "anomalo - +4.3% senza notizie aziendali specifiche",
+      "news": "GOOGL +4.3% senza notizie aziendali specifiche (GuruFocus). AI sector rotation generalizzata dopo settimane di vendite. MATCH Act concerns ligher del previsto per AI sector.",
+      "signal": "BUY",
+      "confidence": "Basso",
+      "entry": 283.92,
+      "stop_loss": 275.40,
+      "target": 298.12,
+      "commissione": 0.00,
+      "reasoning": "GOOGL rimbalza dal 52-week low ($262.73) su AI trade rotation. Movimento +4.3% senza catalyst specifico suggerisce oversold recovery. Affidabilità MEDIA per spread fonti 2.10%. (GuruFocus Nov 30 2026 / Blockchain.News Nov 30 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Blockchain.News", "price": 280.94},
+          {"name": "GuruFocus", "price": 286.90}
+        ],
+        "spread_pct": 2.10,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "SAP",
+      "type": "stock_eu",
+      "price": 213.65,
+      "change_24h": "-1.39% (Xetra EUR)",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "SAP segnala security incident nei sistemi di sviluppo (Nov 30). Nessuna evidenza di accesso a dati clienti ma headline risk presente. Xetra in calo -1.39% a 191.66 EUR.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 213.65,
+      "stop_loss": 220.06,
+      "target": 203.00,
+      "commissione": 0.00,
+      "reasoning": "Security incident genera headline risk e potenziale customer concern. Xetra -1.39% anticipa probabile apertura in calo anche per ADR NYSE. Trend mensile già ribassista -16.7% YTD. (Ad-hoc-news Nov 30 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis (Nov 27 close, NYSE)", "price": 213.65},
+          {"name": "Google Finance (Nov 27 close)", "price": 213.65}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "MEDIA",
+        "nota": "Prezzi da chiusura NYSE Nov 27; USD Nov 30 intraday non trovato, EUR Xetra -1.39%"
+      }
+    },
+    {
+      "asset": "USO",
+      "type": "etf_commodity",
+      "price": 138.14,
+      "change_24h": "-1.52%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "WTI crude a $83.73/barile (Fortune Nov 30). Primo calo mensile da giugno (-20% novembre). War premium sta svanendo. Brent a $94.75/barile.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 138.14,
+      "stop_loss": 140.90,
+      "target": 132.61,
+      "commissione": 0.00,
+      "reasoning": "WTI petrolio -20% mensile, primo calo mensile da giugno. War premium fading. Trend mensile confermato ribassista da molteplici fonti. USO tracking WTI futures, downward trajectory confermata. (Fortune Nov 30 2026 / Benzinga Nov 30 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis (Nov 27 close)", "price": 137.77},
+          {"name": "CNBC (Nov 27 after-hours)", "price": 138.51}
+        ],
+        "spread_pct": 0.54,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ETH",
+      "type": "crypto",
+      "price": 1653.79,
+      "change_24h": "-1.60%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo - 9 settimane consecutive outflow",
+      "news": "ETH -1.6% a ~$1,634. 9 settimane consecutive di fund redemptions. $592.7M net withdrawals nella sessione. Down -66.5% da ATH $4,947 (Aug 2025).",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 1653.79,
+      "stop_loss": 1736.48,
+      "target": 1571.10,
+      "commissione": 0.00,
+      "reasoning": "Pressione di vendita strutturale: 9 settimane consecutive di outflow dai fund ETH con $592.7M in net withdrawals. Trend ribassista confermato senza catalyst di inversione visibile. (crypto.news / coinmarketcap Nov 30 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Fortune (7:45 AM ET)", "price": 1655.57},
+          {"name": "Traders Union", "price": 1652.00}
+        ],
+        "spread_pct": 0.22,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AAPL",
+      "type": "stock_usa",
+      "price": 356.39,
+      "change_24h": "-0.60%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "Nessun catalyst specifico Nov 30. AAPL near 52-week high ($360.83). Day range $352.21-$359.44.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 356.39,
+      "stop_loss": 345.70,
+      "target": 374.21,
+      "commissione": 0.00,
+      "reasoning": "AAPL trading near 52-week high senza catalyst direzionale. Lieve profit-taking (-0.60%). Nessun segnale di break-out o break-down. (Massive.com / Yahoo Finance Nov 30 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Massive.com (7:21 AM EST)", "price": 357.82},
+          {"name": "Yahoo Finance (1:09 PM EST)", "price": 354.95}
+        ],
+        "spread_pct": 0.81,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NVDA",
+      "type": "stock_usa",
+      "price": 151.37,
+      "change_24h": "+0.17%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "GTC Conference inizia oggi (Nov 30-Dec 3). CEO Jensen Huang drama persiste. NVDA -37% da 52-week high $243.37. Motley Fool: 'Plunged 37% from peak' e 'fallen 40% before'.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 151.37,
+      "stop_loss": 146.83,
+      "target": 158.94,
+      "commissione": 0.00,
+      "reasoning": "GTC conference potenziale catalyst positivo ma incertezza CEO e AI export rules pesano. Stock -37% da peak con segnali misti. Attendere sviluppi GTC. (Motley Fool / Robinhood Nov 30 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Robinhood", "price": 151.49},
+          {"name": "Motley Fool (12:09 PM ET)", "price": 151.24}
+        ],
+        "spread_pct": 0.17,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "MSFT",
+      "type": "stock_usa",
+      "price": 495.00,
+      "change_24h": "+0.15%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "AI optimism generico. Next earnings Jan 26 2027. 52-week high $559.15, ora $495 (-11.5% da peak).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 495.00,
+      "stop_loss": 480.15,
+      "target": 519.75,
+      "commissione": 0.00,
+      "reasoning": "MSFT flat senza catalyst specifici. AI optimism fornisce supporto ma insufficiente per entry direzionale. Trend laterale confermato. (Google Finance / Blockchain.News Nov 30 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Google Finance (9:55 AM ET)", "price": 493.15},
+          {"name": "Blockchain.News", "price": 496.84}
+        ],
+        "spread_pct": 0.75,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "META",
+      "type": "stock_usa",
+      "price": 631.13,
+      "change_24h": "+1.67%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "JPMorgan taglia target $940→$775 (Overweight). Morgan Stanley taglia target a $720. UBS avvia copertura con Buy a $815. META +1.67% nonostante downgrade targets.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 631.13,
+      "stop_loss": 612.20,
+      "target": 662.69,
+      "commissione": 0.00,
+      "reasoning": "Nonostante rimbalzo oggi +1.67%, multipli analyst target cut suggeriscono upside limitato. JPMorgan cita higher spending assumptions. Attendere chiarezza su target consensus. (Wisevoter / Tokenpost Nov 30 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "MarketScreener", "price": 630.41},
+          {"name": "Coinglass perps", "price": 631.85}
+        ],
+        "spread_pct": 0.23,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NFLX",
+      "type": "stock_usa",
+      "price": 60.80,
+      "change_24h": "+0.17%",
+      "trend_5d": "laterale/ribassista",
+      "volume_note": "normale",
+      "news": "Nessuna notizia specifica Nov 30. NFLX near 52-week low ($56.56). Analyst avg target $84.55-$85.00 (DCF $83-94).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 60.80,
+      "stop_loss": 58.98,
+      "target": 63.84,
+      "commissione": 0.00,
+      "reasoning": "No catalyst Nov 30 identificato. Valore DCF superiore al prezzo ($83-94) ma nessun trigger di inversione nel breve. Attendere catalyst concreto. (Yahoo Finance Nov 27 / Robinhood Nov 29 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Robinhood (Nov 29)", "price": 60.69},
+          {"name": "Yahoo Finance (Nov 27)", "price": 60.90}
+        ],
+        "spread_pct": 0.35,
+        "affidabilita": "MEDIA",
+        "nota": "Dati da Nov 27-29; prezzo Nov 30 intraday non confermato da fonte Nov 30"
+      }
+    },
+    {
+      "asset": "AMD",
+      "type": "stock_usa",
+      "price": 432.50,
+      "change_24h": "+1.95%",
+      "trend_5d": "laterale/ribassista",
+      "volume_note": "normale",
+      "news": "Erste Group downgrade Buy→Hold (valuation concerns). Semiconductor recovery rally +1.95%. AMD -33% da all-time high $649.42 (Oct 6). AI export rules headwind.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 432.50,
+      "stop_loss": 419.53,
+      "target": 454.13,
+      "commissione": 0.00,
+      "reasoning": "Recovery rally +1.95% contrastato da Erste Group downgrade a Hold. AI export rules rimangono headwind strutturale. Segnali misti precludono trade direzionale. (Benzinga / TradingView Nov 30 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Benzinga Pro", "price": 432.45},
+          {"name": "Yahoo Finance", "price": 432.55}
+        ],
+        "spread_pct": 0.02,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ASML",
+      "type": "stock_eu",
+      "price": 1336.55,
+      "change_24h": "+0.83%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "JPMorgan reitera Overweight con target €2,100. MATCH Act impatto stimato ~12% su EPS 2028 (limitato). -7% settimanale su MATCH Act concerns. Dutch lawmaker: 'Disastroso per ASML'.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 1336.55,
+      "stop_loss": 1296.45,
+      "target": 1403.38,
+      "commissione": 0.00,
+      "reasoning": "MATCH Act legislative risk guida -7% settimanale nonostante JPMorgan support. Impatto 2028 EPS quantificato al 12% ma incertezza politica persiste. Attendere risoluzione MATCH Act. (Investing.com analyst note Nov 30 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Morningstar (Cboe BZX real-time)", "price": 1335.40},
+          {"name": "Yahoo Finance (10:11 AM EST)", "price": 1337.69}
+        ],
+        "spread_pct": 0.17,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "STLA",
+      "type": "stock_eu",
+      "price": 3.82,
+      "change_24h": "-1.93%",
+      "trend_5d": "laterale/ribassista",
+      "volume_note": "normale",
+      "news": "HSBC taglia price target, shares -1.5%. Stellantis CEO avverte impatto multi-miliardario da chip shortage e costi materie prime (Nov 12). Near 52-week low $3.34.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 3.82,
+      "stop_loss": 3.71,
+      "target": 4.01,
+      "commissione": 0.00,
+      "reasoning": "HSBC target cut aggiunge pressione ribassista. Prossimità al 52-week low offre supporto tecnico ma nessun catalyst positivo identificato. Rapporto rischio/rendimento sfavorevole. (ideal-investisseur / CNBC Nov 30 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Robinhood", "price": 3.81},
+          {"name": "CNBC (9:39 AM EST)", "price": 3.82}
+        ],
+        "spread_pct": 0.26,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GLD",
+      "type": "etf_commodity",
+      "price": 334.40,
+      "change_24h": "+2.12% (Nov 27 chiusura)",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Spot gold $3,619-$3,677/oz su Nov 30 (USAGold, Fortune). Terzo calo mensile consecutivo per oro. Fed tightening expectations principale headwind per asset non-yielding.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 334.40,
+      "stop_loss": 327.71,
+      "target": 347.78,
+      "commissione": 0.00,
+      "reasoning": "Terzo calo mensile consecutivo per oro. Fed tightening aspettative pesano su GLD. Recovery intraday +0.65% spot insufficiente per invertire trend mensile. (USAGold / Fortune Nov 30 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "TipRanks (Nov 27 close, NYSE Arca)", "price": 334.40},
+          {"name": "Fidelity (Nov 27 close, ARCX)", "price": 334.40}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA",
+        "nota": "Prezzi da chiusura Nov 27; intraday Nov 30 non confermato"
+      }
+    },
+    {
+      "asset": "BTC",
+      "type": "crypto",
+      "price": 59241.00,
+      "change_24h": "+1.98%",
+      "trend_5d": "laterale/ribassista",
+      "volume_note": "anomalo - record ETF outflow $5.78B in novembre",
+      "news": "BTC recupera $60K poi scende sotto $59K. Record ETF outflow $5.78B in novembre (8 consecutive weekly losses). Bitcoin dominance 57.6%. Crypto market cap ~$2.09T.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 59241.00,
+      "stop_loss": 56279.00,
+      "target": 63980.00,
+      "commissione": 0.00,
+      "reasoning": "Segnali contradditori: 8 settimane consecutive di perdite settimanali e record ETF outflow ($5.78B novembre) vs. recovery intraday. No catalyst di inversione strutturale. (coinmarketcap / crypto.news Nov 30 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Coinbase converter (5:11 PM Nov 30)", "price": 58895.54},
+          {"name": "Bybit/CoinGecko (18:30 UTC)", "price": 59587.00}
+        ],
+        "spread_pct": 1.17,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SOL",
+      "type": "crypto",
+      "price": 70.98,
+      "change_24h": "+1.26%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "SOL recupera sopra $70. Tokenized equity holders +26.9% a record 2.2M in 30 giorni. USDC Treasury mint 250M USDC sulla rete. 30d trend: -29.70%.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 70.98,
+      "stop_loss": 67.43,
+      "target": 76.66,
+      "commissione": 0.00,
+      "reasoning": "Metriche di adoption positive (tokenized equity +26.9%) ma calo 30d -29.70% pesa sulla struttura tecnica. Recovery $70 insufficiente per entry confidently. (cryptobriefing / Coinglass Nov 30 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Coinglass (08:17 ET Nov 30)", "price": 71.63},
+          {"name": "Coinbase converter (3:34 PM Nov 30)", "price": 70.32}
+        ],
+        "spread_pct": 1.85,
+        "affidabilita": "MEDIA"
+      }
+    }
+  ],
+  "excluded_assets": [
+    {
+      "asset": "RACE",
+      "motivo": "Fonte affidabile Nov 30 = 1 (Robinhood $404.29). Seconda fonte (Coindataflow $392.47) da Nov 21. Criterio fonti < 2 non soddisfatto per data corrente."
+    }
+  ],
+  "top_opportunita": [
+    {
+      "rank": 1,
+      "asset": "TSLA",
+      "motivo": "Merger SpaceX-Tesla all-share crea catalizzatore asimmetrico con potenziale premium >20%. Volume anomalo e momentum confermano interesse istituzionale. BUY Medio confidence."
+    },
+    {
+      "rank": 2,
+      "asset": "AMZN",
+      "motivo": "Doppio catalyst: Trainium AI chip ecosystem (nuovo revenue stream vs NVDA/AMD) + Black Friday positivo. Trend 5d rialzista confermato. BUY Medio confidence."
+    },
+    {
+      "rank": 3,
+      "asset": "SLV",
+      "motivo": "Silver +3.7% su AI demand narrative, rimbalzo da 52-week low ($34.48 Nov 25). Physical buyers estendono rebound con volume anomalo. BUY Medio confidence."
+    }
+  ],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale",
+    "allocazione_suggerita": {
+      "TSLA_BUY": "30%",
+      "AMZN_BUY": "25%",
+      "SLV_BUY": "20%",
+      "GOOGL_BUY": "15%",
+      "cash_hold": "10%"
+    },
+    "short_simulati": {
+      "SAP_SELL": "posizione short simulata",
+      "USO_SELL": "posizione short simulata",
+      "ETH_SELL": "posizione short simulata"
+    }
+  },
+  "asset_validati_totale": 17,
+  "asset_esclusi": 1,
+  "segnali_attivi": {
+    "BUY": ["TSLA", "AMZN", "SLV", "GOOGL"],
+    "SELL": ["SAP", "USO", "ETH"],
+    "HOLD": ["AAPL", "NVDA", "MSFT", "META", "NFLX", "AMD", "ASML", "STLA", "GLD", "BTC", "SOL"]
+  }
+}
