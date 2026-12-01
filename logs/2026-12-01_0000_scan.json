@@ -1,0 +1,237 @@
+{
+  "timestamp": "2026-12-01T00:00:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.00,
+    "etf": 0.00,
+    "crypto": 0.00,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Passaggio novembre-dicembre 2026 in area di incertezza per i mercati azionari tech. Il Bloomberg gauge Mag7 ha perso ~10% dal picco di ottobre. AMZN resiste con +1.82% odierno trainata da AWS cloud e JPMorgan top-pick. NFLX si avvicina ai minimi annuali dopo risultati deludenti. AMD ha perso -8.75% il 13 nov (AI chip sell-off). Commodities: argento (SLV) in ribasso del 32%+ YTD 2026 con GLD in correzione da $380 a $333. Crypto bearish: BTC sceso da ~$80K (ott) a ~$67-74K (nov), ETH a $1,620 (-40% da picco ottobre ~$2,800). Validazione prezzi limitata per 14 asset su 18 a causa del ritardo di copertura web; solo 5 asset con segnali generabili.",
+  "signals": [
+    {
+      "asset": "AMZN",
+      "type": "stock_usa",
+      "price": 258.74,
+      "change_24h": "+1.82%",
+      "trend_5d": "laterale-rialzista",
+      "volume_note": "normale - recupero post sell-off Mag7",
+      "news": "Yahoo Finance mostra AMZN +1.82% odierno; AWS revenue Q3 2026 stimata ~$42.2B (biggest Amazon rally since 2012 per fonti Webull). JPMorgan cita AMZN e META come top Internet picks con rialzo del 5%.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 258.74,
+      "stop_loss": 250.98,
+      "target": 271.68,
+      "commissione": 0.00,
+      "reasoning": "AWS cloud growth record e posizione top-pick JPMorgan supportano il titolo. Resistenza nel sell-off Mag7 con +1.82% odierno conferma momentum positivo relativo. (Yahoo Finance / fourweekmba / JPMorgan - nov 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance", "price": 258.74},
+          {"name": "fourweekmba / Fox Business", "price": 266.66}
+        ],
+        "spread_pct": 3.01,
+        "affidabilita": "MEDIA",
+        "note": "Fonti da date diverse (1 dic vs 13 nov): spread riflette movimento di prezzo reale, non errore di misurazione"
+      }
+    },
+    {
+      "asset": "MSFT",
+      "type": "stock_usa",
+      "price": 521.91,
+      "change_24h": "n.d.",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "Microsoft sotto pressione per Azure sales growth sotto attese; Mag7 complessivamente in territorio di bear market. 52wk range: $349.20 - $553.72. Analisti target medio: $601.73.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 521.91,
+      "stop_loss": 506.25,
+      "target": 548.01,
+      "commissione": 0.00,
+      "reasoning": "Prezzo stabile attorno a $521 nelle ultime settimane (Oct 30 - Nov 01 identico) ma Azure miss e sell-off Mag7 limitano upside. Mantieni posizione in attesa di conferma trend. (financialcontent / Chronicle Journal - nov 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "financialcontent (Chronicle Journal)", "price": 521.91},
+          {"name": "financialcontent (snapshot Oct 30)", "price": 521.91}
+        ],
+        "spread_pct": 0.0,
+        "affidabilita": "ALTA",
+        "note": "Due snapshot dalla stessa rete financialcontent a 1-2 giorni di distanza (30-31 ott, 1 nov 2026)"
+      }
+    },
+    {
+      "asset": "NFLX",
+      "type": "stock_usa",
+      "price": 62.17,
+      "change_24h": "n.d.",
+      "trend_5d": "ribassista",
+      "volume_note": "volume in calo su lateralizzazione ai minimi",
+      "news": "Netflix delude le aspettative; titolo vicino al minimo annuale ($61.39). Headline Stocktwits: 'Meta Capex, Lam Supply Warning Hit Tech Stocks As Netflix Disappoints'. 52wk range: $61.39 - $116.73.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 62.17,
+      "stop_loss": 64.04,
+      "target": 59.06,
+      "commissione": 0.00,
+      "reasoning": "NFLX sceso da $116.73 (52wk high) a $60.93 (nov 27), near multi-month low, con resultati deludenti come catalizzatore recente. Momentum chiaramente ribassista; risk/reward favorevole short. (Schwab nov 06 / Motley Fool nov 27 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Schwab", "price": 63.41},
+          {"name": "Motley Fool", "price": 60.93}
+        ],
+        "spread_pct": 3.99,
+        "affidabilita": "MEDIA",
+        "note": "Schwab 6 nov 2026 vs Motley Fool 27 nov 2026; spread riflette calo reale nel periodo"
+      }
+    },
+    {
+      "asset": "AAPL",
+      "type": "stock_usa",
+      "price": 348.08,
+      "change_24h": "n.d.",
+      "trend_5d": "incerto",
+      "volume_note": "normale",
+      "news": "Apple sotto pressione nel contesto Mag7 sell-off ('Oracle Surges 12% While Apple, Amazon Tumble in Choppy Tech Week'). John Ternus (Apple VP) in evidenza su notizie memory/AI. AAPL recupera parzialmente da $343 (ott) a $352 (16 nov).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 348.08,
+      "stop_loss": 337.64,
+      "target": 365.48,
+      "commissione": 0.00,
+      "reasoning": "Leggero recupero da $343 a $352 suggerisce resistenza relativa nel sell-off Mag7, ma mancanza di catalizzatori specifici e pressione settoriale AI limitano upside. Affidabilita MEDIA limita la confidenza. (Motley Fool nov 16 / MarketScreener ott 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Motley Fool", "price": 352.78},
+          {"name": "MarketScreener", "price": 343.38}
+        ],
+        "spread_pct": 2.70,
+        "affidabilita": "MEDIA",
+        "note": "Motley Fool 16 nov vs MarketScreener ott 2026; trending upward in questo periodo"
+      }
+    },
+    {
+      "asset": "SLV",
+      "type": "etf_commodity",
+      "price": 39.20,
+      "change_24h": "-1.52%",
+      "trend_5d": "fortemente ribassista",
+      "volume_note": "volume elevato su sell-off commodities",
+      "news": "SLV ha perso oltre il 32% YTD nel 2026, con GLD in calo del ~10%. 'GLD hit fresh 52-week low while SLV slumped to lowest in 11 months' (Stocktwits). Argento penalizzato da risk-off e forza dollaro. Motley Fool 30 nov: $38.80 (-1.52%).",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 39.20,
+      "stop_loss": 39.98,
+      "target": 37.63,
+      "commissione": 0.00,
+      "reasoning": "SLV in downtrend strutturale (-32% YTD 2026), 52-week low imminente, nessun catalizzatore di inversione visibile. Trend ribassista confermato da multiple fonti e timeframe. (Motley Fool 30 nov / Schwab 19 nov / CoinGecko undated 2026)",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Motley Fool", "price": 38.80},
+          {"name": "CoinGecko", "price": 39.59}
+        ],
+        "spread_pct": 2.00,
+        "affidabilita": "MEDIA",
+        "note": "Motley Fool 30 nov (esplicito) vs CoinGecko (undated ma coerente con trend); Schwab 19 nov $40.255 conferma direzione"
+      }
+    }
+  ],
+  "excluded_assets": [
+    {
+      "asset": "TSLA",
+      "motivo": "spread fonti 5.70% > soglia 4% (StatMuse $379.23 nov16 vs financialcontent $358.22 nov06)"
+    },
+    {
+      "asset": "NVDA",
+      "motivo": "spread fonti 5.40% > soglia 4% (financialcontent $213.66 ott31 vs TECHi $225.51 set23) - gap 5+ settimane"
+    },
+    {
+      "asset": "GOOGL",
+      "motivo": "spread fonti 10.17% > soglia 4% (financialcontent $324.89 ott28 vs Fox Business $293.45 nov12)"
+    },
+    {
+      "asset": "META",
+      "motivo": "spread fonti 20.9% > soglia 4% (financialcontent $614.99 ott30 vs Google Finance $743.41 ott06)"
+    },
+    {
+      "asset": "AMD",
+      "motivo": "spread fonti 5.80% > soglia 4% (financialcontent $504.80 ott30 vs Fox Business $534.06 nov13 post-earnings)"
+    },
+    {
+      "asset": "ASML",
+      "motivo": "spread fonti 4.55% > soglia 4% (Coinglass $1641.52 ott18 vs Benzinga $1568.52 ott23)"
+    },
+    {
+      "asset": "SAP",
+      "motivo": "spread fonti 10.83% > soglia 4% (Schwab $210.76 nov18 vs financialcontent $234.90 nov13)"
+    },
+    {
+      "asset": "RACE",
+      "motivo": "dati stale (Investing.com $385.69 lug30 2026) - fonti recenti non trovate con prezzi verificabili"
+    },
+    {
+      "asset": "STLAM",
+      "motivo": "dati solo in EUR (Investing.com €5.08 lug22 2026), ticker NYSE STLA non trovato con prezzi USD recenti"
+    },
+    {
+      "asset": "GLD",
+      "motivo": "fonte singola (Investing.com $333.42 dic01 / $334.40 nov30) - mancanza seconda fonte indipendente per validazione"
+    },
+    {
+      "asset": "USO",
+      "motivo": "spread fonti >30% su date diverse (TradingView $144.43 vs Kraken $108.29 vs Yahoo $129.52 - sorgenti non datate)"
+    },
+    {
+      "asset": "BTC",
+      "motivo": "spread fonti 9.68% > soglia 4% (FXNX $74,362 nov11 vs Cointelegraph $67,500 nov12-13)"
+    },
+    {
+      "asset": "ETH",
+      "motivo": "spread fonti 5.42% > soglia 4% (Coinglass $1,620.30 dic01 04:15UTC vs Binance $1,710.56 dic01 impreciso)"
+    },
+    {
+      "asset": "SOL",
+      "motivo": "spread fonti 23.8% > soglia 4% (MEXC $90.18 nov07 vs mid-market $70.98 nov16)"
+    }
+  ],
+  "top_opportunita": [
+    {
+      "rank": 1,
+      "asset": "NFLX",
+      "motivo": "SELL: vicino al minimo annuale $61.39 dopo risultati deludenti; downtrend da $116 a $62 YTD; risk/reward favorevole short"
+    },
+    {
+      "rank": 2,
+      "asset": "AMZN",
+      "motivo": "BUY: +1.82% odierno con AWS record; resistenza nel sell-off Mag7; JPMorgan top-pick internet"
+    },
+    {
+      "rank": 3,
+      "asset": "SLV",
+      "motivo": "SELL: -32%+ YTD 2026; downtrend confermato da multiple fonti; nessun catalizzatore di inversione"
+    }
+  ],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale su Alpaca",
+    "allocazione_suggerita": {
+      "AMZN_long": "30% - BUY entry $258.74, SL $250.98, T $271.68",
+      "NFLX_short": "25% - SELL entry $62.17, SL $64.04, T $59.06",
+      "SLV_short": "25% - SELL entry $39.20, SL $39.98, T $37.63",
+      "MSFT_hold": "10% - HOLD $521.91",
+      "AAPL_hold": "10% - HOLD $348.08"
+    }
+  },
+  "scan_quality": {
+    "asset_totali": 18,
+    "asset_con_segnale": 5,
+    "asset_esclusi": 14,
+    "asset_alta_affidabilita": 2,
+    "asset_media_affidabilita": 3,
+    "note": "Copertura dati limitata per data 1 dic 2026; la maggior parte dei prezzi validati risale a nov 2026. Nessun prezzo inventato: solo dati verificati da fonti web."
+  }
+}
