@@ -1,0 +1,514 @@
+{
+  "timestamp": "2026-12-02T12:00:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.00,
+    "etf": 0.00,
+    "crypto": 0.00,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Apertura dicembre 2026 volatile: semiconduttori miglior avvio di dicembre dal 1997 (+4.71% SOX il 01 dic), seguiti da netto calo il 02 dic dopo testimony del CEO NVIDIA Jensen Huang su chip AI dirottati verso la Cina. Petrolio +4-5% su attacchi allo Stretto di Hormuz (WTI $86.41, Brent $94.79). Oro stabile ~$3.623/oz, GLD +0.94% intraday il 02 dic. Bitcoin ~$60K con 10 giorni consecutivi di deflussi ETF spot (-$314M in un giorno, BlackRock IBIT -$398M). Probabile rialzo tassi Fed 8-9 dic (probabilita 94%). AMD +8.4% il 01 dic su deal Waymo, poi forte correzione il 02 dic. META -0.71% dopo rally del +9% in 5 sessioni.",
+
+  "signals": [
+    {
+      "asset": "AAPL",
+      "type": "stock_usa",
+      "price": 351.49,
+      "change_24h": "-0.08%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Microsoft e Apple perdono oltre $125 miliardi combinati il 01 dic su rally semiconduttori. MarketBeat: AAPL a $351.36 il 02 dic, 52wk range $243-$360.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 351.49,
+      "stop_loss": 340.95,
+      "target": 369.06,
+      "commissione": 0.00,
+      "reasoning": "Trend ribassista a breve termine (da ~$360 a $351 in 5 giorni). Settore tech sotto pressione da rialzo atteso tassi Fed (8-9 dic). Nessun catalizzatore specifico positivo identificato. Attenzione supporto area $348.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "MarketBeat", "price": 351.36},
+          {"name": "Robinhood", "price": 351.61}
+        ],
+        "spread_pct": 0.07,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "TSLA",
+      "type": "stock_usa",
+      "price": 423.48,
+      "change_24h": "-0.47%",
+      "trend_5d": "rialzista",
+      "volume_note": "normale",
+      "news": "Yahoo Finance: speculazioni su possibile fusione all-stock TSLA-SpaceX. Nessun accordo confermato. TSLA +2.59% il 01 dic.",
+      "signal": "BUY",
+      "confidence": "Basso",
+      "entry": 423.48,
+      "stop_loss": 410.78,
+      "target": 444.65,
+      "commissione": 0.00,
+      "reasoning": "Rimbalzo del +2.59% il 01 dic sostenuto da notizie speculative su merger SpaceX. Trend 5 giorni rialzista (da $413). Attenzione: catalyst speculativo non confermato, 52wk range $297-$498.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Seeking Alpha (intraday 02 dic)", "price": 422.49},
+          {"name": "Morningstar (close 01 dic)", "price": 424.46}
+        ],
+        "spread_pct": 0.47,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NVDA",
+      "type": "stock_usa",
+      "price": 157.13,
+      "change_24h": "-2.00% (02 dic, pre-market stimato)",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo - alta volatilita (chip rally +4.71% SOX il 01 dic, correzione il 02 dic)",
+      "news": "StockTitan/Bloomberg: Chip stocks miglior avvio dicembre dal 1997 il 01 dic. Il 02 dic NVIDIA CEO Jensen Huang testimonia al Congresso su chip AI dirottati verso Cina; stock -2% pre-market. SMH semiconductor fund -2.26% il 02 dic.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 157.13,
+      "stop_loss": 152.42,
+      "target": 164.99,
+      "commissione": 0.00,
+      "reasoning": "Rimbalzo del +2.70% il 01 dic su rally semiconduttori, ma inversione il 02 dic per testimony CEO su China chip diversions. Rischio regolatorio elevato. 52wk range $124-$243, stock a -35% dai massimi.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis (close 01 dic)", "price": 156.67},
+          {"name": "Google Finance (01 dic)", "price": 157.58}
+        ],
+        "spread_pct": 0.58,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "MSFT",
+      "type": "stock_usa",
+      "price": 472.55,
+      "change_24h": "-0.50%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Benzinga: MSFT testa livelli di supporto il 02 dic. Stock sceso da $487.20 (30 nov) a $472 (02 dic). Trefis: target $680.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 472.55,
+      "stop_loss": 458.37,
+      "target": 496.18,
+      "commissione": 0.00,
+      "reasoning": "Trend ribassista a breve: -3.0% dal 30 nov. Benzinga segnala test area supporto. Rialzo tassi Fed atteso 8-9 dic penalizza large cap tech. 52wk range $349-$559.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Benzinga (02 dic, 11:35 AM ET)", "price": 472.03},
+          {"name": "Seeking Alpha (02 dic, 12:19 PM ET)", "price": 473.06}
+        ],
+        "spread_pct": 0.22,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMZN",
+      "type": "stock_usa",
+      "price": 262.37,
+      "change_24h": "-0.08%",
+      "trend_5d": "rialzista",
+      "volume_note": "normale",
+      "news": "Yahoo Finance/Gotrade: AMZN +1.45% il 01 dic, 3° giorno consecutivo di guadagni. 52wk range $196-$287. Target medio analisti: $326.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 262.37,
+      "stop_loss": 254.50,
+      "target": 275.49,
+      "commissione": 0.00,
+      "reasoning": "Momentum rialzista confermato (3 sessioni consecutive positive). Prezzo $262 vs target medio analisti $326 (+24% potenziale upside). Strong Buy consensus. Trend tecnico positivo.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Seeking Alpha (intraday 02 dic)", "price": 262.26},
+          {"name": "Yahoo Finance (close 01 dic)", "price": 262.48}
+        ],
+        "spread_pct": 0.08,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GOOGL",
+      "type": "stock_usa",
+      "price": 299.98,
+      "change_24h": "+1.63%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "JournalArta: Alphabet chiude a $299.98 il 01 dic (+1.63%), outperform S&P 500. Ex-dividend date: 07 dic 2026 ($0.22/share). 52wk range $262-$408.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 299.98,
+      "stop_loss": 290.98,
+      "target": 314.98,
+      "commissione": 0.00,
+      "reasoning": "Trend laterale tra $294-$302 nell'ultima settimana. Ex-dividend date il 07 dic potrebbe supportare breve termine. Nessun catalizzatore forte identificato. Monitorare livello $300 come supporto/resistenza chiave.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance (close 01 dic)", "price": 299.98},
+          {"name": "StockAnalysis (close 01 dic)", "price": 299.98}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "META",
+      "type": "stock_usa",
+      "price": 645.67,
+      "change_24h": "-0.71%",
+      "trend_5d": "rialzista",
+      "volume_note": "normale",
+      "news": "Scotiabank upgrade META a Buy con target $750. Meta lancia Muse Charm AI device a $299. JournalArta: dopo 5 giorni di rally +9.08%, stock testa resistenza a $648 il 02 dic. 52wk range $520-$779.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 645.67,
+      "stop_loss": 626.30,
+      "target": 677.95,
+      "commissione": 0.00,
+      "reasoning": "Dopo rally del +9% in 5 sessioni, META testa resistenza a $647.97. Scotiabank upgrade e lancio Muse Charm AI sono catalizzatori positivi ma profit-taking in corso il 02 dic. Attendere conferma rottura resistenza.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "JournalArta (intraday 02 dic, 9:59 AM ET)", "price": 643.37},
+          {"name": "StockAnalysis/Yahoo Finance (close 01 dic)", "price": 647.97}
+        ],
+        "spread_pct": 0.71,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NFLX",
+      "type": "stock_usa",
+      "price": 60.94,
+      "change_24h": "-1.20%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo - alto sell (prezzo vicino a minimo 52 settimane $56.56)",
+      "news": "Benzinga: Netflix vicino a minimo 52 settimane ($56.56), 'shares struggle to recover'. Target analisti ~$84-85. Google Finance: 52wk range $56.56-$109.73.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 60.94,
+      "stop_loss": 59.11,
+      "target": 63.99,
+      "commissione": 0.00,
+      "reasoning": "Stock a -44% dal massimo 52wk ($109.73). Trend ribassista persistente, vicino a minimo annuale. Nonostante upside teorico del +40% verso target analisti, nessun catalizzatore di inversione identificato. Alto rischio momentum negativo.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Morningstar (close 01 dic)", "price": 61.02},
+          {"name": "Robinhood (intraday 01 dic)", "price": 60.86}
+        ],
+        "spread_pct": 0.26,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMD",
+      "type": "stock_usa",
+      "price": 462.10,
+      "change_24h": "+8.40% (01 dic close); 02 dic: forte correzione in corso (non confermata con 2 fonti)",
+      "trend_5d": "volatile",
+      "volume_note": "anomalo - alta volatilita (rally +8.4% il 01 dic su Waymo deal, forte correzione il 02 dic)",
+      "news": "Yahoo Finance/Motley Fool: AMD annuncia partnership multiyear con Waymo (self-driving) il 01 dic. 24/7 Wall St.: il 02 dic AMD cede dopo short report, China concerns e massive share overhang (-12.21% intraday stimato).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 462.10,
+      "stop_loss": 448.24,
+      "target": 485.21,
+      "commissione": 0.00,
+      "reasoning": "Prezzo validato sul close del 01 dic ($463.70). Il 02 dic indicazioni di forte correzione (articoli citano -12% intraday) su short report e chip sector selloff. Prezzi Dec 02 non confermati con 2 fonti. Alto rischio a breve termine. 52wk range $188-$658.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Seeking Alpha (close 01 dic)", "price": 463.70},
+          {"name": "JournalArta (intraday 01 dic)", "price": 460.49}
+        ],
+        "spread_pct": 0.69,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ASML",
+      "type": "stock_eu",
+      "price": 1325.88,
+      "change_24h": "-0.99%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Blockchain.news: JPMorgan alza focus su domanda AI con target €2,100. ASML testa supporto a $1,319. 52wk range $1,010-$2,000. Morningstar: Amsterdam listing €1,210.80 il 02 dic.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 1325.88,
+      "stop_loss": 1286.10,
+      "target": 1392.17,
+      "commissione": 0.00,
+      "reasoning": "Fortemente sovravenduto dal massimo 52wk ($2,000 a $1,325, -34%). JPMorgan focus su domanda AI con target €2,100 potenziale catalizzatore. Rischio: contesto macro semiconductor bearish e rialzo tassi Fed.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Blockchain.news (intraday 02 dic)", "price": 1319.26},
+          {"name": "StockAnalysis (close 01 dic)", "price": 1332.50}
+        ],
+        "spread_pct": 1.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "RACE",
+      "type": "stock_eu",
+      "price": 397.91,
+      "change_24h": "-1.44%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Yahoo Finance: Ferrari chiude a $396.51 il 01 dic (-1.44%). CNBC/Robinhood: $399.31 intraday. Prossimi earnings: 09 feb 2027. 52wk range $312.51-$437.15.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 397.91,
+      "stop_loss": 385.97,
+      "target": 417.81,
+      "commissione": 0.00,
+      "reasoning": "Trend ribassista da massimo $437 (21 ago) a $397 attuale (-9%). Nessun catalizzatore specifico identificato per inversione. Prossimo earnings Feb 2027 potenziale trigger. Stock di qualita ma sotto pressione macro.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "CNBC/Robinhood (01-02 dic)", "price": 399.31},
+          {"name": "Yahoo Finance (close 01 dic)", "price": 396.51}
+        ],
+        "spread_pct": 0.70,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "STLA",
+      "type": "stock_eu",
+      "ticker_note": "STLAM e il ticker Milano (EUR). NYSE ticker corretto per Stellantis e STLA (USD). Analisi su STLA.",
+      "price": 3.68,
+      "change_24h": "-3.20% (Milano STLAM; NYSE STLA in calo allineato)",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo - alto sell (US sales data -18.8%, multipli downgrades broker)",
+      "news": "Reuters: immatricolazioni USA Stellantis -18.8%, Banca Akros cita calo significativo. HSBC e Citi tagliano price target. Morgan Stanley Underweight da sett 2026. 52wk range $3.34-$12.22.",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 3.68,
+      "stop_loss": 3.79,
+      "target": 3.50,
+      "commissione": 0.00,
+      "reasoning": "Multipli downgrades (Morgan Stanley Underweight, HSBC, Citi), immatricolazioni USA -18.8% per Q4 2026, vicino a minimo 52wk ($3.34). Pressione ribassista sostenuta da fondamentali deboli e settore auto europeo in difficolta.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Robinhood (02 dic)", "price": 3.67},
+          {"name": "De Belegger (02 dic, 15:53 ET)", "price": 3.69}
+        ],
+        "spread_pct": 0.54,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GLD",
+      "type": "etf_commodity",
+      "price": 332.18,
+      "change_24h": "+0.94%",
+      "trend_5d": "rialzista (questa settimana; ribassista lungo termine)",
+      "volume_note": "normale",
+      "news": "Yahoo Finance: oro mantiene guadagni settimanali per 3° giorno consecutivo (02 dic). Spot gold ~$3.623/oz (+0.5% el 01 dic). Deflussi ETF gold ($2.2B settimanali, GLD -$1.37B in 30 gg). Rialzo tassi Fed atteso 8-9 dic.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 332.18,
+      "stop_loss": 325.54,
+      "target": 345.47,
+      "commissione": 0.00,
+      "reasoning": "Recovery a breve da minimo $313.96 (25 nov). Tensioni geopolitiche (Stretto di Hormuz) supportano safe haven. Ma deflussi ETF ($1.37B da GLD in 30 gg) e atteso rialzo tassi Fed 8-9 dic pesano sul medio termine. Approccio neutro.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "MarketAlleys (close 01 dic)", "price": 330.62},
+          {"name": "Fidelity (intraday 02 dic, 10:39 AM ET)", "price": 333.74}
+        ],
+        "spread_pct": 0.94,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SLV",
+      "type": "etf_commodity",
+      "price": 39.50,
+      "change_24h": "+2.49%",
+      "trend_5d": "rialzista",
+      "volume_note": "normale",
+      "news": "Rio Times: commodity rally su geopolitica (Stretto di Hormuz). Argento spot ~$42.80-$43.50/oz. Rimbalzo da minimo 52wk $34.48 (25 nov). 52wk range $34.48-$109.83.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 39.50,
+      "stop_loss": 38.71,
+      "target": 41.08,
+      "commissione": 0.00,
+      "reasoning": "Rally commodity supportato da news Stretto di Hormuz (+2.49% intraday il 02 dic). Rimbalzo da minimo 52wk. Attenzione: spread fonti 2.43% (affidabilita MEDIA) e rialzo tassi Fed atteso e headwind per metalli preziosi.",
+      "data_real": false,
+      "price_validation": {
+        "sources": [
+          {"name": "MarketAlleys premarket (01 dic close/02 dic pre-market)", "price": 39.02},
+          {"name": "Fidelity (intraday 02 dic, 11:06 AM ET)", "price": 39.98}
+        ],
+        "spread_pct": 2.43,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "USO",
+      "type": "etf_commodity",
+      "price": 143.53,
+      "change_24h": "+4.42%",
+      "trend_5d": "rialzista",
+      "volume_note": "anomalo - alto (attacchi Stretto di Hormuz, +4.42% el 01 dic)",
+      "news": "MarketAlleys/Investing.com: USO +4.42% il 01 dic su attacchi a navi nello Stretto di Hormuz. WTI $86.41 (+4.81%), Brent $94.79 (+5%). Early Dec 2: Brent vicino a $96.",
+      "signal": "BUY",
+      "confidence": "Alto",
+      "entry": 143.53,
+      "stop_loss": 140.66,
+      "target": 149.27,
+      "commissione": 0.00,
+      "reasoning": "Forte catalizzatore geopolitico (attacchi Stretto di Hormuz) ha spinto WTI +5% il 01 dic. USO ETF +4.42% con validazione ALTA. Tensione geopolitica persistente supporta momentum rialzista oil. Rischio: de-escalation.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "MarketAlleys (close 01 dic)", "price": 143.55},
+          {"name": "Massive (intraday 01 dic, 3:44 PM ET)", "price": 143.51}
+        ],
+        "spread_pct": 0.03,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "BTC",
+      "type": "crypto",
+      "price": 59923.90,
+      "change_24h": "-2.04%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Admiral Markets: 10° giorno consecutivo di deflussi ETF spot Bitcoin (-$314M in un giorno, BlackRock IBIT -$398M). Bitcoin -25% a novembre, -30.3% YTD. Supporto critico a $60K. ATH $126.198 (ott 2025).",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 59923.90,
+      "stop_loss": 56927.71,
+      "target": 64717.81,
+      "commissione": 0.00,
+      "reasoning": "Bitcoin mantiene supporto a $60K dopo -25% a novembre. 10 giorni consecutivi di deflussi ETF spot pesano sul sentiment. Nessun catalizzatore rialzista a breve. Attesa rialzo tassi Fed 8-9 dic ulteriore headwind. Monitorare tenuta $60K.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Bitcoin.com (02 dic, 12:18 UTC)", "price": 60030.00},
+          {"name": "Fortune (02 dic, 6:45 AM ET)", "price": 59817.79}
+        ],
+        "spread_pct": 0.35,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ETH",
+      "type": "crypto",
+      "price": 1684.51,
+      "change_24h": "-1.60%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "FXStreet: Ethereum -26% a novembre, secondo mese consecutivo di perdite. Analytics Insight: mercato altcoin debole. ATH $4.950 (ago 2025). Tentativo di recupero a breve termine.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 1684.51,
+      "stop_loss": 1600.28,
+      "target": 1819.27,
+      "commissione": 0.00,
+      "reasoning": "ETH -26% a novembre, secondo mese consecutivo di perdite. Trend ribassista persistente. Recovery tentativo in corso ma headwinds: Fed rate hike, BTC sentiment bearish, deflussi ETF crypto.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Fortune (02 dic, 6:45 AM ET)", "price": 1674.97},
+          {"name": "Coinbase (02 dic)", "price": 1694.05}
+        ],
+        "spread_pct": 1.13,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SOL",
+      "type": "crypto",
+      "price": 72.85,
+      "change_24h": "-1.50% (stimato)",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "FXStreet: Solana scende intorno a $72 il 02 dic, -24% a novembre. Upgrade di rete SIMD-0512 (SHA-512 nativa nei programmi Solana) potenziale fattore positivo a medio termine.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 72.85,
+      "stop_loss": 69.21,
+      "target": 78.68,
+      "commissione": 0.00,
+      "reasoning": "SOL -24% a novembre, trend ribassista persistente. Spread fonti 2.68% (affidabilita MEDIA). Upgrade di rete SIMD-0512 e catalizzatore tecnico positivo ma non sufficiente per inversione in contesto macro bearish.",
+      "data_real": false,
+      "price_validation": {
+        "sources": [
+          {"name": "Coinbase", "price": 71.87},
+          {"name": "Crypto.com US", "price": 73.82}
+        ],
+        "spread_pct": 2.68,
+        "affidabilita": "MEDIA"
+      }
+    }
+  ],
+
+  "excluded_assets": [
+    {
+      "asset": "SAP",
+      "type": "stock_eu",
+      "motivo": "Nessun dato di prezzo confermato per dicembre 2026. Dati piu recenti trovati: $213.65 (27 nov 2026, Google Finance) e $203.40 (23 nov 2026, Seeking Alpha). Scarto temporale eccessivo e spread inter-data troppo elevato per segnale affidabile.",
+      "last_known_price": 213.65,
+      "last_known_date": "2026-11-27"
+    },
+    {
+      "asset": "STLAM",
+      "type": "stock_eu",
+      "motivo": "STLAM e il ticker della Borsa di Milano (EUR), non NYSE/Nasdaq. Il ticker NYSE corretto per Stellantis N.V. e STLA (USD). Analisi e segnale SELL condotti su STLA.",
+      "redirect": "STLA (NYSE) - incluso in signals"
+    }
+  ],
+
+  "top_opportunita": [
+    {
+      "rank": 1,
+      "asset": "USO",
+      "motivo": "Petrolio +4.42% il 01 dic su attacchi allo Stretto di Hormuz (WTI $86.41, Brent $94.79). Validazione ALTA (spread 0.03%). Forte momentum geopolitico. Rischio/rendimento +4% target, -2% SL."
+    },
+    {
+      "rank": 2,
+      "asset": "AMZN",
+      "motivo": "3° giorno consecutivo di guadagni, trend rialzista solido confermato. Prezzo $262 vs target medio analisti $326 (+24% potenziale). Validazione ALTA (spread 0.08%). Strong Buy consensus."
+    },
+    {
+      "rank": 3,
+      "asset": "ASML",
+      "motivo": "JPMorgan focus su domanda AI con target €2,100. Stock fortemente sovravenduto (da $2.000 a $1.325 in 52 settimane, -34%). Validazione ALTA (spread 1.00%). Opportunita value a medio termine."
+    }
+  ],
+
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale. Solo a scopo educativo/analitico.",
+    "capitale_ipotetico": 10000,
+    "allocazione_suggerita": {
+      "USO": "20%",
+      "AMZN": "25%",
+      "ASML": "20%",
+      "TSLA": "15%",
+      "SLV": "10%",
+      "LIQUIDITY": "10%"
+    },
+    "note_allocazione": "Posizione short STLA non inclusa nel portfolio simulato per complessita operativa. BUY signals selezionati: USO (Alto), AMZN (Medio), ASML (Medio), TSLA (Basso), SLV (Medio)."
+  }
+}
