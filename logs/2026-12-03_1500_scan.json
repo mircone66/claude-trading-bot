@@ -1,0 +1,502 @@
+{
+  "timestamp": "2026-12-03T15:00:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.00,
+    "etf": 0.00,
+    "crypto": 0.00,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Giornata risk-off del 3 dicembre 2026 dominata dall'allarme NSA su crittografia quantistica e AI, che ha innescato un crash cripto (-12-14% BTC) e volatilità nei tech. Jensen Huang testimonia al Senato USA sui chip export verso la Cina. Safe haven in forte rialzo: GLD +2.4%, SLV +3.15%. Oil in calo -2.3%. Stellantis crolla -5.8% su downgrade UBS a Sell. Meta riceve doppio upgrade analisti (Scotiabank $750 target). Tesla supportata da speculazioni merger SpaceX (odds Kalshi 75%). Fed rate hike Dec 9 prezzato al 92% di probabilità.",
+  "signals": [
+    {
+      "asset": "AAPL",
+      "type": "stock_usa",
+      "price": 351.07,
+      "change_24h": "-1.19%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo - risk-off generalizzato, vendite settore tech",
+      "news": "NSA lancia allarme quantum-AI su sicurezza crittografica; AAPL tra i firmatari (con AMZN, GOOGL, MSFT) del comunicato congiunto a sostegno degli standard post-quantum. Evercore ISI mantiene target $380 su domanda HomeView.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 351.07,
+      "stop_loss": 340.54,
+      "target": 368.62,
+      "commissione": 0.00,
+      "reasoning": "Pressione di breve da panico quantum, ma catalizzatore temporaneo; fondamentali solidi e Evercore mantiene $380 di target. Attendere stabilizzazione prima di nuovi ingressi.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Crypto.com / Blockchain.News (Dec 3 2026)", "price": 350.95},
+          {"name": "Seeking Alpha close Dec 1 2026", "price": 351.19}
+        ],
+        "spread_pct": 0.07,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "TSLA",
+      "type": "stock_usa",
+      "price": 426.25,
+      "change_24h": "+0.78%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "Assemblea annuale azionisti il 3 dic. Odds su Kalshi per merger SpaceX-Tesla superano il 75%, con possibile annuncio imminente. Motley Fool: 'SpaceX and Tesla Could Announce a Merger Soon' (Dec 2). Reuters riporta discussioni in corso.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 426.25,
+      "stop_loss": 413.46,
+      "target": 447.56,
+      "commissione": 0.00,
+      "reasoning": "Speculazione merger SpaceX è catalizzatore positivo di breve termine con alta visibilità. Unico titolo tech in territorio positivo nella giornata risk-off (Fonte: Seeking Alpha +0.78% Dec 3).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Seeking Alpha intraday Dec 3 2026 12:50 PM", "price": 427.90},
+          {"name": "Yahoo Finance / CNBC close Dec 2 2026", "price": 424.59}
+        ],
+        "spread_pct": 0.78,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NVDA",
+      "type": "stock_usa",
+      "price": 151.27,
+      "change_24h": "-0.59%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo - scrutinio Congressional genera pressione",
+      "news": "CEO Jensen Huang testimonia davanti al Senate Banking Committee sui limiti export chip verso Cina. NVDA -3.11% il 2 dic su rinnovato scrutinio export semiconductori. Michael Burry ha shortato NVDA (Motley Fool Dec 3). 1M performance: -24.37%.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 151.27,
+      "stop_loss": 146.73,
+      "target": 158.83,
+      "commissione": 0.00,
+      "reasoning": "Rischio regolatorio in corso (export controls Cina) e sentiment negativo da short Burry. Trend mensile -24%. Attendere chiarezza post-testimonianza prima di assumere posizioni.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Investing.com close Dec 2 2026", "price": 151.72},
+          {"name": "CNBC intraday Dec 3 2026 1:07 PM EST", "price": 150.82}
+        ],
+        "spread_pct": 0.59,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "MSFT",
+      "type": "stock_usa",
+      "price": 470.66,
+      "change_24h": "-1.68%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo - tech sell-off generalizzato",
+      "news": "MSFT -1.89% apertura Dec 3. Parte del consorzio tech (con AAPL, GOOGL, AMZN) che supporta NSA quantum-safe standards. FX Leaders: '$677B backlog testa $170B AI Spending Bill'. YTD -3.3% ma market cap $3.64T con forte posizione cloud.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 470.66,
+      "stop_loss": 456.54,
+      "target": 494.19,
+      "commissione": 0.00,
+      "reasoning": "Fondamentali cloud robusti ($677B backlog) ma paura quantum pesa nel breve. Consensus analisti Strong Buy con target $637. Attendere stabilizzazione mercato.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Stockanalysis Dec 3 2026 open 1:11 PM EST", "price": 468.26},
+          {"name": "Seeking Alpha Dec 2-3 2026", "price": 473.06}
+        ],
+        "spread_pct": 1.02,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMZN",
+      "type": "stock_usa",
+      "price": 260.44,
+      "change_24h": "-0.88%",
+      "trend_5d": "ribassista",
+      "volume_note": "basso - 7.69M vs avg 50.51M (early session, Robinhood)",
+      "news": "AMZN -2.30% apertura Dec 3. Firmataria statement NSA quantum-safe. AWS cloud position rimane solida. 52-week range: $196 - $287.20. Market cap ~$2.8T.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 260.44,
+      "stop_loss": 252.63,
+      "target": 273.46,
+      "commissione": 0.00,
+      "reasoning": "Pressione temporanea da risk-off e paura quantum. Posizione cloud AWS forte. Attendere stabilizzazione prima di ingresso su supporti.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Seeking Alpha intraday Dec 3 2026 12:29 PM", "price": 260.17},
+          {"name": "Yahoo Finance intraday Dec 3 2026 1:08 PM EST", "price": 260.70}
+        ],
+        "spread_pct": 0.20,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GOOGL",
+      "type": "stock_usa",
+      "price": 291.98,
+      "change_24h": "+0.24%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "GOOGL -0.45% ad apertura ma recupera. Tradingpedia: 'Alphabet holds key support as bulls confront short-term selling'. Ex-dividend date dividendo $0.22 il 7 dic 2026. 52-week range: $262.73 - $408.61.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 291.98,
+      "stop_loss": 283.22,
+      "target": 306.58,
+      "commissione": 0.00,
+      "reasoning": "Tiene il supporto chiave ($291) in giornata volatile. Dividendo in arrivo il 7 dic agisce da catalizzatore di breve. Trend mensile ribassista dall'high $408 ma supporto regge (Fonte: Tradingpedia Dec 3).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Morningstar / Massive Dec 2 2026 close", "price": 291.63},
+          {"name": "Tradingpedia Dec 3 2026 settlement", "price": 292.32}
+        ],
+        "spread_pct": 0.24,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "META",
+      "type": "stock_usa",
+      "price": 639.71,
+      "change_24h": "-1.00%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Scotiabank upgrade a Sector Outperform con target $750 (parameter.io Dec 3). Citizens JMP outperform call. Due analisti supportano il piano di spesa AI di Meta. Blockchain.News: '$656.34 resistance livello chiave'. 52-week range: $520.26 - $779.82.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 639.71,
+      "stop_loss": 620.52,
+      "target": 671.70,
+      "commissione": 0.00,
+      "reasoning": "Doppio upgrade analisti in sessione ribassista segnala convinzione forte: Scotiabank $750 target implica +17% upside dal prezzo attuale. AI spending plan validato da analisti (Fonte: parameter.io, Blockchain.News Dec 3 2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "CNBC Dec 3 2026", "price": 637.17},
+          {"name": "Robinhood intraday Dec 3 2026", "price": 642.24}
+        ],
+        "spread_pct": 0.79,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NFLX",
+      "type": "stock_usa",
+      "price": 60.16,
+      "change_24h": "-1.33%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Benzinga: 'Netflix Stock Remains Near 52-Week Low as Shares Struggle to Recover' (Dec 3). 52-week low a $56.56 toccato il 20 nov. TradingView: -37% YTD, -15.4% nell'ultimo mese. Nessun catalizzatore positivo identificato oggi.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 60.16,
+      "stop_loss": 58.36,
+      "target": 63.17,
+      "commissione": 0.00,
+      "reasoning": "Vicino al 52-week low ma nessun catalizzatore di rimbalzo visibile. Trend mensile -15.4%. Attendere segnale di inversione prima di ingresso (Fonte: Benzinga, Dec 3 2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Investing.com Dec 3 2026", "price": 60.20},
+          {"name": "CNBC close Dec 2 2026", "price": 60.12}
+        ],
+        "spread_pct": 0.13,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMD",
+      "type": "stock_usa",
+      "price": 462.44,
+      "change_24h": "+2.03%",
+      "trend_5d": "rialzista",
+      "volume_note": "anomalo - range giornaliero ampio $449-$493 su earnings bounce",
+      "news": "AMD rally +3.9% mattina Dec 3 (Investing.com). Record Q3 2026: revenue $13.38B vs stima $13.09B. Blockchain.News: 'Record Q3 growth meets technically stretched rebound'. 52-week range $188.22 - $658.52.",
+      "signal": "BUY",
+      "confidence": "Basso",
+      "entry": 462.44,
+      "stop_loss": 448.57,
+      "target": 485.56,
+      "commissione": 0.00,
+      "reasoning": "INCERTEZZA PREZZI (spread 2.03% MEDIA). Record Q3 earnings e rally mattutino +3.9% supportano la tesi rialzista. Ma validazione MEDIA e volatilità giornaliera elevata riducono confidence (Fonte: Investing.com, Blockchain.News Dec 3 2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Macrotrends close Dec 2 2026", "price": 457.75},
+          {"name": "Blockchain.News Dec 3 2026", "price": 467.13}
+        ],
+        "spread_pct": 2.03,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "ASML",
+      "type": "stock_eu",
+      "price": 1327.03,
+      "change_24h": "+1.56%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "ASML +1.56% Dec 3 (Blockchain.News). Parlamento olandese chiede agli USA di fermare nuovi export controls su ASML. JPMorgan mantiene target €2.100. YTD +16%. 52-week range: $1.010 - $1.999. Sopra pivot $1.291 con SMA50 a $1.480.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 1327.03,
+      "stop_loss": 1287.22,
+      "target": 1393.38,
+      "commissione": 0.00,
+      "reasoning": "Pressione politica olandese vs restrizioni export USA è catalizzatore positivo. +1.56% in giornata risk-off segnala forza relativa. JPMorgan target €2.100 implica ampio upside (Fonte: Blockchain.News, Google Finance Dec 3 2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Blockchain.News Dec 3 2026 close", "price": 1336.66},
+          {"name": "Morningstar Dec 2 2026", "price": 1317.39}
+        ],
+        "spread_pct": 1.45,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SAP",
+      "type": "stock_eu",
+      "price": 204.53,
+      "change_24h": "-0.71%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "SAP -0.8% per contagio da risultati deboli di Salesforce (Dec 3). Preoccupazioni su disruption AI per software tradizionale. 52-week range: $144.97 - $255.90. Consensus analisti Buy con target $284.5 (+38.9% upside).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 204.53,
+      "stop_loss": 198.39,
+      "target": 214.76,
+      "commissione": 0.00,
+      "reasoning": "Contagio Salesforce crea pressione di breve termine. Rischio AI disruption per ERP tradizionale. Target analisti $284 molto superiore al prezzo, ma nessun catalizzatore immediato (Fonte: Newsquawk Dec 3 2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Stockanalysis Dec 2 2026 12:53 PM EST", "price": 204.83},
+          {"name": "Morningstar Dec 2 2026", "price": 204.22}
+        ],
+        "spread_pct": 0.30,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "RACE",
+      "type": "stock_eu",
+      "price": 399.41,
+      "change_24h": "-1.44%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Ferrari nessuna notizia specifica trovata oggi. Yahoo Finance mostra close Dec 1 a $396.51 (-1.44%). MarketChameleon Nov 30 close $402.31. 52-week range: $312.51 - $437.15. NOTA: dato più recente disponibile è Dec 1 (nessun aggiornamento Dec 2-3 trovato).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 399.41,
+      "stop_loss": 387.43,
+      "target": 419.38,
+      "commissione": 0.00,
+      "reasoning": "Nessun catalizzatore specifico identificato oggi. Dati più recenti da Dec 1. Trend ribassista dall'high $437. Attendere conferma prima di ingresso.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance close Dec 1 2026", "price": 396.51},
+          {"name": "MarketChameleon close Nov 30 2026", "price": 402.31}
+        ],
+        "spread_pct": 1.45,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "STLA",
+      "type": "stock_eu",
+      "price": 3.655,
+      "change_24h": "-5.46%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo - downgrade e sell-off istituzionale",
+      "news": "UBS declassa a SELL con target €2.80 (-24% dal corrente). Azioni scivolate ~5.8% a €3.28 (EUR). YTD -65%. UBS teme taglio rating S&P e aumento di capitale (MilanoFinanza Dec 3). CEO Filosa al Goldman Sachs conference: free cash flow positivo solo nel 2027. Investing.com: 'bearish regime persists'.",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 3.655,
+      "stop_loss": 3.765,
+      "target": 3.472,
+      "commissione": 0.00,
+      "reasoning": "Triplo segnale negativo: downgrade UBS a SELL con target -24%, paura downgrade S&P e aumento capitale, crollo -65% YTD senza rimbalzo strutturale. CEO ammette FCF positivo non prima del 2027 (Fonte: Investing.com, MilanoFinanza Dec 3 2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance close Dec 2 2026", "price": 3.64},
+          {"name": "Robinhood Dec 2 2026", "price": 3.67}
+        ],
+        "spread_pct": 0.82,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GLD",
+      "type": "etf_commodity",
+      "price": 342.19,
+      "change_24h": "+2.46%",
+      "trend_5d": "rialzista",
+      "volume_note": "anomalo - flussi in ingresso da rotazione BTC->oro; GLD holdings saliti a 1.030 tonnellate",
+      "news": "StockAnalysis: GLD +2.46% a $343.67 il 3 dic mattina. Oro sale 2.7% a massimo 2 settimane mentre investitori escono da Bitcoin verso oro fisico (stockanalysis.com). GLD holdings +1.030 tonnes dopo forti deflussi della settimana precedente (Goldreporter). 52-week range: $313.96 - $509.70.",
+      "signal": "BUY",
+      "confidence": "Alto",
+      "entry": 342.19,
+      "stop_loss": 335.35,
+      "target": 355.88,
+      "commissione": 0.00,
+      "reasoning": "Rotazione BTC-to-gold confermata con inflows istituzionali. Massimo 2 settimane con volume elevato. Recupero dal minimo 52W $313.96 (25 nov) in corso. Catalizzatore chiaro e misurabile (Fonte: StockAnalysis, Goldreporter Dec 3 2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "CNBC after-hours Dec 2 2026", "price": 340.71},
+          {"name": "StockAnalysis Dec 3 2026 11:29 AM EST", "price": 343.67}
+        ],
+        "spread_pct": 0.86,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SLV",
+      "type": "etf_commodity",
+      "price": 40.12,
+      "change_24h": "+3.15%",
+      "trend_5d": "rialzista",
+      "volume_note": "anomalo - breakout con forte momentum; pre-market Dec 3 già a $41.52",
+      "news": "Finexus: 'Silver Surges as Soft Labor Data Ignites SLV Breakout'. Gold-silver ratio compresso da 82.4 a 79.7 (mean-reversion in corso). StockAnalysis close Dec 2 $40.25 (+3.15%). Pre-market Dec 3: $41.52. 52-week range: $34.48 - $109.83.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 40.12,
+      "stop_loss": 39.32,
+      "target": 41.72,
+      "commissione": 0.00,
+      "reasoning": "Breakout tecnico confermato con momentum +3.15% Dec 2 e pre-market Dec 3 a $41.52 (+3.5% addizionale). Gold/silver ratio mean-reversion trade attivo. Recupero da minimo 52W $34.48 (25 nov) (Fonte: Finexus, StockAnalysis Dec 2-3 2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Fidelity Dec 2 2026 11:06 AM ET", "price": 39.98},
+          {"name": "StockAnalysis close Dec 2 2026", "price": 40.25}
+        ],
+        "spread_pct": 0.67,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "USO",
+      "type": "etf_commodity",
+      "price": 142.26,
+      "change_24h": "-2.30%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "MarketAlleys: USO -2.30% a $142.11 (da $145.46 close precedente). Investing.com: 'Gold and Silver on the Rise, While Oil Spills'. Oil sotto pressione macro in contesto di rotazione risk-off verso safe haven. 52-week range: $65.99 - $171.82.",
+      "signal": "SELL",
+      "confidence": "Basso",
+      "entry": 142.26,
+      "stop_loss": 145.11,
+      "target": 136.57,
+      "commissione": 0.00,
+      "reasoning": "INCERTEZZA PREZZI (spread 1.82% MEDIA). Oil in caduta mentre safe-haven salgono. Rotazione macro sfavorevole. Trend ribassista confermato. Confidence BASSO per validazione MEDIA prezzi (Fonte: MarketAlleys, Investing.com Dec 3 2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Investing.com Dec 2 2026", "price": 143.55},
+          {"name": "Massive Dec 3 2026 9:54 AM EST", "price": 140.96}
+        ],
+        "spread_pct": 1.82,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "BTC",
+      "type": "crypto",
+      "price": 53017.00,
+      "change_24h": "-10.85%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo altissimo - liquidazioni >$2.07B nelle 24h, mercato crypto sotto $2 trilioni",
+      "news": "Crash del 3 dic: BTC a minimo 2 anni. NSA lancia allarme quantum computing su sicurezza crittografica (ufficiali: 'nessuna minaccia immediata' ma mercato reagisce). Fed rate hike Dec 9 al 92%. Standard Chartered chiama il bottom sotto $54K. 24/7WallSt: 'Bitcoin Falls Below $54,000'. NBC News: 'down from all-time high >$126,000'.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 53017.00,
+      "stop_loss": 50366.15,
+      "target": 57258.36,
+      "commissione": 0.00,
+      "reasoning": "Non inseguire il coltello in caduta: -10.85% con liquidazioni $2B+ e macro avverso (Fed hike). Paura quantum è overreaction (nessuna minaccia immediata per BTC), ma attendere stabilizzazione e conferma bottom prima di ingresso (Fonte: CoinGlass, Fortune Dec 3 2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Fortune Dec 3 2026 6:45 AM ET", "price": 52877.00},
+          {"name": "CoinGlass Dec 3 2026 (UTC+8 8:07)", "price": 53156.00}
+        ],
+        "spread_pct": 0.53,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ETH",
+      "type": "crypto",
+      "price": 1525.30,
+      "change_24h": "-8.90%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo altissimo - correlato al crash BTC, liquidazioni massive",
+      "news": "ETH a $1.524-1.526 ore 6:45-8:10 AM ET Dec 3 (Fortune, Around Prague). Trigger: allarme NSA + Fed hawkish + ETF outflows. Range giornaliero: $1.487 - $1.667. CoinGlass Dec 2 sera: $1.649 → Dec 3 mattina: $1.525 (-7.5% overnight).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 1525.30,
+      "stop_loss": 1449.04,
+      "target": 1647.32,
+      "commissione": 0.00,
+      "reasoning": "Stessa logica BTC: crash guidato da paura quantum (overreaction) ma momentum fortemente negativo. Macro avverso (Fed hike) aggiunge pressione. Attendere stabilizzazione crypto market prima di ingresso (Fonte: Fortune, Around Prague Dec 3 2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Fortune Dec 3 2026 6:45 AM ET", "price": 1526.07},
+          {"name": "Around Prague Dec 3 2026 8:10 AM ET", "price": 1524.53}
+        ],
+        "spread_pct": 0.10,
+        "affidabilita": "ALTA"
+      }
+    }
+  ],
+  "excluded_assets": [
+    {
+      "asset": "SOL",
+      "motivo": "spread fonti 4.04% > soglia 4%: CoinDesk Dec 3 4:33AM $66.39 vs Coinbase converter Dec 3 1:20PM $63.76 — volatilità intraday estrema in giornata di crash cripto"
+    }
+  ],
+  "top_opportunita": [
+    {
+      "rank": 1,
+      "asset": "GLD",
+      "motivo": "Rotazione BTC->oro confermata con inflows istituzionali, +2.46% in sessione risk-off, recupero da minimo 52W del 25 nov, holding GLD salgono a 1.030T — confidence ALTO"
+    },
+    {
+      "rank": 2,
+      "asset": "META",
+      "motivo": "Doppio upgrade analisti lo stesso giorno (Scotiabank $750 + Citizens JMP outperform) in sessione ribassista; upside implicito +17% da $640; AI spending plan validato istituzionalmente"
+    },
+    {
+      "rank": 3,
+      "asset": "SLV",
+      "motivo": "Breakout tecnico confermato da volume, gold/silver ratio mean-reversion attivo (82.4→79.7), pre-market Dec 3 già +3.5% addizionale; recupero da minimo 52W del 25 nov"
+    }
+  ],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale su Alpaca",
+    "allocazione_suggerita": {
+      "GLD": "15% — safe haven primario, alta conviction",
+      "META": "12% — catalyst forte, upside analitico chiaro",
+      "SLV": "8% — momentum confermato, posizione complementare a GLD",
+      "TSLA": "10% — merger speculation, unico tech verde oggi",
+      "ASML": "10% — forza relativa, supporto governativo olandese",
+      "BTC_HOLD": "0% — attendere stabilizzazione",
+      "ETH_HOLD": "0% — attendere stabilizzazione",
+      "STLA_SELL": "short 5% — downgrade UBS, FCF negativo fino 2027",
+      "USO_SELL": "short 5% — oil in caduta, macro avverso",
+      "CASH": "35% — riserva per opportunità su stabilizzazione cripto"
+    }
+  }
+}
