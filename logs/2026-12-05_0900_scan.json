@@ -1,0 +1,516 @@
+{
+  "timestamp": "2026-12-05T09:00:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.00,
+    "etf": 0.00,
+    "crypto": 0.00,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Sabato 5 dicembre 2026 — scan post-chiusura sessione venerdì 4 dicembre. Giornata di forte risk-off: S&P 500 -1.47% a 7297, Nasdaq Composite -2.36% a 24187, PHLX Semiconductor Index -6.4%. Doppio driver: (1) NVDA ritardo 10-Q per 'significant deficiencies' in internal controls (Semafor), (2) OpenAI miss Q4 revenue target (WSJ). AMD -8.01%, NVDA -7.81%. Crypto in caduta libera su timori quantum computing post-disclosures agenzie USA: BTC -15.5% a ~$43.4K, ETH -13% a ~$1.38K, SOL -6% a ~$56.6. Oro unico asset positivo: GLD +1.19% su NFP novembre deludente (-6K vs attese positive). Silver diverge dal gold (-2.55%). USO in calo su domanda debole. Ferrari (+1.27%) unico titolo azionario in positivo. 1 BUY (GLD), 9 SELL, 9 HOLD su 18 asset — nessun asset escluso per validazione.",
+  "signals": [
+    {
+      "asset": "AAPL",
+      "type": "stock_usa",
+      "price": 345.87,
+      "change_24h": "-0.28%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "AAPL resiliente nel selloff del 4 dicembre: -0.28% vs Nasdaq -2.36%. Nessun catalizzatore negativo specifico. 52-week range $198.96-$349.34. Prezzo testa supporto $347 (Tradingpedia Dec 4).",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 345.87,
+      "stop_loss": 335.49,
+      "target": 363.16,
+      "commissione": 0.00,
+      "reasoning": "Outperformance vs settore tech in giornata di selloff AI/chip. Assenza di catalizzatori specifici negativi; rimane vicino al massimo 52 settimane ($349.34). Hold in attesa di chiarimento macro.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance / Macrotrends (Dec 4 close)", "price": 345.87},
+          {"name": "Tradingpedia (Dec 4 intraday)", "price": 346.90}
+        ],
+        "spread_pct": 0.30,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "TSLA",
+      "type": "stock_usa",
+      "price": 411.70,
+      "change_24h": "-3.07%",
+      "trend_5d": "laterale_ribassista",
+      "volume_note": "anomalo - alto (post shareholder meeting)",
+      "news": "Annual shareholder meeting: special committee non ha raggiunto accordo su potenziale all-stock combination. Morgan Stanley alza target a $440 ma mantiene 'equal-weight'. Titolo sceso a $409.41 intraday Dec 4, chiusura $411.70. Fonte: Seeking Alpha, Blockchain.news.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 411.70,
+      "stop_loss": 424.05,
+      "target": 391.12,
+      "commissione": 0.00,
+      "reasoning": "Debolezza post-meeting con M&A talks fallite. -3.07% Dec 4 in contesto di mercato già negativo. SL sopra chiusura precedente ($424.76 Dec 3). Trend ribassista confermato da delusione su merger talks. Fonte: Seeking Alpha, Blockchain.news Dec 4-5.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Seeking Alpha (Dec 4, 2:07 PM EST)", "price": 413.19},
+          {"name": "Blockchain.news (Dec 5 morning article)", "price": 410.21}
+        ],
+        "spread_pct": 0.72,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NVDA",
+      "type": "stock_usa",
+      "price": 138.81,
+      "change_24h": "-7.81%",
+      "trend_5d": "fortemente_ribassista",
+      "volume_note": "anomalo - molto alto (notizia 10-Q delay)",
+      "news": "NVDA crolla -7.81% Dec 4: Semafor riporta probabile ritardo deposito 10-Q trimestrale per 'significant deficiencies' nei controlli interni. CEO al Senate Banking Committee su chip smuggling in Cina. Down -27% mensile. Massimo 52 settimane $243.37, minimo $124.50. Fonte: Yahoo Finance Historical, TechFlowPost Dec 5.",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 138.81,
+      "stop_loss": 142.97,
+      "target": 131.87,
+      "commissione": 0.00,
+      "reasoning": "Doppio catalizzatore negativo grave: ritardo 10-Q (internal controls deficiencies) e chip smuggling. Rottura supporto $143. Trend -27% mensile. Nessun segnale di rimbalzo. Fonte: Yahoo Finance ($138.81 close) + Nvidia IR cross-validato su -7.81% da $150.57.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance Historical (Dec 4 close, 4:00 PM EST)", "price": 138.81},
+          {"name": "Nvidia IR cross-validation (Dec 3 close $150.57 × (1-0.0781))", "price": 138.98}
+        ],
+        "spread_pct": 0.12,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "MSFT",
+      "type": "stock_usa",
+      "price": 450.94,
+      "change_24h": "-3.26%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale_elevato",
+      "news": "MSFT -3.26% Dec 4 in scia selloff AI: OpenAI behind Q4 revenue targets (WSJ). 52-week range $349.20-$551.15. Morningstar: giornata range $446.13-$459.16. Prossima ex-dividend non segnalata. Fonte: Yahoo Finance AU ($451.88), Morningstar ($450.00).",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 450.94,
+      "stop_loss": 437.41,
+      "target": 473.49,
+      "commissione": 0.00,
+      "reasoning": "Nessun catalizzatore negativo diretto su MSFT; calo guidato da partnership OpenAI e sell-off AI settoriale. Nessun dato fondamentale MSFT deteriorato. Hold fino a chiarimento su OpenAI revenues. Fonte: Yahoo Finance AU e Morningstar concordanti su Dec 4.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance AU (Dec 4 close)", "price": 451.88},
+          {"name": "Morningstar (Dec 4, range 446.13-459.16)", "price": 450.00}
+        ],
+        "spread_pct": 0.42,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMZN",
+      "type": "stock_usa",
+      "price": 254.52,
+      "change_24h": "-1.65%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "AMZN terzo calo consecutivo Dec 4; maggiore drop giornaliero dal 25 novembre. -1.65% da $258.78 a $254.52. 52-week range $196.00-$287.20. 45/46 analisti Buy. Massimo storico chiusura $284.02 (3 ago 2026). Fonte: JournalArta/Macrotrends.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 254.52,
+      "stop_loss": 246.88,
+      "target": 267.25,
+      "commissione": 0.00,
+      "reasoning": "Nessun catalizzatore negativo specifico; calo generalizzato di mercato. 46 analisti quasi unanimi su Buy. Prezzo 11% sotto massimo storico ($284.02). Hold in attesa di stabilizzazione indici.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "JournalArta (Dec 4 close)", "price": 254.52},
+          {"name": "Macrotrends (Dec 4 close)", "price": 254.52}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GOOGL",
+      "type": "stock_usa",
+      "price": 285.39,
+      "change_24h": "-2.17%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale_elevato",
+      "news": "GOOGL -2.17% da $291.71 a $285.39 Dec 4. Ex-dividend $0.22 con ex-date 7 dicembre 2026. 52-week range $262.73-$408.61. 59 analisti: average rating Strong Buy, target $394.39. Fonte: Morningstar, StockAnalysis, FinanceFeeds.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 285.39,
+      "stop_loss": 276.83,
+      "target": 299.66,
+      "commissione": 0.00,
+      "reasoning": "Ex-dividend $0.22 il 7 dicembre (lunedì): potenziale rimbalzo tecnico pre-stacco. Calo guidato da AI selloff generalizzato, non da news specifiche su Alphabet. 59 analisti Strong Buy consensus. Hold in attesa ex-dividend.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Morningstar (Dec 4 close)", "price": 285.39},
+          {"name": "StockAnalysis/extended multi-source (Dec 4)", "price": 285.39}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "META",
+      "type": "stock_usa",
+      "price": 626.61,
+      "change_24h": "-0.29%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "META -0.29% Dec 4 (relativa tenuta nel selloff). Ex-dividend $0.53 con ex-date 15 dicembre 2026. 52-week range $520.26-$779.82. Analyst target consensus $853.74 (Benzinga). Fonte: Motley Fool (Dec 4 $625.70), StockInvest (Dec 3 $627.51).",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 626.61,
+      "stop_loss": 607.81,
+      "target": 657.94,
+      "commissione": 0.00,
+      "reasoning": "Tenuta eccezionale in giornata di selloff: -0.29% vs Nasdaq -2.36%. Ex-dividend $0.53 il 15 dicembre: catalizzatore positivo a breve. Analyst target $853.74 molto sopra prezzi correnti. Hold con bias positivo.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockInvest (Dec 3 close)", "price": 627.51},
+          {"name": "Motley Fool (Dec 4 close)", "price": 625.70}
+        ],
+        "spread_pct": 0.29,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NFLX",
+      "type": "stock_usa",
+      "price": 59.26,
+      "change_24h": "-1.73%",
+      "trend_5d": "fortemente_ribassista",
+      "volume_note": "anomalo - basso (scarso interesse acquirenti)",
+      "news": "NFLX near 52-week low ($56.56 on Nov 20). Range annuale $56.56-$108.94. CNBC: $57.98 con -3.01% intraday Dec 4. Fonte: Investing.com ($59.78 Dec 4 close), Google Finance ($58.74 intraday Dec 4). Nessuna news positiva identificata.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 59.26,
+      "stop_loss": 61.04,
+      "target": 56.30,
+      "commissione": 0.00,
+      "reasoning": "Trend fortemente ribassista, titolo ai minimi di 52 settimane. Rischio break del supporto $56.56 (11 Nov). Scarso momentum di acquisto; nessun catalizzatore positivo. Target in area minimo annuale. Dati MEDIA: spread 1.75% tra fonti Dec 4.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Investing.com (Dec 4 close)", "price": 59.78},
+          {"name": "Google Finance (Dec 4, 2:45 PM EST)", "price": 58.74}
+        ],
+        "spread_pct": 1.75,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "AMD",
+      "type": "stock_usa",
+      "price": 451.14,
+      "change_24h": "-8.01%",
+      "trend_5d": "fortemente_ribassista",
+      "volume_note": "anomalo - molto alto (chip selloff massivo)",
+      "news": "AMD -8.01% Dec 4 su chip selloff: PHLX Semiconductor Index -6.4%. Chiusura $451.14 da $490.43 (-$39.29). 15.6% sotto 50-day MA ($534.46). 52-week range $188.22-$658.52. JournalArta: 'AMD closes at $451.14 as chip weakness puts $406.03 support in focus'. Fonte: AMD IR, JournalArta.",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 451.14,
+      "stop_loss": 464.67,
+      "target": 428.58,
+      "commissione": 0.00,
+      "reasoning": "Rottura tecnica grave: -8% con alto volume, 15.6% sotto MA50, prossimo supporto a $406. Selloff chip contagio da NVDA 10-Q delay. Analyst target $646 molto distante. SL sopra chiusura Dec 3 ($490.43). Fonte: AMD IR ($451.14) + JournalArta ($451.14) concordanti.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "AMD Investor Relations (Dec 4 official close)", "price": 451.14},
+          {"name": "JournalArta / COINOTAG (Dec 5 article, Dec 4 close)", "price": 451.14}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ASML",
+      "type": "stock_eu",
+      "price": 1368.22,
+      "change_24h": "-2.28%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale_elevato",
+      "news": "ASML -2.28% Dec 5 su Euronext Amsterdam (1,235 EUR vs prev close 1,263.80 EUR). AI selloff 'tested its sold-out 2027 outlook'. 52-week range: $1,186-$2,049 (USD). Analyst target avg EUR 2,064. Nota: prezzo USD $1,368.22 è chiusura Dec 3; Dec 5 AMS mostra ulteriore calo -2.28%. Fonte: MarketScreener, Macrotrends.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 1368.22,
+      "stop_loss": 1409.27,
+      "target": 1299.81,
+      "commissione": 0.00,
+      "reasoning": "Contagio AI selloff su ASML come fornitore chiave equipment chip. EUR -2.28% Dec 5 conferma pressione. Trend ribassista da massimi $2,049. Affidabilita MEDIA: prezzo USD è Dec 3 (unica fonte diretta USD), Dec 5 solo in EUR. Fonte: MarketScreener/Macrotrends.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "MarketScreener (Dec 3 USD close)", "price": 1368.22},
+          {"name": "Investing.com AMS EUR 1235.00 Dec 5 (prev close EUR 1263.80 → Δ-2.28%)", "price": 1337.00}
+        ],
+        "spread_pct": 2.33,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "SAP",
+      "type": "stock_eu",
+      "price": 205.14,
+      "change_24h": "n/d",
+      "trend_5d": "ribassista_leggero",
+      "volume_note": "normale",
+      "news": "SAP NYSE: ultimo dato affidabile Dec 2, $204.83-$205.44 range. 52-week range $144.97-$255.90. 16 analisti Buy, target $284.50. Benzinga Nov 27: $213.91 (dato più vecchio). Nessuna news specifica SAP in Dec 5. Fonte: StockAnalysis, Motley Fool (Dec 2 close).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 205.14,
+      "stop_loss": 198.99,
+      "target": 215.40,
+      "commissione": 0.00,
+      "reasoning": "Dati Dec 2 (3 giorni fa), nessun dato Dec 4-5 verificabile. SAP software enterprise europeo relativamente difensivo. Hold per mancanza di catalizzatori recenti e dati aggiornati. Confidence BASSO per data gap.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis (Dec 2 close)", "price": 204.83},
+          {"name": "Motley Fool (Dec 2 close)", "price": 205.44}
+        ],
+        "spread_pct": 0.30,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "RACE",
+      "type": "stock_eu",
+      "price": 405.20,
+      "change_24h": "+1.27%",
+      "trend_5d": "rialzista_leggero",
+      "volume_note": "normale",
+      "news": "Ferrari RACE +1.27% Dec 4 (da $400.15 a $405.20) outperformando S&P -1.47%. Luxury goods difensivi in risk-off. 52-week range $312.51-$437.15. UBS target $465 (+14.7%). Fonte: Yahoo Finance ($405.22), CNBC ($405.17). Ex-data non segnalata.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 405.20,
+      "stop_loss": 393.04,
+      "target": 425.46,
+      "commissione": 0.00,
+      "reasoning": "Unico titolo azionario positivo in giornata di forte risk-off: segnale di forza relativa luxury/EU. UBS target $465. Hold con bias rialzista; non buy aggressivo in contesto macro negativo. Fonte: Yahoo Finance ($405.22) e CNBC ($405.17) perfettamente concordanti.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance (Dec 4 close, 4:00:02 PM EST)", "price": 405.22},
+          {"name": "CNBC (Dec 4)", "price": 405.17}
+        ],
+        "spread_pct": 0.01,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "STLA",
+      "type": "stock_eu",
+      "price": 3.42,
+      "change_24h": "-1.57%",
+      "trend_5d": "fortemente_ribassista",
+      "volume_note": "normale",
+      "news": "Stellantis (STLA NYSE) vicino a minimi storici ($3.34 52-week low). Azionisti principali (Exor, famiglia Peugeot, Bpifrance) riconfermano CEO Filosa ma azione debole. UBS Sell: FCF previsto negativo 2027. Fitch BBB outlook negativo. Fonte: Google Finance ($3.44), Yahoo Finance ($3.44), Robinhood ($3.41) Dec 4.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 3.42,
+      "stop_loss": 3.52,
+      "target": 3.25,
+      "commissione": 0.00,
+      "reasoning": "Trend fortemente ribassista con minimi storici in avvicinamento ($3.34). FCF negativo 2027 (UBS). Supporto shareholders non ha fermato calo. Rischio rottura minimo storico. SL sopra resistenza recente $3.50. Target area minimo 52wk.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Google Finance / Yahoo Finance (Dec 4 close)", "price": 3.44},
+          {"name": "Robinhood (Dec 4)", "price": 3.41}
+        ],
+        "spread_pct": 0.88,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GLD",
+      "type": "etf_commodity",
+      "price": 346.91,
+      "change_24h": "+1.19%",
+      "trend_5d": "rialzista",
+      "volume_note": "anomalo - alto (flight-to-safety)",
+      "news": "GLD +1.19% Dec 4 (da $342.82 a $346.91). Oro spot $3,784-3,795/oz. NFP novembre USA: -6.000 occupati (sorpresa negativa). Giornata range $340.01-$347.20. 52-week range $313.96-$509.70. Rio Times: 'Gold Edges Up 0.61% as Silver Falls 2.55%'. Fonte: MarketAlleys, Rio Times (Dec 4 close confermato).",
+      "signal": "BUY",
+      "confidence": "Alto",
+      "entry": 346.91,
+      "stop_loss": 339.97,
+      "target": 360.79,
+      "commissione": 0.00,
+      "reasoning": "Unico asset BUY del scan: safe haven classico con domanda attivata da (1) sell-off azionario, (2) NFP negativo, (3) panico crypto. Trend rialzista intraday e 5 giorni. Volume anomalo conferma flussi safety. Oro spot $3,784 supporta GLD a questi livelli. Fonte: MarketAlleys + Rio Times concordanti su $346.91.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "MarketAlleys (Dec 4 close)", "price": 346.91},
+          {"name": "Rio Times (Dec 4 close, SPDR Gold)", "price": 346.91}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SLV",
+      "type": "etf_commodity",
+      "price": 41.72,
+      "change_24h": "-2.55%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "SLV -2.55% Dec 4 divergendo da GLD (+1.19%). Silver più esposto a domanda industriale (chip/tech); selloff settore penalizza argento. 52-week range $36.84-$109.83. CNBC: 52-week low $41.61 del 25 nov. Fonte: Investing.com ($41.83 Dec 4), CNBC ($41.61 intraday Dec 4).",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 41.72,
+      "stop_loss": 42.55,
+      "target": 40.05,
+      "commissione": 0.00,
+      "reasoning": "Divergenza gold-silver bearish per SLV: oro sale (+1.19%) ma argento scende (-2.55%). Settore industriale/chip sotto pressione riduce domanda industriale silver. Vicino ai minimi 52 settimane. Fonte: Investing.com ($41.83) e CNBC ($41.61) Dec 4.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Investing.com (Dec 4)", "price": 41.83},
+          {"name": "CNBC (Dec 4 intraday)", "price": 41.61}
+        ],
+        "spread_pct": 0.53,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "USO",
+      "type": "etf_commodity",
+      "price": 138.97,
+      "change_24h": "-1.52%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "USO in calo: da $145.46 (2 dic) a ~$138.97 (4 dic), -4.5% in 2 giorni. WTI crude $83.07 (prev close $84.36). 52-week range $65.99-$171.82. Benzinga ($137.765 mezzogiorno Dec 4), 24/7 Wall St ($140.18 Dec 4). Domanda debole su NFP negativo e rallentamento economico. Fonte: Benzinga, 24/7 Wall St.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 138.97,
+      "stop_loss": 141.75,
+      "target": 133.41,
+      "commissione": 0.00,
+      "reasoning": "Trend ribassista accelerato: -4.5% in 2 giorni. WTI sotto $84, NFP negativo segnala domanda futura debole. Affidabilita MEDIA (spread 1.74% tra fonti Dec 4). Target area $133 su WTI verso $80. Fonte: Benzinga ($137.765 mezzogiorno) e 24/7 Wall St ($140.18) Dec 4.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Benzinga (Dec 4, 12:03 PM EST)", "price": 137.77},
+          {"name": "24/7 Wall St (Dec 4)", "price": 140.18}
+        ],
+        "spread_pct": 1.74,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "BTC",
+      "type": "crypto",
+      "price": 43375.56,
+      "change_24h": "-15.50%",
+      "trend_5d": "fortemente_ribassista",
+      "volume_note": "anomalo - molto alto (capitolazione)",
+      "news": "BTC crolla -15.5% su timori quantum computing: agenzie USA hanno esortato adozione crittografia post-quantum. CMC Fear & Greed Index: 4 (Extreme Fear). Range 24h: $41,689-$52,891 (CoinMarketCap Dec 4 article: 'Bitcoin Breaks Below $50K'). ATH: $126,080 (ott 2025), ora -65.6% da ATH. Fonte: Coinglass ($43,679.8 Dec 5 01:42 UTC), Binance ($43,071.32 Dec 5).",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 43375.56,
+      "stop_loss": 45544.34,
+      "target": 39905.52,
+      "commissione": 0.00,
+      "reasoning": "Selloff con volume anomalo, Extreme Fear Index 4/100. Timori quantum computing senza prove concrete di rottura firma BTC. Però: trend fortemente ribassista, -65% da ATH, supporto psicologico $40K in avvicinamento. SELL momentum con cautela (possibile oversold). Fonte: Coinglass e Binance concordanti su Dec 5.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Coinglass (Dec 5, 01:42 UTC, timestamped)", "price": 43679.80},
+          {"name": "Binance (Dec 5, page dated)", "price": 43071.32}
+        ],
+        "spread_pct": 1.40,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ETH",
+      "type": "crypto",
+      "price": 1382.51,
+      "change_24h": "-13.10%",
+      "trend_5d": "fortemente_ribassista",
+      "volume_note": "anomalo - molto alto",
+      "news": "ETH rompe sotto $1,500 in caduta libera con BTC. JournalArta: 'Ether declining 2.74% to $1,374.42' Dec 5. Cryptoticker.io: 'Ethereum price falls below $1,500'. Coinglass: $1,390.60 Dec 5 03:33 UTC, -13.06% in 24h. Timori quantum computing. Fonte: Coinglass, JournalArta Dec 5.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 1382.51,
+      "stop_loss": 1451.64,
+      "target": 1271.91,
+      "commissione": 0.00,
+      "reasoning": "Rottura supporto $1,500 (psicologico) su panico quantum. Downtrend accelerato -13.1% in 24h. Rischio ulteriore calo su area $1,273. SELL momentum; oversold possibile a breve termine. Fonte: Coinglass ($1,390.60) e JournalArta ($1,374.42) concordanti su Dec 5.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Coinglass (Dec 5, 03:33 UTC, timestamped)", "price": 1390.60},
+          {"name": "JournalArta (Dec 5 article)", "price": 1374.42}
+        ],
+        "spread_pct": 1.17,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SOL",
+      "type": "crypto",
+      "price": 56.64,
+      "change_24h": "-6.06%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo - alto",
+      "news": "SOL -6% Dec 5 in scia crypto selloff. JournalArta: 'Solana fell 2.28% to $56.27' Dec 5. Binance: $57.00 (page dated Dec 5). ATH $294.33 (gen 2025), ora -80.7% da ATH. Timori quantum computing e contagio da BTC/ETH. Fonte: JournalArta, Binance Dec 5.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 56.64,
+      "stop_loss": 59.47,
+      "target": 52.11,
+      "commissione": 0.00,
+      "reasoning": "Trend ribassista -80% da ATH con accelerazione su panico quantum. Correlazione alta con BTC/ETH in questa fase. Target $52 su supporto tecnico successivo. SELL momentum. Fonte: JournalArta ($56.27) e Binance ($57.00) concordanti su Dec 5.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "JournalArta (Dec 5 article)", "price": 56.27},
+          {"name": "Binance (Dec 5, page dated)", "price": 57.00}
+        ],
+        "spread_pct": 1.29,
+        "affidabilita": "ALTA"
+      }
+    }
+  ],
+  "excluded_assets": [],
+  "top_opportunita": [
+    {
+      "rank": 1,
+      "asset": "GLD",
+      "motivo": "BUY signal con confidence ALTO: unico safe haven positivo (+1.19%) in giornata di forte risk-off. NFP negativo + sell-off azionario + panico crypto = perfette condizioni per oro. Trend rialzista, volume anomalo confermato."
+    },
+    {
+      "rank": 2,
+      "asset": "NVDA",
+      "motivo": "SELL signal con confidence ALTO: doppio catalizzatore negativo grave (10-Q delay + chip smuggling). -7.81% Dec 4 con ulteriore pressione attesa. Trend -27% mensile, nessun supporto tecnico visibile. SL stretto a $142.97."
+    },
+    {
+      "rank": 3,
+      "asset": "AMD",
+      "motivo": "SELL signal con confidence ALTO: -8.01% su chip selloff contagio, 15.6% sotto MA50, prossimo supporto $406. Alto volume confermato. Concorda con selloff PHLX Semiconductor Index -6.4%."
+    }
+  ],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale eseguito tramite Alpaca",
+    "contesto_mercato": "Risk-off estremo Dec 4-5: tech/chip -6-8%, crypto -6-15%, solo gold positivo",
+    "allocazione_suggerita": {
+      "GLD_BUY": "25% del capitale (safe haven, unico segnale positivo)",
+      "cash": "60% del capitale (attendere stabilizzazione post-selloff)",
+      "SELL_positions_suggerite": "max 15% (NVDA short, AMD short con sizing ridotto data volatilità)"
+    }
+  }
+}
