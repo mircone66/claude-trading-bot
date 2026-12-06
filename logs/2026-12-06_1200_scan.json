@@ -1,0 +1,529 @@
+{
+  "timestamp": "2026-12-06T12:00:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "note_mercato": "Domenica 6 dicembre 2026 - mercati chiusi. Prezzi riferiti all'ultima sessione disponibile (venerdì 4 dicembre o after-hours 5 dicembre). Settimana caratterizzata da forte sell-off AI/tech, crollo crypto, rally metalli preziosi. Fed meeting atteso la prossima settimana.",
+  "commissioni": {
+    "azioni_usa": 0.00,
+    "etf": 0.00,
+    "crypto": 0.00,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Settimana di forte risk-off: Nasdaq giù ~2% giovedì-venerdì guidato da NVDA (-7.8%) e AMD (-8%) su dubbi redditività AI e rinvio 10-Q NVDA con probe su Jensen Huang. Report WSJ: ricavi OpenAI stagnanti. Jobs report USA deludente (-6K vs attesi +88K), ma Fed hike ancora atteso. Metalli preziosi in rally: oro a $3.795 spot (+3.9% weekly), argento +6.1%. Crypto crollo storico: BTC -27% weekly, breccia sotto realized price $52.250 per prima volta dal 2023; parziale recupero domenica. STLAM ai minimi storici, UBS downgrade a Sell. SAP e RACE tengono meglio del settore.",
+  "signals": [
+    {
+      "asset": "AAPL",
+      "type": "stock_usa",
+      "price": 345.41,
+      "change_24h": "-0.30%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Apple relativamente resiliente nel sell-off tech; chiude a ~$345.87 venerdì. Nessun catalizzatore specifico negativo. 52W range: $243.42-$360.83.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 345.41,
+      "stop_loss": 335.05,
+      "target": 362.68,
+      "commissione": 0.00,
+      "reasoning": "AAPL tiene meglio dei peer tecnologici (-0.3% vs Nasdaq -2%). Attesa stabilizzazione mercato prima di aprire posizione long. Supporto a $340 area.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Robinhood (06/12/2026)", "price": 344.94},
+          {"name": "Yahoo Finance / CNBC close 04/12/2026", "price": 345.87}
+        ],
+        "spread_pct": 0.27,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "TSLA",
+      "type": "stock_usa",
+      "price": 407.99,
+      "change_24h": "-3.32%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo alto",
+      "news": "TSLA scende -3.32% venerdì dopo annual meeting deludente: nessun annuncio merger SpaceX, nessuna guidance aggiornata. Settimana ribassista complessiva. 52W range: $297.38-$498.83.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 407.99,
+      "stop_loss": 395.75,
+      "target": 428.39,
+      "commissione": 0.00,
+      "reasoning": "Pressione venditrice post annual meeting ma trend di medio termine ancora intatto. Manca catalizzatore positivo a breve. Monitorare area supporto $400.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Google Finance / Investing.com close 04/12/2026", "price": 410.65},
+          {"name": "Robinhood (05/12/2026)", "price": 405.32}
+        ],
+        "spread_pct": 1.31,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NVDA",
+      "type": "stock_usa",
+      "price": 133.63,
+      "change_24h": "-7.84%",
+      "trend_5d": "fortemente_ribassista",
+      "volume_note": "anomalo molto alto (+180% media 20g stimato)",
+      "news": "NVDA crolla -7.84% dopo rinvio formale 10-Q, dichiarazione di internal-control weaknesses e allargamento probe del board su Jensen Huang. Testimonianza al Senato deludente. WSJ: ricavi OpenAI stagnanti penalizzano il settore AI. After-hours ulteriore calo a ~$133.63.",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 133.63,
+      "stop_loss": 137.64,
+      "target": 126.95,
+      "commissione": 0.00,
+      "reasoning": "Crisi governance severa: rinvio 10-Q + probe CEO = red flag fondamentale. AI demand story in discussione (OpenAI revenue miss). Rischio rerating multiplo. Fonte: Motley Fool 04/12, Investing.com.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Robinhood (06/12/2026 intraday)", "price": 133.63},
+          {"name": "CNBC / Yahoo Finance after-hours 04/12/2026", "price": 133.63}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "MSFT",
+      "type": "stock_usa",
+      "price": 448.25,
+      "change_24h": "-3.66%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo alto",
+      "news": "MSFT -3.66% venerdì, scende da $467 a $450 su sell-off tech generalizzato e dubbi AI. After-hours a $446.49. P/E 23.49, 52W range: $349.20-$559.15.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 448.25,
+      "stop_loss": 434.80,
+      "target": 470.66,
+      "commissione": 0.00,
+      "reasoning": "Correzione tecnica post-eccessi ma fondamentali solidi. Attesa conferma supporto a $443-446. Fed meeting la prossima settimana potrebbe aumentare volatilità.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance close 04/12/2026", "price": 450.00},
+          {"name": "Robinhood / CNBC after-hours", "price": 446.49}
+        ],
+        "spread_pct": 0.79,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMZN",
+      "type": "stock_usa",
+      "price": 254.52,
+      "change_24h": "-1.65%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "AMZN -1.65% venerdì, chiude a $254.52 su broad market selloff. Amazon in trattative per lancio Blue Origin $13B bond deal. 52W range: $196.00-$287.20. Target consensus: $331.70.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 254.52,
+      "stop_loss": 246.88,
+      "target": 267.25,
+      "commissione": 0.00,
+      "reasoning": "Correzione contenuta rispetto ai peer; supporto a $252. Blue Origin deal potenzialmente positivo per diversificazione. Attesa stabilizzazione Nasdaq.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "JournalArta / Google Finance 05/12/2026", "price": 254.52},
+          {"name": "Vested Finance / Seeking Alpha 04/12/2026", "price": 254.03}
+        ],
+        "spread_pct": 0.19,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GOOGL",
+      "type": "stock_usa",
+      "price": 281.90,
+      "change_24h": "-2.17%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "GOOGL -2.17% venerdì, close $285.39 poi after-hours $281.89. Ex-dividend date: 7 dicembre 2026. 52W range: $262.73-$408.61. Market cap $3.49T.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 281.90,
+      "stop_loss": 273.44,
+      "target": 295.99,
+      "commissione": 0.00,
+      "reasoning": "GOOGL stacca dividendo domani (07/12). Correzione tecnica in linea con settore. Supporto a $262 (52W low). Attesa chiarimento scenario macro Fed.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Robinhood (06/12/2026)", "price": 281.89},
+          {"name": "CNBC after-hours 05/12/2026", "price": 281.90}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "META",
+      "type": "stock_usa",
+      "price": 625.70,
+      "change_24h": "-0.29%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "META tiene meglio dei peer: solo -0.29% venerdì. Market cap $1.60T. After-hours $617.90 (-1.25%). 52W range: $520.26-$779.82. Target medio analisti: $852.78 (+36%).",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 625.70,
+      "stop_loss": 606.93,
+      "target": 656.99,
+      "commissione": 0.00,
+      "reasoning": "Relativa forza rispetto al settore tech: solo -0.29% vs Nasdaq -2%. Target analisti molto sopra prezzi correnti. Attesa segnale di inversione trend settimanale.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Seeking Alpha / Yahoo Finance close 04/12/2026", "price": 625.70},
+          {"name": "CNBC (05/12/2026)", "price": 625.75}
+        ],
+        "spread_pct": 0.01,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NFLX",
+      "type": "stock_usa",
+      "price": 57.96,
+      "change_24h": "-3.00%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo alto",
+      "news": "NFLX ai minimi di periodo: $57.96, vicino al 52W low di $56.56. CNBC mostra close ~$57.93 venerdì -3%. 52W range: $56.56-$108.95. Beta: 1.63.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 57.96,
+      "stop_loss": 56.22,
+      "target": 60.86,
+      "commissione": 0.00,
+      "reasoning": "NFLX vicino a 52W lows ($56.56): area di potenziale supporto critico. Rischio rottura al ribasso con ulteriore perdita -13% possibile. Nessun catalizzatore positivo identificato a breve.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance close 04/12/2026", "price": 57.98},
+          {"name": "CNBC (05/12/2026)", "price": 57.93}
+        ],
+        "spread_pct": 0.09,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMD",
+      "type": "stock_usa",
+      "price": 451.14,
+      "change_24h": "-8.02%",
+      "trend_5d": "fortemente_ribassista",
+      "volume_note": "anomalo molto alto",
+      "news": "AMD crolla -8.02% su dubbi redditività AI e contagio da NVDA. After-hours ulteriore -2% a $441.10. JournalArta: 'chip weakness puts $406 support in focus'. 52W range: $188.22-$658.52.",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 451.14,
+      "stop_loss": 464.67,
+      "target": 428.58,
+      "commissione": 0.00,
+      "reasoning": "Seconda giornata di forte selling: -8% + after-hours -2%. AI demand repricing in corso dopo report OpenAI revenues. Prossimo supporto a $406. Fonte: JournalArta 05/12, Yahoo Finance.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance / Google Finance close 04/12/2026", "price": 451.14},
+          {"name": "Motley Fool / Morningstar 04/12/2026", "price": 451.14}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ASML",
+      "type": "stock_eu",
+      "price": 1324.71,
+      "change_24h": "-3.08%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo alto",
+      "news": "ASML -3.08% su contagio da report OpenAI revenue stagnanti. Deutsche Bank taglia PT da €2.150 a €1.750 (Buy). JPMorgan stima rischio revenue 2028 ~10%. 52W range: $1.010-$1.999.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 1324.71,
+      "stop_loss": 1364.45,
+      "target": 1258.47,
+      "commissione": 0.00,
+      "reasoning": "Settore semiconduttori in pressione su AI demand doubts. Deutsche Bank cut PT nonostante Buy rating indica revisione stime in corso. Trend ribassista confermato. Fonte: Boerse-Express, Investing.com 05/12.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance close 04/12/2026", "price": 1323.35},
+          {"name": "Coinbase / market data 04/12/2026", "price": 1326.06}
+        ],
+        "spread_pct": 0.20,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SAP",
+      "type": "stock_eu",
+      "price": 205.43,
+      "change_24h": "+1.12%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "SAP tiene bene: +1.12% venerdì, unico tech europeo positivo. Morningstar: 'fairly valued' a $204.46. Consensus Buy (16 analisti), target medio $284.5 (+38%). 52W range: $144.97-$255.90.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 205.43,
+      "stop_loss": 199.27,
+      "target": 215.70,
+      "commissione": 0.00,
+      "reasoning": "SAP mostra forza relativa: +1.12% in giornata negativa per i tech. Business enterprise software meno esposto a AI demand uncertainty. Morningstar: fair value. Hold in attesa di trend più chiaro.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Google Finance 04/12/2026", "price": 206.39},
+          {"name": "Morningstar (NYSE) 04/12/2026", "price": 204.46}
+        ],
+        "spread_pct": 0.94,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "RACE",
+      "type": "stock_eu",
+      "price": 405.19,
+      "change_24h": "+1.27%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "Ferrari +1.27% venerdì: positivo in un mercato negativo. CNBC: $405.17. Yahoo Finance: $405.22. 52W range: $312.51-$437.15. Prossimi earnings: 9 febbraio 2027. Target analisti: $461 medio.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 405.19,
+      "stop_loss": 393.03,
+      "target": 425.45,
+      "commissione": 0.00,
+      "reasoning": "Ferrari outperforma il mercato grazie a posizionamento luxury/defensive. Trend laterale, non abbastanza momentum per BUY. Monitorare per breakout sopra $437 (52W high).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance close 04/12/2026", "price": 405.22},
+          {"name": "CNBC 04/12/2026", "price": 405.17}
+        ],
+        "spread_pct": 0.01,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "STLAM",
+      "type": "stock_eu",
+      "price": 3.42,
+      "change_24h": "-1.71%",
+      "trend_5d": "fortemente_ribassista",
+      "volume_note": "anomalo alto",
+      "news": "Stellantis (NYSE: STLA) ai minimi storici: -11.57% weekly, record low €3.09 su Borsa Milano. UBS declassa a Sell citando Cash Flow Doubts. Major shareholders emettono raro vote of confidence in CEO Filosa, segnale di pressione gestionale. 52W range: $3.34-$12.15.",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 3.42,
+      "stop_loss": 3.52,
+      "target": 3.25,
+      "commissione": 0.00,
+      "reasoning": "STLAM ai minimi pluriennali: 52W high $12.15 vs current $3.42 = -72%. UBS Sell + cash flow concerns + record lows = trend negativo strutturale. Fonte: Yahoo Finance, Google Finance 04-05/12.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance NYSE (STLA) close 04/12/2026", "price": 3.44},
+          {"name": "Robinhood (STLA) 05/12/2026", "price": 3.40}
+        ],
+        "spread_pct": 1.18,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GLD",
+      "type": "etf_commodity",
+      "price": 346.91,
+      "change_24h": "+1.19%",
+      "trend_5d": "rialzista",
+      "volume_note": "anomalo alto",
+      "news": "GLD +1.19% giovedì: oro spot a $3.795 (+3.9% weekly, secondo guadagno settimanale consecutivo). Jobs report USA deludente (-6K vs +88K atteso) rafforza domanda di safe haven. Fed meeting prossima settimana: potenziale volatilità. 52W range: $313.96-$509.70.",
+      "signal": "BUY",
+      "confidence": "Alto",
+      "entry": 346.91,
+      "stop_loss": 339.97,
+      "target": 360.79,
+      "commissione": 0.00,
+      "reasoning": "Oro in trend rialzista confermato: +3.9% settimanale su dati macro deboli e risk-off. Secondo guadagno weekly consecutivo. Fed week = potenziale catalizzatore positivo se hike percepito come errore. Fonte: TheLibraryEstate 06/12, Kitco, StockAnalysis.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis / MarketAlleys close 04/12/2026", "price": 346.91},
+          {"name": "CNBC 04/12/2026", "price": 346.91}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SLV",
+      "type": "etf_commodity",
+      "price": 41.77,
+      "change_24h": "+0.46%",
+      "trend_5d": "rialzista",
+      "volume_note": "anomalo alto",
+      "news": "SLV: argento spot $46.36 (+0.94% giornata, +6.08% weekly). Kitco: 'silver gains as weak US jobs data lifts metals'. Correlazione con oro confermata. 52W range: $34.48-$109.83.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 41.77,
+      "stop_loss": 40.93,
+      "target": 43.44,
+      "commissione": 0.00,
+      "reasoning": "Argento in forte momentum: +6.08% settimanale guidato da dati macro deboli e risk-off come l'oro. Momentum confermato da volume alto. 52W range molto ampio indica potenziale upside significativo. Fonte: TheLibraryEstate 06/12, Kitco, StockAnalysis 04/12.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis close 04/12/2026", "price": 41.72},
+          {"name": "Investing.com 04/12/2026", "price": 41.83}
+        ],
+        "spread_pct": 0.26,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "USO",
+      "type": "etf_commodity",
+      "price": 139.74,
+      "change_24h": "n/d",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "USO: dati conflittuali tra fonti. Oil futures stimati ~$84/barrel. Massive: $140.96 (03/12), CNBC: $138.53 (data non confermata). 52W range: $65.99-$171.82.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 139.74,
+      "stop_loss": 136.94,
+      "target": 145.33,
+      "commissione": 0.00,
+      "reasoning": "Affidabilità MEDIA: spread tra fonti 1.75%, timestamp diversi. Trend ribassista oil su domanda debole. Preferire GLD/SLV come commodity trade. Dati insufficienti per segnale direzionale.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Massive.com (03/12/2026)", "price": 140.96},
+          {"name": "CNBC (data non confermata)", "price": 138.53}
+        ],
+        "spread_pct": 1.75,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "BTC",
+      "type": "crypto",
+      "price": 43829.00,
+      "change_24h": "+3.00%",
+      "trend_5d": "fortemente_ribassista_recupero",
+      "volume_note": "anomalo molto alto ($33B+ 24h)",
+      "news": "BTC -27% weekly: breccia sotto realized price $52.250 per prima volta dal gen-2023. Minimo a $40.810 poi recupero. Quantum computing security fears. BTC ETF: $1.8B outflows settimanali. Standard Chartered taglia target YE a $60K da $100K. Domenica: recupero verso $43.000-$47.000.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 43829.00,
+      "stop_loss": 41637.55,
+      "target": 47335.32,
+      "commissione": 0.00,
+      "reasoning": "Recupero da oversold ma contesto macro avverso: quantum fears, ETF outflows, realized price violata. Volatilità estrema: 24h range $40.810-$47.267. Alto rischio di falsa ripresa. Standard Chartered: target $60K. Fonte: Coinglass 06/12, Investing.com.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Coinglass (06/12/2026 UTC+8)", "price": 43793.00},
+          {"name": "Binance (06/12/2026 08:12 UTC)", "price": 43865.71}
+        ],
+        "spread_pct": 0.16,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ETH",
+      "type": "crypto",
+      "price": 1393.00,
+      "change_24h": "-13.90%",
+      "trend_5d": "fortemente_ribassista",
+      "volume_note": "anomalo molto alto",
+      "news": "ETH crolla: da $1.800+ a minimo $1.253.93 sabato su AI sector sell-off e quantum fears. Recupero parziale a ~$1.390-$1.420. CryptoTicker: 'Ethereum price falls below $1.500'. Range intraday 06/12: $1.253-$1.452.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 1393.00,
+      "stop_loss": 1323.35,
+      "target": 1504.44,
+      "commissione": 0.00,
+      "reasoning": "Volatilità estrema: intraday range ~$200. Ripresa parziale in corso ma trend settimanale fortemente negativo. Necessaria conferma di stabilizzazione sopra $1.400 prima di aprire posizioni. Fonte: Binance, CoinMarketCap 06/12.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Binance (06/12/2026 08:12 UTC)", "price": 1397.56},
+          {"name": "CoinMarketCap (06/12/2026)", "price": 1390.06}
+        ],
+        "spread_pct": 0.54,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SOL",
+      "type": "crypto",
+      "price": 61.08,
+      "change_24h": "+9.44%",
+      "trend_5d": "ribassista_recupero",
+      "volume_note": "anomalo alto",
+      "news": "SOL +9.44% domenica: recupero dopo forte sell-off. DeFi Solana: $33M liquidations. Foundation security program: 74% ecosystem coverage. Range 24h: $53.73-$62.10. Bybit: $61.04 06/12.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 61.08,
+      "stop_loss": 58.03,
+      "target": 65.97,
+      "commissione": 0.00,
+      "reasoning": "SOL mostra forza relativa +9.44% nel recupero crypto. Foundation security coverage al 74% positivo per fiducia ecosistema. Tuttavia trend settimanale ancora negativo; confermare breakout sopra $65 prima di BUY. Fonte: Bybit, Coinglass 06/12.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Bybit (06/12/2026)", "price": 61.04},
+          {"name": "Coinglass (06/12/2026)", "price": 61.12}
+        ],
+        "spread_pct": 0.13,
+        "affidabilita": "ALTA"
+      }
+    }
+  ],
+  "excluded_assets": [],
+  "top_opportunita": [
+    {
+      "rank": 1,
+      "asset": "GLD",
+      "segnale": "BUY",
+      "motivo": "Oro in trend rialzista confermato: +3.9% weekly, secondo guadagno consecutivo. Jobs report deludente e risk-off generalizzato favoriscono safe haven. Fed meeting la prossima settimana = catalizzatore addizionale. Entry $346.91, target $360.79."
+    },
+    {
+      "rank": 2,
+      "asset": "SLV",
+      "segnale": "BUY",
+      "motivo": "Argento +6.08% settimanale, outperforma anche l'oro. Kitco: 'silver gains as weak US jobs data lifts metals'. Momentum confermato. Entry $41.77, target $43.44."
+    },
+    {
+      "rank": 3,
+      "asset": "NVDA",
+      "segnale": "SELL",
+      "motivo": "Crisi governance multipla: rinvio 10-Q + internal control weaknesses + probe CEO Jensen Huang + AI demand doubts (OpenAI revenues miss). Calo -7.84% con after-hours a $133.63. Rischio rerating significativo."
+    },
+    {
+      "rank": 4,
+      "asset": "AMD",
+      "segnale": "SELL",
+      "motivo": "Calo -8.02% + after-hours -2% su contagio AI sell-off e chip weakness. JournalArta: supporto critico a $406. Trend fortemente ribassista confermato da volume anomalo."
+    }
+  ],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale",
+    "allocazione_suggerita": {
+      "GLD": "15% - BUY, safe haven primario",
+      "SLV": "10% - BUY, momentum metalli",
+      "NVDA_SHORT": "10% - SELL signal attivo",
+      "AMD_SHORT": "10% - SELL signal attivo",
+      "STLAM_SHORT": "5% - SELL signal attivo",
+      "ASML_SHORT": "5% - SELL signal attivo",
+      "CASH_WAIT": "45% - Attesa stabilizzazione per HOLD positions"
+    }
+  }
+}
