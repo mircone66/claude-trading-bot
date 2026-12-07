@@ -1,0 +1,540 @@
+{
+  "timestamp": "2026-12-07T12:00:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.00,
+    "etf": 0.00,
+    "crypto": 0.00,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Tech in pesante correzione: Nasdaq -1.3-2.4% tra timori su redditività AI, fine trattative merger Tesla/SpaceX (TSLA -11.6% Dec 7), Nvidia pressata da downgrade Baird ($200→$154 target), AMD crolla -8% con potenziale -21% after-hours. Fed meeting 8-9 dic con rialzo 25bps quasi certo. Oro e argento in ripresa dopo la vendita del 4 dic (-4% SLV, -1% GLD). Crypto rimbalzano su AI-encryption-all-clear, Fear & Greed a minimo storico. STLA vicina ai minimi annuali con downgrade UBS. SAP e RACE emergono come titoli europei relativamente difensivi. ASML sotto pressione per rischio restrizioni export China.",
+  "signals": [
+    {
+      "asset": "AAPL",
+      "type": "stock_usa",
+      "price": 345.77,
+      "change_24h": "-0.34%",
+      "trend_5d": "ribassista",
+      "volume_note": "34.4M shares Dec 4 (normale)",
+      "news": "AAPL mostra guadagni dalla data di ingresso della strategia insieme a MSFT e TXN. Tech sector in correzione. Nessun catalyst specifico negativo per Apple.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 345.77,
+      "stop_loss": 335.40,
+      "target": 363.06,
+      "commissione": 0.00,
+      "reasoning": "Trend ribassista a 5 giorni (da $358 nov 27), ma nessun catalyst negativo specifico. Attesa per reazione post-Fed 8-9 dic prima di prendere posizione.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Apple Investor Relations", "price": 345.87},
+          {"name": "StockAnalysis", "price": 345.66}
+        ],
+        "spread_pct": 0.06,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "TSLA",
+      "type": "stock_usa",
+      "price": 410.65,
+      "change_24h": "-3.32%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume anomalo Dec 7 su notizie SpaceX merger",
+      "news": "CNBC/BNN Bloomberg confermano: Tesla e SpaceX hanno interrotto le trattative di fusione → TSLA tumbles 11.6% intraday Dec 7. Prezzo validato Dec 4 ($410.65); prezzo stimato Dec 7 ~$363.",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 410.65,
+      "stop_loss": 422.97,
+      "target": 390.12,
+      "commissione": 0.00,
+      "reasoning": "Catalyst confermato: fine trattative Tesla/SpaceX → sell-off -11.6% Dec 7 (CNBC, BNN Bloomberg). Entry basato su chiusura Dec 4; verificare prezzo attuale ~$363 prima dell'esecuzione. Trend 5d ribassista, Nasdaq in calo.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "JournalArta (Dec 4 close)", "price": 410.65},
+          {"name": "StockAnalysis (Dec 4 close)", "price": 410.65}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA",
+        "nota": "Dec 7 notizie confermano -11.6% intraday; prezzo effettivo Dec 7 ~$363 non ancora validato da 2 fonti"
+      }
+    },
+    {
+      "asset": "NVDA",
+      "type": "stock_usa",
+      "price": 138.81,
+      "change_24h": "-7.81%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume elevato su pressione AI-concerns",
+      "news": "Nvidia in calo su timori redditività AI. Baird ha tagliato il price target da $200 a $154. Benzinga segnala prezzo intraday Dec 7 ~$128. Nasdaq AI selloff generalizzato.",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 138.81,
+      "stop_loss": 143.00,
+      "target": 131.87,
+      "commissione": 0.00,
+      "reasoning": "Forte downtrend: da $204.64 (Oct 30) a $138.81 (Dec 4) = -32% in ~5 settimane. Baird taglia target $200→$154 (CNBC). Timori AI profitability continuano a pesare. Benzinga segnala ~$128 intraday Dec 7.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Nvidia Investor Relations (Dec 4 close)", "price": 138.81},
+          {"name": "Yahoo Finance (Dec 4 close)", "price": 138.81}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "MSFT",
+      "type": "stock_usa",
+      "price": 450.00,
+      "change_24h": "-3.70%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume normale",
+      "news": "Microsoft in calo insieme al tech. 'AAPL, MSFT Show Gains Since Strategy Entry' (World Today Journal). 52-week range $349-$559.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 450.00,
+      "stop_loss": 436.50,
+      "target": 472.50,
+      "commissione": 0.00,
+      "reasoning": "Nessun catalyst negativo specifico per MSFT. Correzione tecnica con il broad market. Attesa Fed 8-9 dic e stabilizzazione AI sentiment.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Marketchameleon (Dec 4 close)", "price": 450.00},
+          {"name": "StockAnalysis (Dec 4 close)", "price": 450.00}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMZN",
+      "type": "stock_usa",
+      "price": 254.52,
+      "change_24h": "-1.65%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume normale",
+      "news": "Amazon aveva guadagnato +1.4% per 3 sessioni consecutive fino al Dec 1. Dec 4 chiude in ribasso -1.65%. 52-week range $196-$287.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 254.52,
+      "stop_loss": 246.88,
+      "target": 267.25,
+      "commissione": 0.00,
+      "reasoning": "Nessun catalyst specifico. Pressione generale tech ma AMZN relativamente resiliente nella settimana. Attesa notizie macro post-Fed.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Morningstar (Dec 4 close)", "price": 254.52},
+          {"name": "StockAnalysis (Dec 4 close)", "price": 254.52}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GOOGL",
+      "type": "stock_usa",
+      "price": 286.38,
+      "change_24h": "-2.17%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume normale; ex-dividend date Dec 7 ($0.22)",
+      "news": "GOOGL ex-dividend $0.22 il 7 dic. 52-week range $262.73-$408.61. Pressione AI-valuation sul settore. Down from 52-week high -30%.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 286.38,
+      "stop_loss": 277.79,
+      "target": 300.70,
+      "commissione": 0.00,
+      "reasoning": "Ex-dividend day Dec 7 ($0.22). Pressione settoriale AI. Nessun catalyst specifico positivo a breve termine. Attesa stabilizzazione.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance (Dec 4 close)", "price": 285.39},
+          {"name": "Investing.com (Dec 7)", "price": 287.37}
+        ],
+        "spread_pct": 0.69,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "META",
+      "type": "stock_usa",
+      "price": 630.73,
+      "change_24h": "-0.29%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume normale; ex-dividend Dec 14 ($0.525)",
+      "news": "META relativamente difensiva nella correzione tech. Prossimo dividend ex-date 14 dic ($0.525). 52-week range $520-$779.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 630.73,
+      "stop_loss": 611.81,
+      "target": 662.27,
+      "commissione": 0.00,
+      "reasoning": "Affidabilità MEDIA (spread 1.59% tra fonti: Yahoo $625.70 chiusura Dec 4 vs Robinhood $635.75 intraday Dec 7). META sovraperforma il Nasdaq nelle ultime sedute. Dividend ex-date 14 dic supporta.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance (Dec 4 close)", "price": 625.70},
+          {"name": "Robinhood (Dec 7 intraday)", "price": 635.75}
+        ],
+        "spread_pct": 1.59,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "NFLX",
+      "type": "stock_usa",
+      "price": 58.06,
+      "change_24h": "-3.01%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume anomalo: ~40M shares Dec 4 (sopra media)",
+      "news": "Netflix vicina al minimo annuale ($56.56). Volume elevato Dec 4. 52-week range $56.56-$108.95. Market cap $238B (Morningstar). Nessun dividendo.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 58.06,
+      "stop_loss": 59.80,
+      "target": 55.16,
+      "commissione": 0.00,
+      "reasoning": "NFLX scambia a soli $1.50 dal minimo annuale ($56.56). Volume anomalo 40M+ Dec 4 suggerisce distribuzione. Nessun catalyst positivo identificato. Break del supporto $56.56 aprirebbe nuovi minimi.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Netflix IR / Forbes / Macrotrends (Dec 4 close)", "price": 57.98},
+          {"name": "Robinhood (Dec 7)", "price": 58.13}
+        ],
+        "spread_pct": 0.26,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMD",
+      "type": "stock_usa",
+      "price": 451.14,
+      "change_24h": "-8.00%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume anomalo: 29.7M Dec 4 con vendita massiccia",
+      "news": "AMD -8% Dec 4 insieme al settore chip. CNBC segnala after-hours Dec 5 a $386.61 (-21.17%). Bernstein downgrade Micron. Settore semiconduttori sotto forte pressione AI-spending-concerns.",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 451.14,
+      "stop_loss": 464.67,
+      "target": 428.58,
+      "commissione": 0.00,
+      "reasoning": "Doppia pressione: -8% Dec 4 + potential -21.17% after-hours (CNBC). 52-week range $188-$658; da massimo AMD ha perso oltre 30%. Volume anomalo conferma pressione ribassista. Downgrade settoriale Bernstein.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "AMD Investor Relations / StockAnalysis (Dec 4 close)", "price": 451.14},
+          {"name": "CNBC (Dec 4 close)", "price": 451.14}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA",
+        "nota": "CNBC segnala after-hours Dec 5 $386.61 (-21.17%); prezzo Dec 7 non ancora validato da 2 fonti indipendenti"
+      }
+    },
+    {
+      "asset": "ASML",
+      "type": "stock_eu",
+      "price": 1327.68,
+      "change_24h": "-3.28%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume normale",
+      "news": "Il ministro del commercio olandese vola a Washington il 7 dic per fare lobbying contro le norme USA che potrebbero limitare le vendite ASML in Cina (US Match Act). 52-week range $946-$1,999.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 1327.68,
+      "stop_loss": 1367.51,
+      "target": 1261.30,
+      "commissione": 0.00,
+      "reasoning": "Rischio regolatorio confermato (MarketScreener Dec 7): olanda lobbying vs US Match Act su export China. Da massimo annuale $1,999 → $1,327 = -33.5%. Trend ribassista strutturale. Notizia negativa aggiuntiva oggi.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis Nasdaq (Dec 4 close)", "price": 1323.35},
+          {"name": "MarketScreener USD (Dec 7)", "price": 1332.01}
+        ],
+        "spread_pct": 0.65,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SAP",
+      "type": "stock_eu",
+      "price": 204.52,
+      "change_24h": "+1.12%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume normale",
+      "news": "SAP +1.12% Dec 4, defensivo nella correzione tech. Consensus 16 analisti 'Buy', target medio $269-$284. YTD -15.7% da $242.79. 52-week range $144.97-$255.90.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 204.52,
+      "stop_loss": 198.38,
+      "target": 214.75,
+      "commissione": 0.00,
+      "reasoning": "SAP unico titolo tech europeo in verde Dec 4 (+1.12%) mentre i mercati scendevano. Consensus Buy (16 analisti) con target $269-284 vs prezzo attuale $204 = upside +31-39%. Defensivo in contesto di turbolenza AI.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Morningstar (Dec 4 close)", "price": 204.46},
+          {"name": "MarketBeat (Dec 4 close)", "price": 204.57}
+        ],
+        "spread_pct": 0.05,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "RACE",
+      "type": "stock_eu",
+      "price": 405.22,
+      "change_24h": "+1.27%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume normale; buyback program attivo",
+      "news": "Ferrari +1.27% Dec 4, outperforma il mercato. Buyback program attivo (acquisti NYSE a ~$398-$405 Nov 23). Demand lusso solida. 12 analisti Buy, target $460.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 405.22,
+      "stop_loss": 393.06,
+      "target": 425.48,
+      "commissione": 0.00,
+      "reasoning": "RACE rialzista in giornata di mercato negativo (+1.27% Dec 4). Buyback attivo supporta il prezzo. Consensus Buy (12 analisti, target $460). Domanda luxury auto resiliente. 52-week range $312-$437, vicino ai massimi.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Morningstar (Dec 4 close)", "price": 405.22},
+          {"name": "Yahoo Finance (Dec 4 close)", "price": 405.22}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "STLA",
+      "type": "stock_eu",
+      "price": 3.42,
+      "change_24h": "-1.17%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume anomalo su notizie downgrade",
+      "news": "UBS downgrade STLA a Sell Dec 3 citando dubbi cashflow pre-turnaround 2027. Citi taglia target a €4.20. Shares -20.5% in 1 mese. 52-week low $3.34 (Nov 20). Chip shortage Fiat output (Nov).",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 3.42,
+      "stop_loss": 3.52,
+      "target": 3.25,
+      "commissione": 0.00,
+      "reasoning": "STLA vicina al minimo annuale $3.34. Doppio downgrade UBS (Sell) + Citi target cut. Shares -20.5% in 1 mese. Problemi strutturali cashflow e chip shortage. Nessun catalyst positivo identificato a breve termine.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "NYSE delayed quote (Dec 7)", "price": 3.44},
+          {"name": "CNBC (Dec 7, 11:51 AM ET)", "price": 3.40}
+        ],
+        "spread_pct": 1.17,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GLD",
+      "type": "etf_commodity",
+      "price": 345.50,
+      "change_24h": "-0.81%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume normale: ~4.1M shares Dec 7 mattina",
+      "news": "GLD +1.19% Dec 4, poi -0.81% Dec 7 mattina (Fidelity 10:59 ET). Tutti i 26 gold fund in verde nella sessione Dec 7 (HDFC Sky). Fed hike 25bps atteso; gold come safe haven in correzione equity.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 345.50,
+      "stop_loss": 338.59,
+      "target": 359.32,
+      "commissione": 0.00,
+      "reasoning": "Gold ETF in ripresa Dec 7 dopo la volatilità Dec 4. Safe haven demand cresce in contesto di AI selloff e incertezza Fed. 52-week range $313.96-$509.70; vicino ai supporti dopo pull-back da massimi.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Fidelity (Dec 7, 10:59 AM ET)", "price": 344.09},
+          {"name": "CNBC/Massive (Dec 4 close)", "price": 346.91}
+        ],
+        "spread_pct": 0.82,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SLV",
+      "type": "etf_commodity",
+      "price": 41.78,
+      "change_24h": "+0.46%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume 9.2M shares (sopra media)",
+      "news": "SLV: dopo -4%+ Dec 4 (dollaro forte + AI concerns), rimbalzo Dec 7. Tutti i 20 silver fund in verde Dec 7. Kitco: mercati prezzano 100% probabilità Fed +25bps. 52-week range $34.48-$109.83.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 41.78,
+      "stop_loss": 40.94,
+      "target": 43.45,
+      "commissione": 0.00,
+      "reasoning": "SLV rimbalza da ipervenduto dopo -4% Dec 4. Silver segue gold in recovery Dec 7. Supporto area $40-41 tenuto. Rischio: Fed hike potrebbe rafforzare dollaro e penalizzare metalli preziosi.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Fidelity (Dec 4 close, 4:10 PM ET)", "price": 41.72},
+          {"name": "Investing.com (Dec 4)", "price": 41.83}
+        ],
+        "spread_pct": 0.26,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "USO",
+      "type": "etf_commodity",
+      "price": 139.38,
+      "change_24h": "-1.14%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume 1.8M shares Dec 4 (sotto media)",
+      "news": "USO -1.14% Dec 4. Tickeron: USO down -16% in last 30 days. 52-week range $65.99-$171.82. Nessun catalyst petrolio specifico trovato Dec 7.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 139.38,
+      "stop_loss": 136.59,
+      "target": 144.96,
+      "commissione": 0.00,
+      "reasoning": "USO in trend ribassista (-16% ultimi 30 giorni). Volume basso Dec 4. Nessun catalyst petrolio identificato. Attesa per chiarezza macro post-Fed prima di prendere posizione.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Fidelity (Dec 4 close, 4:10 PM ET)", "price": 138.58},
+          {"name": "ETF.com (Dec 3 close)", "price": 140.18}
+        ],
+        "spread_pct": 1.15,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "BTC",
+      "type": "crypto",
+      "price": 46705.00,
+      "change_24h": "+1.67%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume anomalo: spot ETF net outflows $535.70M Dec 4",
+      "news": "BTC rimbalza +8.16% Dec 6 su easing AI-quantum-encryption fears (OpenAI e Anthropic rassicurazioni). Crypto Fear & Greed Index a minimo storico. All-time high ~$126K (ott 2025). Ora -63% da ATH.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 46705.00,
+      "stop_loss": 44369.75,
+      "target": 50441.40,
+      "commissione": 0.00,
+      "reasoning": "BTC in rimbalzo tecnico dopo la crisi AI-quantum (-63% da ATH). Fear & Greed a minimi storici segnala panico ma non conferma fondo. ETF outflows $535.70M (bearish istituzionale). Attesa Fed per direzione prossima settimana.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Coinglass (Dec 7, live)", "price": 46691.00},
+          {"name": "Binance (Dec 7, 1:51 PM UTC)", "price": 46719.00}
+        ],
+        "spread_pct": 0.06,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ETH",
+      "type": "crypto",
+      "price": 1464.29,
+      "change_24h": "+2.07%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume elevato su rimbalzo tecnico",
+      "news": "ETH +8.71% Dec 6 su AI-all-clear. Fortune.com Dec 7 ore 8:15 ET: $1,456.20 (da $1,426.62 il 6 dic). -41% YoY da $3,060. Ethereum avanza post-quantum roadmap (Q1 2027 target mainnet).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 1464.29,
+      "stop_loss": 1391.08,
+      "target": 1581.43,
+      "commissione": 0.00,
+      "reasoning": "ETH rimbalzo tecnico +8.71% Dec 6 ma in bear market strutturale (-41% YoY). Post-quantum roadmap positivo a medio termine (Q1 2027). Sentiment cripto rimane debole (Fear & Greed minimo storico).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Fortune.com (Dec 7, 8:15 AM ET)", "price": 1456.20},
+          {"name": "Coinbase (Dec 7)", "price": 1472.37}
+        ],
+        "spread_pct": 1.11,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SOL",
+      "type": "crypto",
+      "price": 61.14,
+      "change_24h": "-0.49%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume elevato su rimbalzo tecnico",
+      "news": "SOL +9.22% Dec 6 su AI-all-clear. Dec 7 lieve pullback -0.49% (Coinglass). Solana Foundation: post-quantum mainnet target Q1 2027. CoinMarketCap: da $68.79 Dec 3 → $61 Dec 7.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 61.14,
+      "stop_loss": 58.08,
+      "target": 66.03,
+      "commissione": 0.00,
+      "reasoning": "SOL in rimbalzo tecnico (da panico AI-quantum) ma trend medio ancora ribassista (da $68.79 Dec 3 a $61 Dec 7 = -11%). Post-quantum roadmap positivo strutturalmente. Attesa conferma supporto $60 prima di posizionarsi.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Coinglass (Dec 7, live)", "price": 61.35},
+          {"name": "Yahoo Finance (Dec 7)", "price": 60.93}
+        ],
+        "spread_pct": 0.68,
+        "affidabilita": "ALTA"
+      }
+    }
+  ],
+  "excluded_assets": [],
+  "top_opportunita": [
+    {
+      "rank": 1,
+      "asset": "TSLA",
+      "segnale": "SELL",
+      "motivo": "Catalyst confermato: fine trattative merger Tesla/SpaceX → -11.6% intraday Dec 7 (CNBC, BNN Bloomberg). Entry $410.65 (Dec 4 close); stima prezzo attuale ~$363."
+    },
+    {
+      "rank": 2,
+      "asset": "AMD",
+      "segnale": "SELL",
+      "motivo": "-8% Dec 4 + potenziale -21.17% after-hours (CNBC). Volume anomalo 29.7M. Settore chip sotto forte pressione. Trend ribassista confermato da $658 (52-week high)."
+    },
+    {
+      "rank": 3,
+      "asset": "NVDA",
+      "segnale": "SELL",
+      "motivo": "-32% da Oct 30 ($204→$138). Baird taglia target $200→$154. AI-profitability concerns strutturali. Benzinga segnala ~$128 intraday Dec 7."
+    },
+    {
+      "rank": 4,
+      "asset": "STLA",
+      "segnale": "SELL",
+      "motivo": "Near 52-week low ($3.34). UBS downgrade Sell + Citi target cut. -20.5% in 1 mese. Problemi strutturali cashflow."
+    },
+    {
+      "rank": 5,
+      "asset": "GLD",
+      "segnale": "BUY",
+      "motivo": "Safe haven demand in AI selloff + Nasdaq correction. Recovery Dec 7. 52-week supporto tenuto $313.96."
+    }
+  ],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale - solo scopo analitico",
+    "allocazione_suggerita": {
+      "TSLA_SELL": "15%",
+      "AMD_SELL": "15%",
+      "NVDA_SELL": "10%",
+      "STLA_SELL": "5%",
+      "NFLX_SELL": "5%",
+      "ASML_SELL": "5%",
+      "GLD_BUY": "20%",
+      "SLV_BUY": "10%",
+      "SAP_BUY": "10%",
+      "RACE_BUY": "5%"
+    },
+    "contesto_macro": "Fed meeting 8-9 dic atteso: rialzo 25bps quasi certo. Nasdaq in correzione AI. Crypto Fear & Greed minimo storico. ATTENZIONE: prezzi validati al Dec 4-7; verificare prezzi live prima di qualsiasi esecuzione."
+  }
+}
