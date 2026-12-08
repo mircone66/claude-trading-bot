@@ -1,0 +1,526 @@
+{
+  "timestamp": "2026-12-08T15:00:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.00,
+    "etf": 0.00,
+    "crypto": 0.00,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Tech selloff su Nasdaq (-1.69%) e S&P500 (-1.17%) il 7 dic guidato da NVDA (-5.7%, debolezza controlli interni finanziari + file ritardata), TSLA (-10.36%, fine trattative merger SpaceX) e chip stocks (Philly Semi -4%). L'8 dic tentativo di rimbalzo: META +4.66% (nuova copertura Stifel Buy), GOOGL in rialzo nonostante il selloff chip, Nasdaq +0.70%. Fed attesa per rialzo +25bps mercoledì. Crypto in forte calo (-25% BTC in 5 giorni) per timori su vulnerabilità crittografia ellittica scoperta da modelli AI Anthropic/OpenAI. ASML upgradato da New Street Research (Buy, target EUR 1899). STLA record minimo assoluto EUR 2.98 (-68% YTD), outlook Moody's negativo. Oro laterale, argento e petrolio in calo.",
+  "signals": [
+    {
+      "asset": "TSLA",
+      "type": "stock_usa",
+      "price": 361.92,
+      "change_24h": "-10.36%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo (alto: sell-off post-annuncio rottura merger SpaceX)",
+      "news": "Tesla ha comunicato in un filing SEC del 7 dic la fine delle trattative di fusione con SpaceX per disaccordi sulla valutazione. Motley Fool e Investing.com confermano chiusura a $368.12 il 7/12. Il 8/12 continuano le vendite a $355.71 (Massive, delayed 15min).",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 361.92,
+      "stop_loss": 372.78,
+      "target": 343.82,
+      "commissione": 0.00,
+      "reasoning": "Rottura catalizzatore fondamentale: SpaceX merger talks collassati. -10.36% il 7/12 con volumi anomali. La perdita di questo optionality di crescita era un pilastro delle valutazioni premium. Wedbush mantiene copertura positiva ma il mercato prezza deterioramento narrativo (fonte: Motley Fool 07/12/2026, Investing.com).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Motley Fool / Investing.com (chiusura 07/12/2026)", "price": 368.12},
+          {"name": "Massive.com (delayed 15min, 08/12/2026 11:51 EST)", "price": 355.71}
+        ],
+        "spread_pct": 3.37,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "NVDA",
+      "type": "stock_usa",
+      "price": 130.44,
+      "change_24h": "-5.70%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo (alto: 345M+ azioni scambiate il 4/12)",
+      "news": "NVIDIA ha ritardato il deposito trimestrale e rivelato una 'material weakness' nei controlli interni finanziari (fonte: Tokenpost 07/12/2026). Si aggiungono le preoccupazioni sulle restrizioni export verso Cina. Nvidia IR page mostra $131.34 il 08/12 10:21 AM (delayed 20min). Il 4/12 chiusura a $138.81, -7.81% (Investing.com).",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 130.44,
+      "stop_loss": 134.35,
+      "target": 123.92,
+      "commissione": 0.00,
+      "reasoning": "Doppio rischio: (1) material weakness nei controlli interni richiederà revisioni contabili; (2) crescente pressione export controls su mercati asiatici. Trimestrale ritardata genera incertezza sugli utili. Trend ribassista da $236 (52w high) a $130 attuale (fonte: Nvidia IR 08/12/2026, Tokenpost).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Nvidia IR / Investor.nvidia.com (delayed 20min, 08/12/2026 10:21 AM)", "price": 131.34},
+          {"name": "Massive.com (delayed 15min, Dec 7 2026 14:23 EST)", "price": 129.54}
+        ],
+        "spread_pct": 1.37,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "BTC",
+      "type": "crypto",
+      "price": 47126.0,
+      "change_24h": "-4.50%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo (liquidazioni >$1 miliardo in 24h)",
+      "news": "BTC scende a $46-47K: primo scivolone sotto $49K da febbraio 2024. Causa principale: allarme di Anthropic e OpenAI su vulnerabilità nella crittografia a curva ellittica che protegge le blockchain. Liquidazioni forzate sopra $1 miliardo. Strategy (ex-MicroStrategy) detiene 853.000 BTC per SEC filing. Glamsterdam ETH upgrade previsto 26 gen 2027 (fonte: CoinGabbar 08/12/2026, ABC News, Tokenpost).",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 47126.0,
+      "stop_loss": 49482.0,
+      "target": 43356.0,
+      "commissione": 0.00,
+      "reasoning": "Rischio sistemico per il settore crypto: se la vulnerabilità alla crittografia ellittica venisse sfruttata, impatta tutte le blockchain. -25% in 5 giorni con volumi record. Il pivot narrativo da 'store of value' a 'rischio tecnologico' cambia il quadro fondamentale (fonte: CoinDesk 08/12/2026 ore 10:02 EST, Binance).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "CoinDesk (08/12/2026 10:02 EST)", "price": 46819.0},
+          {"name": "Binance live price listing (08/12/2026)", "price": 47432.0}
+        ],
+        "spread_pct": 1.29,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ETH",
+      "type": "crypto",
+      "price": 1435.91,
+      "change_24h": "-3.20%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo (forte correlazione con selloff BTC)",
+      "news": "ETH a $1,434-1,438: -8% nella settimana. Stesso driver BTC (timori crittografia ellittica che protegge Ethereum). BitMine chairman Tom Lee definisce il selloff 'overreaction'. Upgrade Glamsterdam previsto 26 gen 2027 potrebbe essere un catalyst positivo se si stabilizza. CoinGabbar riporta ETH a $1,434.07 l'08/12 (fonte: CoinGabbar 08/12/2026, Fortune 30/10/2026, CoinMarketCap 06/12/2026).",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 1435.91,
+      "stop_loss": 1507.71,
+      "target": 1321.04,
+      "commissione": 0.00,
+      "reasoning": "Il rischio crittografico colpisce Ethereum tanto quanto Bitcoin: ECC (Elliptic Curve Cryptography) è alla base di entrambe le blockchain. Downtrend sostenuto da $2,232 (ott 2026) a $1,435 (-36%). Upgrade Glamsterdam è troppo lontano (gen 2027) per contrastare il sentiment attuale (fonte: CoinGabbar 08/12/2026, CoinMarketCap conv. 06/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "CoinGabbar (da CoinGecko, 08/12/2026)", "price": 1434.07},
+          {"name": "CoinMarketCap converter (06/12/2026 18:28 UTC)", "price": 1437.75}
+        ],
+        "spread_pct": 0.26,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "STLA",
+      "type": "stock_eu",
+      "price": 3.36,
+      "change_24h": "-2.99%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo (record minimo assoluto in Milano a EUR 2.98)",
+      "news": "Stellantis (NYSE: STLA, ticker Milano: STLAM) tocca record minimo assoluto a EUR 2.98 a Milano (-68% YTD). Moody's cambia outlook in negativo. UBS declassa a Sell. Maserati overhaul previsto giovedì 10 dic con possibili partnership cinesi. Yahoo Finance: chiusura NYSE 7/12 a $3.34; Tickeron segnala $3.24 il 08/12 (-2.99%, nuovo minimo 52 settimane) (fonte: Global Banking & Finance, Ideal-Investisseur, Tickeron 08/12/2026).",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 3.36,
+      "stop_loss": 3.46,
+      "target": 3.19,
+      "commissione": 0.00,
+      "reasoning": "Triplo rischio negativo: (1) Moody's outlook negativo sul credito; (2) UBS Sell downgrade; (3) nuovo minimo assoluto segnala capitolazione. Il -68% YTD e la struttura aziendale post-fusione Fiat-PSA in crisi. Maserati overhaul del 10/12 potrebbe portare volatilità (fonte: Tickeron 08/12/2026, ad-hoc-news.de, Global Banking & Finance).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance / Morningstar (chiusura NYSE 07/12/2026)", "price": 3.34},
+          {"name": "Robinhood (intraday 08/12/2026)", "price": 3.38}
+        ],
+        "spread_pct": 1.18,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SLV",
+      "type": "etf_commodity",
+      "price": 40.80,
+      "change_24h": "-0.44%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "SLV (iShares Silver Trust, NYSE Arca) a $40.71 il 8/12 ore 12:19 ET (Fidelity). COMEX silver futures giù -1.46% il 08/12 (fonte: Longbridge Morning Brief). Argento in trend ribassista da $48.72 (23 ott) a $40.80 attuale. Il 8/12 la maggior parte degli ETF argento in rosso (17/20 negativi, HDFC Sky 08/12/2026).",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 40.80,
+      "stop_loss": 41.62,
+      "target": 39.17,
+      "commissione": 0.00,
+      "reasoning": "Argento sottoperfoma oro sia nel breve (COMEX silver -1.46% vs oro futures +0.59% il 08/12) che nel medio termine (da ott 2026 -16%). Contesto macro con dollaro forte atteso dal rialzo Fed di mercoledì +25bps pesa sui metalli preziosi (fonte: Fidelity 08/12/2026 12:19 ET, Longbridge Morning Brief).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Fidelity.com (08/12/2026 12:19 PM ET)", "price": 40.71},
+          {"name": "Google Finance / CNBC (chiusura 07/12/2026)", "price": 40.89}
+        ],
+        "spread_pct": 0.44,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "USO",
+      "type": "etf_commodity",
+      "price": 135.70,
+      "change_24h": "-2.24%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "USO (United States Oil Fund, NYSE Arca) chiude a $135.47 il 7/12 (-2.24%, Massive). Tickeron segnala USO giù -16% negli ultimi 30 giorni. Range 52 settimane $65.99-$171.82 indica posizionamento a metà range ma in trend discendente (fonte: Massive Dec 7 2026, Tickeron, MarketBeat 08/12/2026).",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 135.70,
+      "stop_loss": 138.41,
+      "target": 130.27,
+      "commissione": 0.00,
+      "reasoning": "Petrolio in calo persistente: -16% in 30 giorni. Contesto macro sfavorevole: aspettativa rialzo Fed (+25bps mercoledì) rafforza dollaro e pesa sulle commodity. Domanda globale in calo per rallentamento cinese. Nessun catalyst rialzista visibile nel breve (fonte: Massive 07/12/2026, Tickeron).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Massive.com (chiusura 07/12/2026 18:49 EST)", "price": 135.47},
+          {"name": "MarketBeat (intraday 08/12/2026 11:34 EST)", "price": 135.93}
+        ],
+        "spread_pct": 0.34,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GOOGL",
+      "type": "stock_usa",
+      "price": 289.30,
+      "change_24h": "+0.90%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "Alphabet sale a $290.85 in pre-market il 08/12 (+1.1%), dimostrando resilienza nel sell-off dei chip. FinanceFeeds riporta 'GOOG Stock $287: Alphabet Gains After Shrugging Off 6% Nvidia Drop' il 08/12. 59 analisti Strong Buy, target medio $394.39 (StockAnalysis). Range 52w: $262.73-$408.61 (fonte: StockAnalysis 07/12/2026, FinanceFeeds 08/12/2026).",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 289.30,
+      "stop_loss": 280.62,
+      "target": 303.77,
+      "commissione": 0.00,
+      "reasoning": "Divergenza positiva: Alphabet sale (+0.90% il 7/12, +1.1% pre-market 8/12) mentre l'indice cede -1.69%. Modello AI proprietario Gemini non esposto ai problemi di NVDA (export controls, internal controls). Valutazione -29% dal massimo 52 settimane, con 59/60 analisti Buy (fonte: FinanceFeeds 08/12/2026, StockAnalysis).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis (chiusura 07/12/2026 16:00 EST)", "price": 287.75},
+          {"name": "FinanceFeeds (pre-market 08/12/2026 08:07 ET)", "price": 290.85}
+        ],
+        "spread_pct": 1.07,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "META",
+      "type": "stock_usa",
+      "price": 656.30,
+      "change_24h": "+4.66%",
+      "trend_5d": "rialzista",
+      "volume_note": "anomalo (alto: rialzo su upgrade Stifel)",
+      "news": "META +4.66% il 08/12: Stifel avvia copertura con Buy rating. Yahoo Finance conferma chiusura 7/12 a $650.60 (+4%); Benzinga riporta $662 il mattino 8/12 (+1.75% from open). Ex-dividend date: 14 dic 2026. Prossimi earnings: 27 gen 2027. Range 52w $520.26-$779.82 (fonte: Yahoo Finance 07/12/2026, Benzinga 08/12/2026, Investing.com).",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 656.30,
+      "stop_loss": 636.61,
+      "target": 689.12,
+      "commissione": 0.00,
+      "reasoning": "Catalyst positivo: nuovo Buy da Stifel con momentum rialzista confermato (+4.66% in un giorno di mercato negativo). META ha beneficiato di AI assistants e advertising growth. Ex-dividend 14/12 potrebbe attirare acquisti nei prossimi giorni. Spread validazione 1.72% (MEDIA) richiede monitoraggio intraday (fonte: Benzinga 08/12/2026, Yahoo Finance 07/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance (chiusura 07/12/2026 16:00 EST)", "price": 650.60},
+          {"name": "Benzinga (mattina 08/12/2026)", "price": 662.00}
+        ],
+        "spread_pct": 1.72,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "ASML",
+      "type": "stock_eu",
+      "price": 1333.13,
+      "change_24h": "-0.05%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "New Street Research upgrada ASML da Neutral a Buy l'8 dic, target EUR 1,899 (da Amsterdam). Motivazione: valutazioni normalizzate e ripresa della spesa WFE (wafer fabrication equipment). StockAnalysis e Morningstar confermano chiusura Nasdaq 7/12 a $1,333.57 e $1,332.69 rispettivamente. Amsterdam: EUR 1,222.40 il 7/12 (fonte: ad-hoc-news.de 07/12/2026, StockAnalysis, Morningstar).",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 1333.13,
+      "stop_loss": 1293.14,
+      "target": 1399.79,
+      "commissione": 0.00,
+      "reasoning": "Catalyst: upgrade New Street Research con target EUR 1,899 rappresenta upside >50% dal livello Amsterdam attuale. ASML è monopolista mondiale nelle macchine EUV litografia, barriera di ingresso insuperabile. Down -19% da ottobre ($1,641), valutazione compressa. Il chip sell-off crea entry point (fonte: ad-hoc-news.de 07/12/2026, StockAnalysis 07/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis / Macrotrends (chiusura Nasdaq 07/12/2026)", "price": 1333.57},
+          {"name": "Morningstar (chiusura Nasdaq 07/12/2026)", "price": 1332.69}
+        ],
+        "spread_pct": 0.07,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AAPL",
+      "type": "stock_usa",
+      "price": 349.02,
+      "change_24h": "+1.04%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "Apple IR page riporta chiusura Nasdaq 7/12 a $349.46 (+$3.59, +1.04%), pre-market 8/12 a $348.58. Nessun catalyst specifico nel periodo. 52w range: $198.96-$317.40 (vecchio Investing.com dato da verificare). Opzioni su scadenza dicembre 2026 quotate su strikes $372-$405 put range (fonte: Apple IR 07/12/2026, StockAnalysis).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 349.02,
+      "stop_loss": 338.55,
+      "target": 366.47,
+      "commissione": 0.00,
+      "reasoning": "Nessun catalyst direzionale chiaro. AAPL mostra leggera resilienza nel sell-off tech. Sentiment generale cauto per Fed +25bps atteso mercoledì. Attendere earnings o nuovi catalyst prima di prendere posizione (fonte: Apple IR 07/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Apple IR / StockAnalysis (chiusura 07/12/2026)", "price": 349.46},
+          {"name": "StockAnalysis pre-market (08/12/2026)", "price": 348.58}
+        ],
+        "spread_pct": 0.25,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "MSFT",
+      "type": "stock_usa",
+      "price": 454.29,
+      "change_24h": "+1.90%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "Yahoo Finance / Macrotrends: chiusura 7/12 a $458.57 (+1.90%). Aries segnala chiusura 4/12 a $450.00 con market cap $3.34T. 52w range $349.20-$559.15 (Motley Fool). Analisti: target medio $601.73, 54 Buy (da ricerca precedente). Nessuna notizia specifica il 7-8 dic (fonte: Macrotrends/Yahoo Finance 07/12/2026, Aries).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 454.29,
+      "stop_loss": 440.66,
+      "target": 476.00,
+      "commissione": 0.00,
+      "reasoning": "In ripresa da minimi recenti ma trend medio termine ribassista ($521 ott → $454 ora). Nessun catalyst specifico. Azure growth e Copilot monetization rimangono driver di lungo periodo. Attendere conferma della ripresa sopra $470 (fonte: Macrotrends 07/12/2026, Aries).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Macrotrends / Yahoo Finance (chiusura 07/12/2026)", "price": 458.57},
+          {"name": "Aries.com (chiusura 04/12/2026)", "price": 450.00}
+        ],
+        "spread_pct": 1.87,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "AMZN",
+      "type": "stock_usa",
+      "price": 256.68,
+      "change_24h": "+0.29%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "Investing.com: $258.10 il 08/12 (prev close $255.26). StockAnalysis chiusura 7/12: $255.26 (+0.29%). JournalArta: 'Amazon stock up 0.15% at $254.91 below 50-Day Average' il 08/12. 52w range $196.00-$287.20. 45 analisti Buy, target medio $326.67 (fonte: Investing.com 08/12/2026, JournalArta 08/12/2026, StockAnalysis).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 256.68,
+      "stop_loss": 248.98,
+      "target": 269.51,
+      "commissione": 0.00,
+      "reasoning": "AMZN mostra stabilità con performance +0.29% in giornata di mercato negativo. Trading sotto la media 50 giorni ($255.90 target JournalArta) è segnale neutro-negativo. AWS growth e advertising rimangono solidi. Attendere breakout sopra $260 per conferma rialzista (fonte: Investing.com 08/12/2026, JournalArta 08/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Investing.com (08/12/2026)", "price": 258.10},
+          {"name": "StockAnalysis (chiusura 07/12/2026)", "price": 255.26}
+        ],
+        "spread_pct": 1.10,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NFLX",
+      "type": "stock_usa",
+      "price": 58.90,
+      "change_24h": "+1.70%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Yahoo Finance / Morningstar: chiusura 7/12 a $58.98. CNBC: $58.83 (+1.46%). 52w range $56.56-$108.95. Prossimo al minimo 52w di $56.56 (raggiunto 20/11/2026). P/E circa 16.75 (Robinhood), market cap $242B. Nessuna notizia specifica il 7-8 dic (fonte: Yahoo Finance 07/12/2026, CNBC, Morningstar 07/12/2026).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 58.90,
+      "stop_loss": 57.13,
+      "target": 61.85,
+      "commissione": 0.00,
+      "reasoning": "Vicino al supporto chiave $56.56 (52w low, 20/11/2026). Un rimbalzo tecnico è possibile ma mancano catalyst fondamentali. P/E 16.75 è basso per un growth stock e potrebbe attirare compratori value. Attendere rottura confermata di $56.56 per segnale SELL o rimbalzo sopra $65 per BUY (fonte: Yahoo Finance 07/12/2026, Morningstar).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance / Morningstar (chiusura 07/12/2026)", "price": 58.98},
+          {"name": "CNBC (snapshot recente)", "price": 58.83}
+        ],
+        "spread_pct": 0.25,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMD",
+      "type": "stock_usa",
+      "price": 425.18,
+      "change_24h": "-5.00%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo (alto: sell-off settoriale chip)",
+      "news": "AMD -5% il 7/12 (Gotrade: chiusura $428.69; JKN: $421.66 -6.53%). Philly Semiconductor Index -4%. Il 8/12 rimbalzo parziale del settore (+0.70% Nasdaq). 52w range $188.22-$658.52. AI Day event in programma (data non confermata) potrebbe essere catalyst (fonte: Gotrade 07/12/2026, JKN 07/12/2026, Yahoo Finance).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 425.18,
+      "stop_loss": 412.42,
+      "target": 446.44,
+      "commissione": 0.00,
+      "reasoning": "Settore chip in correzione ma AMD mostra resilienza relativa rispetto a NVDA. Attesa di stabilizzazione del settore dopo il rimbalzo del 8/12. AI Day event atteso è potential catalyst positivo. Spread tra due fonti Dec 7 è 1.64% (MEDIA): usare con cautela (fonte: Gotrade 07/12/2026, JKN 07/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Gotrade (chiusura 07/12/2026)", "price": 428.69},
+          {"name": "JKN News (chiusura 07/12/2026)", "price": 421.66}
+        ],
+        "spread_pct": 1.64,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "SAP",
+      "type": "stock_eu",
+      "price": 205.59,
+      "change_24h": "+0.45%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "NYSE ADR SAP: $205.78 il 7/12 ore 15:11 ET (quote delayed). Morningstar: chiusura $205.39 +0.45%. Bank of America alza target a EUR 247 (da EUR 244) il 7/12, mantiene Buy. Xetra: EUR 189.08 il 2/12, EUR 189.42 il 8/12 mattina (Lang & Schwarz). 52w range $144.97-$255.90 (fonte: NYSE.com 07/12/2026, Morningstar, BofA via ad-hoc-news.de).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 205.59,
+      "stop_loss": 199.42,
+      "target": 215.87,
+      "commissione": 0.00,
+      "reasoning": "Trend ribassista a medio termine ($234 nov → $205 ora, -12.4%) ma BofA upgrade del target e Buy rating confermato il 7/12 danno supporto. SAP Cloud ERP è growth story solido. Attendere segnale tecnico di inversione del trend o rottura sopra $215 per BUY (fonte: Morningstar 07/12/2026, BofA via ad-hoc-news.de).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "NYSE.com / Financial Content (07/12/2026 15:11 ET)", "price": 205.78},
+          {"name": "Morningstar (chiusura 07/12/2026)", "price": 205.39}
+        ],
+        "spread_pct": 0.19,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "RACE",
+      "type": "stock_eu",
+      "price": 410.92,
+      "change_24h": "-0.41%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "Yahoo Finance: chiusura NYSE 7/12 a $411.41. Robinhood: $410.42 il 8/12 intraday. Google Finance mostra $409.80, -0.41%. 52w range $312.51-$437.15. Nessuna notizia specifica il 7-8 dic per Ferrari (fonte: Yahoo Finance 07/12/2026, Robinhood 08/12/2026, Google Finance 08/12/2026).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 410.92,
+      "stop_loss": 398.59,
+      "target": 431.47,
+      "commissione": 0.00,
+      "reasoning": "Ferrari mostra stabilità in un mercato volatile. Il brand premium protegge dai cicli economici ordinari. Lateralizzazione in area $410-411 senza catalyst direzionali. Nessun news flow rilevante nelle ultime 48h (fonte: Yahoo Finance 07/12/2026, Google Finance 08/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance (chiusura NYSE 07/12/2026)", "price": 411.41},
+          {"name": "Robinhood (intraday 08/12/2026)", "price": 410.42}
+        ],
+        "spread_pct": 0.24,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GLD",
+      "type": "etf_commodity",
+      "price": 344.97,
+      "change_24h": "-0.15%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "GLD (SPDR Gold Shares, NYSE Arca): chiusura 4/12 a $346.91 (StockAnalysis/Massive). Bloomberg: $342.82 il 3/12. Longbridge Morning Brief: GLD -0.15% il 7/12, ma COMEX gold futures +0.59% a $3,805.70/oz il 8/12. 52w range $313.96-$509.70 (fonte: StockAnalysis 04/12/2026, Bloomberg 03/12/2026, Longbridge Morning Brief).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 344.97,
+      "stop_loss": 338.07,
+      "target": 358.77,
+      "commissione": 0.00,
+      "reasoning": "Segnali misti: ETF GLD -0.15% il 7/12 ma futures oro +0.59% il 8/12. Rialzo Fed atteso mercoledì (+25bps) normalmente pesa sull'oro, ma incertezza mercati sostiene la domanda di safe haven. Attendere chiarezza post-Fed prima di prendere posizione (fonte: StockAnalysis 04/12/2026, Longbridge Morning Brief 07/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis / Massive (chiusura 04/12/2026)", "price": 346.91},
+          {"name": "Bloomberg (03/12/2026 20:00 EST)", "price": 342.82}
+        ],
+        "spread_pct": 1.12,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SOL",
+      "type": "crypto",
+      "price": 60.44,
+      "change_24h": "-0.49%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo (crash il 4/12 da $68.79 a $57.58 in una seduta)",
+      "news": "SOL a $59-61 il 8/12. Coinglass: $61.35 il 7/12 (-0.49%). Twelve Data: $59.52 il 8/12. Il 6/12 rimbalzo +12.6% a $62 dopo il crash del 4/12. Downtrend settimanale -15% (Coinglass). Yahoo Finance storico: drop da $68.79 a $57.58 il 4/12 su timori crittografia ECC. Upgrade Glamsterdam ETH previsto gen 2027 potrebbe beneficiare indirettamente SOL (fonte: Coinglass 07/12/2026, Twelve Data 08/12/2026, CryptoTimes 06/12/2026).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 60.44,
+      "stop_loss": 57.42,
+      "target": 65.28,
+      "commissione": 0.00,
+      "reasoning": "Volatilità estrema: -15% in settimana poi +12.6% in un giorno. Il rimbalzo del 6/12 mostra liquidità sufficiente ma la causa del selloff (ECC vulnerability) non è risolta. Spread validazione 2.98% (MEDIA) riflette la dispersione tra exchange. Attendere stabilizzazione sopra $65 per valutare BUY (fonte: Coinglass 07/12/2026, Twelve Data 08/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Twelve Data - Binance SOL/USD (08/12/2026)", "price": 59.52},
+          {"name": "Coinglass (07/12/2026 23:53 UTC+8)", "price": 61.35}
+        ],
+        "spread_pct": 2.98,
+        "affidabilita": "MEDIA"
+      }
+    }
+  ],
+  "excluded_assets": [],
+  "top_opportunita": [
+    {
+      "rank": 1,
+      "asset": "TSLA SELL",
+      "motivo": "Rottura catalizzatore: SpaceX merger talks collassati per disaccordi sulla valutazione. -10.36% il 7/12, momentum ribassista confermato, volumi anomali. Segnale affidabilita MEDIA (spread 3.37% tra fonti)."
+    },
+    {
+      "rank": 2,
+      "asset": "NVDA SELL",
+      "motivo": "Material weakness nei controlli interni finanziari + filing trimestrale ritardato + pressioni export controls. NVDA già -45% dal massimo 52w. Segnale affidabilita ALTA (spread 1.37%)."
+    },
+    {
+      "rank": 3,
+      "asset": "BTC SELL",
+      "motivo": "Rischio sistemico ECC: vulnerabilità crittografia ellittica scoperta da AI Anthropic/OpenAI. Liquidazioni >$1 miliardo in 24h, -25% in 5 giorni. Segnale affidabilita ALTA (spread 1.29%)."
+    }
+  ],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale inviato. Solo a scopo educativo/analitico.",
+    "allocazione_suggerita": {
+      "short_alta_conviction": {
+        "TSLA": "15%",
+        "NVDA": "15%",
+        "BTC": "10%",
+        "ETH": "10%",
+        "STLA": "5%"
+      },
+      "long_alta_conviction": {
+        "GOOGL": "15%",
+        "META": "15%",
+        "ASML": "10%"
+      },
+      "cash_e_attesa": "5%",
+      "note_portafoglio": "Net short bias in settore chip/crypto. Long su titoli con divergenza positiva nel sell-off (META, GOOGL) e upgrade analisti (ASML). Attenzione al Fed meeting mercoledì che potrebbe generare volatilità su tutte le posizioni."
+    }
+  }
+}
