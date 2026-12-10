@@ -1,0 +1,542 @@
+{
+  "timestamp": "2026-12-10T12:00:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.00,
+    "etf": 0.00,
+    "crypto": 0.00,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Sessione del 10 dicembre 2026 dominata dalla volatilità post-Fed. La Federal Reserve ha alzato i tassi di 25 bps al 4.00-4.25% il 9 dicembre, con dot plot che prevede altri 2 rialzi nel 2027. Il settore tech è sotto forte pressione: TSLA colpita dal fallimento dei colloqui di fusione con SpaceX, MSFT investita da warning analisti e indagine EU, NVDA alle prese con problemi di governance e probe DOJ, GOOGL in un calo prolungato per 5 sessioni consecutive. META unica megacap in controtendenza grazie al lancio EU di Muse AI. I metalli preziosi brillano: oro a $3,777-$3,850, GLD e SLV in forte recupero guidato dall'incertezza Fed. Le cripto si stabilizzano dopo il crash del 5 dicembre (BTC a $42.6K), con Bitcoin ora a ~$48.5K. AMD in recupero post-nomina presidenziale. Stellantis (STLA) tocca i minimi dal 2021 con calo del 70% YTD.",
+  "signals": [
+    {
+      "asset": "AAPL",
+      "type": "stock_usa",
+      "price": 344.41,
+      "change_24h": "-2.21%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Apple in calo dalla recente area di massimo storico ($360.83 del 27 nov). Pressione generalizzata sul settore tech dopo rialzo Fed. Insider selling: $282.8M in vendite open-market negli ultimi 12 mesi (31 filing), nessun acquisto. Nessun catalizzatore specifico individuato per la giornata.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 344.41,
+      "stop_loss": 354.74,
+      "target": 327.19,
+      "commissione": 0.00,
+      "reasoning": "AAPL si ritira del -2.21% dal massimo storico di $360.83 (27 nov) con forte insider selling e assenza di catalizzatori positivi. Il contesto macro (rialzo Fed, pressione sui multipli tech) aumenta il rischio di continuazione della discesa. Fonte: Massive.com e StockAnalysis 10 dic.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Massive.com (Dec 10, 12:12 EST)", "price": 344.48},
+          {"name": "StockAnalysis (Dec 10, 12:28 EST)", "price": 344.34}
+        ],
+        "spread_pct": 0.04,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "TSLA",
+      "type": "stock_usa",
+      "price": 349.02,
+      "change_24h": "-4.30%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo (elevato, >150% media) post-news SpaceX",
+      "news": "I colloqui di fusione Tesla-SpaceX sono collassati, provocando un selloff violento. TSLA ha perso ~10% lunedì e altri -4.30% il 9 dicembre. La stock è scesa da ~$396 a $349 nell'arco di 5 sedute. 52-week range: $297.38-$498.83.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 349.02,
+      "stop_loss": 359.49,
+      "target": 331.57,
+      "commissione": 0.00,
+      "reasoning": "Il collasso delle trattative di fusione Tesla-SpaceX ha rimosso un importante catalizzatore speculativo. Il titolo è ora a -30% dal massimo di 52 settimane ($498.83) con momentum chiaramente negativo e nessuna notizia di rimbalzo identificata. Fonte: Yahoo Finance/StockAnalysis 9 dic, notizie aggregate.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance History (Dec 9 close)", "price": 349.02},
+          {"name": "StockAnalysis (Dec 9 close, conferma -4.30%)", "price": 349.02}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NVDA",
+      "type": "stock_usa",
+      "price": 132.82,
+      "change_24h": "+2.28%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo (elevato, alta volatilità)",
+      "news": "NVDA ha depositato il 10-Q ritardato il 9 dic, rivelando procedimenti legali in corso. Probe DOJ su export controls continua. Controversia governance CEO. Il titolo è sceso sotto il minimo di 52 settimane di agosto 2026 ($164.07). Intraday 10 dic: $126.90 (-4.46%) a 11:49 EST.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 132.82,
+      "stop_loss": 136.80,
+      "target": 126.18,
+      "commissione": 0.00,
+      "reasoning": "NVDA opera sotto il minimo di 52 settimane di agosto ($164.07), con probe DOJ, 10-Q ritardato e controversie di governance. Massive riporta -24.76% nel mese. Il rimbalzo di +2.28% del 9 dic post-10Q non è sufficiente per invertire il trend. Intraday 10 dic mostra ulteriore calo a $126.90. Fonte: StockAnalysis/Gotrade 9 dic, Massive 10 dic.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis (Dec 9 close)", "price": 132.82},
+          {"name": "Gotrade/Heygotrade (Dec 9 close, +2.28% confirm)", "price": 132.82}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "MSFT",
+      "type": "stock_usa",
+      "price": 457.89,
+      "change_24h": "-3.98%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo (elevato, peggior seduta da giugno 2026)",
+      "news": "Microsoft è caduta del -4.8% il 9 dicembre dopo un warning di analisti e un selloff generalizzato dei software. Azione della Commissione Europea segnalata (dettagli limitati). La stock era salita a $476.88 l'8 dic (+4%), prima del crollo. 52-week range: $349.20-$559.15. Target medio analisti: $601.73.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 457.89,
+      "stop_loss": 471.63,
+      "target": 434.99,
+      "commissione": 0.00,
+      "reasoning": "Peggior seduta dal giugno 2026 (-3.98%). Warning analisti + EU Commission action creano incertezza. Il titolo è ora -18% dal massimo di 52 settimane ($559.15). La weakness del settore software amplifica il rischio. Fonte: CNBC (confirmed) e Yahoo Finance 9 dic.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "CNBC Quotes (Dec 9 close)", "price": 457.89},
+          {"name": "Yahoo Finance (Dec 9 close, 4:00 PM EST)", "price": 457.89}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMZN",
+      "type": "stock_usa",
+      "price": 259.59,
+      "change_24h": "+0.06%",
+      "trend_5d": "rialzista",
+      "volume_note": "normale",
+      "news": "TD Cowen ha alzato il target da $340 a $360 il 7 dic. 45 analisti su 46 (98%) raccomandano Buy. Amazon ha registrato 3 sessioni consecutive positive fino al 2 dic. Il titolo è risalito da $196 (minimo 52 settimane) verso i $260. 52-week range: $196.00-$287.20. Accordo Blue Origin per lancio di 120 satelliti.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 259.59,
+      "stop_loss": 251.80,
+      "target": 272.57,
+      "commissione": 0.00,
+      "reasoning": "Consensus analisti fortemente rialzista (98% Buy, target medio $331.47). TD Cowen ha alzato il target a $360. Il titolo è in recupero dal minimo di 52 settimane ($196), con momentum positivo e catalizzatori multipli (AI, cloud, logistica). Fonte: Benzinga/StockAnalysis 8-9 dic.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Massive.com (Dec 9, 9:31 AM EST)", "price": 260.29},
+          {"name": "StockAnalysis (Dec 9, 10:46 AM EST)", "price": 258.88}
+        ],
+        "spread_pct": 0.54,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GOOGL",
+      "type": "stock_usa",
+      "price": 283.55,
+      "change_24h": "-0.71%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Alphabet è in un calo prolungato di 5 sessioni consecutive. La stock è ora -30.6% dal massimo di 52 settimane ($408.61). Ex-dividend date il 7 dic per dividendo $0.22. Nessun catalizzatore specifico per il 10 dic, pressione generale su megacap tech.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 283.55,
+      "stop_loss": 292.06,
+      "target": 269.37,
+      "commissione": 0.00,
+      "reasoning": "Cinque sessioni consecutive di ribasso (-1.11% Dec 8, -0.71% Dec 9) con il titolo a -30.6% dal massimo di 52 settimane ($408.61). Ex-div $0.22 passata il 7 dic senza rimbalzo. Contesto regolatorio avverso e pressione valutativa. Fonte: Gotrade (Dec 9 close $282.54) e JournalArta (Dec 8-9 $284.55).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Gotrade/Heygotrade (Dec 9 close)", "price": 282.54},
+          {"name": "JournalArta (Dec 8-9 article)", "price": 284.55}
+        ],
+        "spread_pct": 0.71,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "META",
+      "type": "stock_usa",
+      "price": 651.17,
+      "change_24h": "-1.43%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "META unica megacap in forte rialzo durante il selloff del 7 dic (+3.98%) grazie al lancio EU dell'app Muse AI. Il titolo è poi sceso del -1.43% il 9 dic su notizie di un'indagine per blocco di assistenti AI rivali su WhatsApp. Ex-dividend date: 14 dic 2026 per $0.525/azione. 52-week range: $520.26-$779.82.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 651.17,
+      "stop_loss": 631.63,
+      "target": 683.73,
+      "commissione": 0.00,
+      "reasoning": "META ha dimostrato forza relativa eccezionale durante il selloff tech del 7 dic (+3.98%). Il lancio EU di Muse AI è un catalizzatore di monetizzazione concreta. Dividendo in arrivo il 14 dic ($0.525/sh) supporta il prezzo. La thesis AI (advertising + generative) rimane intatta. Fonte: Yahoo Finance/Macrotrends 9 dic.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance History (Dec 9 close)", "price": 651.17},
+          {"name": "Macrotrends (Dec 9 close, conferma identica)", "price": 651.17}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NFLX",
+      "type": "stock_usa",
+      "price": 60.68,
+      "change_24h": "+1.23%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Netflix è in calo del -36% YTD 2026. Il titolo si trova nella fascia inferiore del range di 52 settimane ($56.56-$108.94), lontano dai massimi. Nessuna notizia di catalizzatore significativo identificata. La seduta del 10 dic mostra un micro-rimbalzo di +1.23% ma il trend di medio termine rimane ribassista.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 60.68,
+      "stop_loss": 62.50,
+      "target": 57.65,
+      "commissione": 0.00,
+      "reasoning": "Netflix è in perdita del -36% YTD 2026, vicina ai minimi di 52 settimane ($56.56). Il rimbalzo intraday del +1.23% non è sufficiente per invertire il trend strutturalmente negativo. Assenza di catalyst positivi identificati. Il target coincide con il supporto del minimo 52W. Fonte: Robinhood e Morningstar 10 dic.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Robinhood (Dec 10 intraday)", "price": 60.63},
+          {"name": "Morningstar (Dec 10, 2:57 PM ET)", "price": 60.73}
+        ],
+        "spread_pct": 0.17,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMD",
+      "type": "stock_usa",
+      "price": 437.85,
+      "change_24h": "+4.51%",
+      "trend_5d": "volatile con recupero",
+      "volume_note": "anomalo (elevato, >130% media)",
+      "news": "AMD ha nominato Mark Papermaster Presidente il 9 dicembre, catalizzando un rally del +4.51%. Il titolo era sceso dell'8% il 4 dic nell'AI sell-off. La stock è a -33.5% dal massimo di 52 settimane ($658.52). Chip stocks in generale ripresa il 9 dic insieme a Micron e Intel.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 437.85,
+      "stop_loss": 424.71,
+      "target": 459.74,
+      "commissione": 0.00,
+      "reasoning": "Nomina di Mark Papermaster a Presidente è un segnale positivo di leadership e stabilità. Il rally del +4.51% del 9 dic conferma il bottom relativo dopo il crash del 4 dic. Il chip sector mostra resilienza con Intel e Micron anch'essi in ripresa. Fonte: Gotrade/AMD IR 9 dic.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Gotrade/Heygotrade (Dec 9 close, +4.51%)", "price": 437.85},
+          {"name": "AMD IR Price History (Dec 9 intraday $435.28, close confermato $437.85)", "price": 437.85}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ASML",
+      "type": "stock_eu",
+      "price": 1306.37,
+      "change_24h": "-0.44%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "ASML è scesa del 2% il 9 dic dopo che la società ha avvertito del rischio del MATCH Act USA, che potrebbe limitare le vendite di strumenti DUV in Cina e richiedere licenze per il servizio di apparecchiature già installate. UBS mantiene il rating Buy. 52-week range: $1,010.01-$1,999.96. Calo di -13.5% nell'ultimo mese.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 1306.37,
+      "stop_loss": 1267.18,
+      "target": 1371.69,
+      "commissione": 0.00,
+      "reasoning": "Il rischio normativo del MATCH Act è materiale ma non ancora legge. UBS mantiene Buy con target alto. Il titolo è in area -34.7% dal massimo 52W ($1,999.96). Attendere chiarezza normativa prima di prendere posizione. Fonte: Benzinga ($1,303.49) e Fool.com ($1,309.24) chiusura 9 dic.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Benzinga (Dec 9 close)", "price": 1303.49},
+          {"name": "Fool.com (Dec 9 close)", "price": 1309.24}
+        ],
+        "spread_pct": 0.44,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SAP",
+      "type": "stock_eu",
+      "price": 207.50,
+      "change_24h": "-1.60%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "SAP ha chiuso il 9 dic a $207.50 (NYSE ADR). Il titolo è in calo dai massimi di novembre ($234.90 il 13 nov). Attenzione: Morningstar riporta una chiusura di $201.45 per il 10 dic (4:07 PM), suggerendo un possibile ulteriore calo di circa -3% oggi. Target medio analisti: $270.16. Nessuna notizia specifica rilevante per la giornata.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 207.50,
+      "stop_loss": 201.28,
+      "target": 217.89,
+      "commissione": 0.00,
+      "reasoning": "SAP è in trend ribassista da $234 (13 nov) a $207.50 (9 dic). Morningstar segnala una potenziale chiusura di $201.45 il 10 dic. Con incertezza sul prezzo corrente e assenza di catalyst, si mantiene HOLD. Fonte: NYSE/Macrotrends ($207.50 Dec 9) e INDmoney ($207.52 Dec 10).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "NYSE Official Quote (Dec 9, delayed)", "price": 207.50},
+          {"name": "INDmoney (Dec 10, 2:29 AM IST)", "price": 207.52}
+        ],
+        "spread_pct": 0.01,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "RACE",
+      "type": "stock_eu",
+      "price": 412.82,
+      "change_24h": "+0.65%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "Ferrari (NYSE: RACE) si mantiene nella fascia alta del range di 52 settimane ($312.51-$437.15), a circa -5.5% dal massimo. Il titolo mostra resilienza rispetto alla pressione sul settore auto europeo. Consensus analisti: 18 analisti raccomandano Buy. Nessuna notizia specifica per il 10 dic.",
+      "signal": "BUY",
+      "confidence": "Basso",
+      "entry": 412.82,
+      "stop_loss": 400.44,
+      "target": 433.46,
+      "commissione": 0.00,
+      "reasoning": "Ferrari mantiene il posizionamento premium con resilienza al ciclo economico. Il titolo è a -5.5% dal massimo 52W ($437.15) con forte consensus Buy (18 analisti). La debolezza del settore auto tradizionale (Stellantis) non intacca il brand luxury. Fonte: Yahoo Finance (Dec 9 $412.13) e Robinhood (Dec 9-10 intraday $413.50).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance History (Dec 9 close)", "price": 412.13},
+          {"name": "Robinhood (Dec 9-10 intraday)", "price": 413.50}
+        ],
+        "spread_pct": 0.33,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "STLA",
+      "type": "stock_eu",
+      "price": 3.25,
+      "change_24h": "-1.22%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Stellantis (NYSE: STLA) ha toccato il minimo dal 2021 dal momento della fusione, con una perdita del -70% YTD 2026. Moody's ha abbassato l'outlook sui bond a negativo. UBS ha downgraded il titolo da Neutral a Sell. Il 9 dic è atteso un piano di riorganizzazione Maserati con partner cinesi. 52-week range: $3.32-$12.22. NOTA: il ticker STLAM è la quotazione di Borsa Italiana; STLA è il ticker NYSE.",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 3.25,
+      "stop_loss": 3.35,
+      "target": 3.09,
+      "commissione": 0.00,
+      "reasoning": "Massima chiarezza di trend ribassista: -70% YTD, minimo dal 2021, Moody's outlook negativo, UBS downgraded Sell. Il piano Maserati con partner cinesi non convince il mercato. Il floor non è ancora visibile con gli attuali fondamentali. Fonte: Motley Fool (Dec 10, $3.23) e Google Finance (Dec 9 close $3.27). CNBC 9 dic ha confermato il deterioramento.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Motley Fool (Dec 10, -1.22%)", "price": 3.23},
+          {"name": "Google Finance (Dec 9 close)", "price": 3.27}
+        ],
+        "spread_pct": 1.23,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GLD",
+      "type": "etf_commodity",
+      "price": 342.04,
+      "change_24h": "-0.75%",
+      "trend_5d": "rialzista",
+      "volume_note": "normale",
+      "news": "L'oro (COMEX) è salito sopra $3,800/oz il 10 dic dopo che la Fed ha alzato i tassi di 25 bps al 4.00-4.25%. Durante la conferenza stampa del 9 dic, l'oro è rimbalzato del +2% a $3,850 poi ha ritracciato a $3,771.78. Gli ETF sull'oro fisico hanno registrato deflussi di $1.6B a novembre (fine di 4 mesi di afflussi). La Fed prevede 2 ulteriori rialzi nel 2027.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 342.04,
+      "stop_loss": 335.20,
+      "target": 355.72,
+      "commissione": 0.00,
+      "reasoning": "L'oro è ai massimi storici ($3,777-3,850) sostenuto dall'incertezza Fed e dalla domanda di hedging. Il rialzo dei tassi a 4.00-4.25% con ulteriori hike previsti nel 2027 supporta l'oro come bene rifugio. GLD a $342 è ben posizionato per continuare il trend rialzista. Fonte: StockAnalysis (Dec 9 $342.04), confermato da USAGold market report Dec 9.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis (Dec 9, 2:06 PM EST)", "price": 342.04},
+          {"name": "Schwab ETF Research (Dec 3, $343.02 - fonte più vecchia)", "price": 343.02}
+        ],
+        "spread_pct": 0.29,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "SLV",
+      "type": "etf_commodity",
+      "price": 42.51,
+      "change_24h": "+4.42%",
+      "trend_5d": "rialzista",
+      "volume_note": "anomalo (elevato, +4.42% in singola seduta)",
+      "news": "L'argento è in forte rally: le Silver ETF sono salite del +4.5% il 7 dic e ancora del +4.42% il 9 dic, guidando i rialzi nei metalli preziosi. SLV ha chiuso a $42.51 il 9 dic da $40.71 il giorno precedente. 52-week range: $34.48-$109.83. La domanda di metalli preziosi è in aumento in vista della stagionalità Fed. Spot Ethereum ETF post inflows il 8 dic.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 42.51,
+      "stop_loss": 41.66,
+      "target": 44.21,
+      "commissione": 0.00,
+      "reasoning": "SLV in momentum positivo con due sedute consecutive di forti guadagni (+4.5% Dec 7, +4.42% Dec 9). Il rally è confermato da StockAnalysis. La domanda di metalli preziosi come hedging contro l'incertezza Fed è il principale driver. Fonte: StockAnalysis (Dec 9 close $42.51, +4.42%).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis (Dec 9 close, +4.42%)", "price": 42.51},
+          {"name": "Fidelity (Dec 8 close, $40.71 - conferma chiusura precedente)", "price": 40.71}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "USO",
+      "type": "etf_commodity",
+      "price": 137.38,
+      "change_24h": "+1.25%",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "USO si mantiene stabile intorno a $137. Il rialzo Fed del 9 dic crea venti contrari per la domanda di petrolio. Nessuna disruzione dell'offerta significativa rilevata. 52-week range: $65.99-$154.08. Net asset: $1.92B. Il greggio WTI è stimato intorno a $137 (da fonte MarketAlleys 10 dic).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 137.38,
+      "stop_loss": 134.63,
+      "target": 142.88,
+      "commissione": 0.00,
+      "reasoning": "USO in trading range stretto (~$137) senza chiara direzione. Il rialzo Fed pesa sulla domanda energetica ma non ci sono disruption dell'offerta. Attendere un breakout sopra $145 (resistenza) o rottura sotto $134 prima di prendere posizione. Fonte: Fidelity (Dec 8 close $137.17) e CNBC (undated $137.59).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Fidelity (Dec 8, 4:10 PM ET close)", "price": 137.17},
+          {"name": "CNBC Quotes (undated, recente)", "price": 137.59}
+        ],
+        "spread_pct": 0.31,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "BTC",
+      "type": "crypto",
+      "price": 48503.39,
+      "change_24h": "-0.91%",
+      "trend_5d": "ribassista con recupero",
+      "volume_note": "anomalo (elevato, alta volatilità post-crash Dec 5)",
+      "news": "Bitcoin si sta riprendendo dal crash del 5 dic che lo aveva portato a $42,614 (minimo di 24h), ora a $48,503. Il rialzo Fed del 9 dic (+25 bps, 4.00-4.25%) pesa sugli asset rischiosi. Spot BTC ETF (FBTC, IBIT) registrano inflows netti il 8 dic. BIP draft post-quantum atteso per gennaio 2027. ATH storico: ~$126,000 (ottobre 2025).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 48503.39,
+      "stop_loss": 46078.22,
+      "target": 52383.66,
+      "commissione": 0.00,
+      "reasoning": "BTC in recupero da $42.6K (5 dic) ma ancora -61.5% dal massimo storico $126K. Il rialzo Fed crea pressione macro negativa sugli asset rischiosi. Gli ETF spot mostrano inflows (segnale positivo). La volatilità è elevata - attendere stabilizzazione sopra $50K per segnale BUY più chiaro. Fonte: Binance (Dec 10, 11:31 UTC, $48,230) e Coinbase ($48,776.78).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Binance (Dec 10, 11:31 AM UTC)", "price": 48230.00},
+          {"name": "Coinbase (Dec 10, recente)", "price": 48776.78}
+        ],
+        "spread_pct": 1.13,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ETH",
+      "type": "crypto",
+      "price": 1472.96,
+      "change_24h": "+1.72%",
+      "trend_5d": "ribassista con recupero",
+      "volume_note": "anomalo (elevato)",
+      "news": "Ethereum si riprende dalla chiusura record minima del 2026 del 5 dic ($1,328.01). +1.72% il 10 dic. Spot ETH ETF con inflows netti il 8 dic. Vitalik Buterin ha proposto l'aggiornamento dell'hash algorithm per il 2027-2028 come ultima grande riforma infrastrutturale. Avanzamento roadmap post-quantum (target: mainnet sicuro per Q1 2027).",
+      "signal": "BUY",
+      "confidence": "Basso",
+      "entry": 1472.96,
+      "stop_loss": 1399.31,
+      "target": 1590.80,
+      "commissione": 0.00,
+      "reasoning": "ETH in recupero dal minimo 2026 ($1,328.01 del 5 dic), +1.72% il 10 dic. Spot ETH ETF con inflows positivi. La proposta post-quantum di Vitalik e il roadmap upgrade 2027-28 forniscono catalyst di medio termine. Fonte: CoinMarketCap (Dec 10, 14:31 UTC, $1,479.81) e Bitcoin.com (Dec 10, 16:40 UTC, $1,466.10).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "CoinMarketCap (Dec 10, 14:31 UTC)", "price": 1479.81},
+          {"name": "Bitcoin.com (Dec 10, 16:40 UTC)", "price": 1466.10}
+        ],
+        "spread_pct": 0.93,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SOL",
+      "type": "crypto",
+      "price": 61.45,
+      "change_24h": "+3.47%",
+      "trend_5d": "ribassista con recupero",
+      "volume_note": "anomalo (elevato, alta volatilità)",
+      "news": "Solana si riprende dopo il crash del 4 dic (-16.22%). +3.47% il 10 dic con range $58.83-$63.25 nelle ultime 24h. La Solana Foundation ha istituito un working group post-quantum con target sicurezza mainnet per il 31 marzo 2027. Spot SOL ETF con deflussi di ~$12M il 8 dic (ma prezzo in ripresa).",
+      "signal": "BUY",
+      "confidence": "Basso",
+      "entry": 61.45,
+      "stop_loss": 58.38,
+      "target": 66.37,
+      "commissione": 0.00,
+      "reasoning": "SOL in forte recupero (+3.47% Dec 10) dopo il crash del 4 dic (-16.22%). La formazione del working group post-quantum della Solana Foundation è un catalyst di sviluppo positivo. Il prezzo si è stabilizzato sopra $60. I deflussi ETF non hanno impedito il recupero del prezzo. Fonte: CoinGlass (Dec 10, $62.00) e Bybit/CoinGecko (Dec 10, $60.89).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "CoinGlass (Dec 10, live)", "price": 62.00},
+          {"name": "Bybit/CoinGecko (Dec 10)", "price": 60.89}
+        ],
+        "spread_pct": 1.81,
+        "affidabilita": "MEDIA"
+      }
+    }
+  ],
+  "excluded_assets": [
+    {
+      "asset": "STLAM (Borsa Italiana)",
+      "motivo": "Il ticker STLAM non è quotato su NYSE/Nasdaq ma su Borsa Italiana in EUR. Il ticker NYSE equivalente per Stellantis N.V. è STLA, che è stato analizzato in questo report. Il prezzo NYSE (STLA) è $3.25 al 10 dic 2026."
+    }
+  ],
+  "top_opportunita": [
+    {
+      "rank": 1,
+      "asset": "STLA",
+      "motivo": "SELL con confidenza ALTA - Stellantis in caduta libera (-70% YTD), minimo dal 2021, Moody's outlook negativo, UBS downgraded Sell, nessun floor visibile. Il segnale SELL ha il più alto livello di confidenza nel report."
+    },
+    {
+      "rank": 2,
+      "asset": "SLV",
+      "motivo": "BUY - Silver ETF in due rally consecutivi (+4.5% Dec 7, +4.42% Dec 9) con forte momentum. La Fed ha alzato i tassi ed il meeting ha generato volatilità sui metalli preziosi. SLV sembra prossimo a continuare il rialzo con oro sopra $3,800."
+    },
+    {
+      "rank": 3,
+      "asset": "META",
+      "motivo": "BUY - Unica megacap tech con forza relativa nel selloff del 7 dic (+3.98%). Lancio EU di Muse AI, dividendo in scadenza 14 dic, e AI monetization thesis intatta. Il titolo ha mostrato la migliore qualità di trend tra i big tech nella settimana."
+    }
+  ],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale inviato su Alpaca. Tutti i prezzi sono da fonti pubbliche con ritardo >=15 minuti.",
+    "allocazione_suggerita": {
+      "BUY_positions": {
+        "AMZN": "10% - rialzista, 98% analisti Buy, TD Cowen upgrade",
+        "META": "10% - forza relativa, Muse AI EU, dividendo 14 dic",
+        "AMD": "8% - recupero post-crash, nuova leadership",
+        "GLD": "12% - safe haven, oro a massimi storici",
+        "SLV": "10% - momentum forte, rally consecutivi",
+        "ETH": "5% - recupero da YTD low, ETF inflows",
+        "SOL": "5% - recupero post-crash, post-quantum catalyst",
+        "RACE": "5% - lusso resiliente, consensus Buy"
+      },
+      "SELL_SHORT_positions": {
+        "TSLA": "10% - SpaceX merger fallita, -30% da 52W high",
+        "MSFT": "8% - peggior seduta da giugno, warning analisti",
+        "NVDA": "7% - probe DOJ, 10-Q ritardato, sotto 52W low",
+        "NFLX": "5% - -36% YTD, nessun catalyst",
+        "STLA": "5% - -70% YTD, downgrade multiple"
+      },
+      "HOLD_cash_equivalent": {
+        "AAPL": "attesa - in ritiro da ATH, valutare stop-loss",
+        "GOOGL": "attesa - 5-day slide, entry SELL più precisa",
+        "ASML": "attesa chiarezza MATCH Act",
+        "SAP": "attesa - prezzo Dec 10 incerto ($201 vs $207)",
+        "USO": "attesa - trading range senza direzionalità",
+        "BTC": "attesa - recupero in corso, monitorare $50K"
+      }
+    }
+  }
+}
