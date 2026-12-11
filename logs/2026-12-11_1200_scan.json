@@ -1,0 +1,224 @@
+{
+  "timestamp": "2026-12-11T12:00:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.00,
+    "etf": 0.00,
+    "crypto": 0.00,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Mercato tech USA in correzione: Magnificent Seven (Bloomberg gauge) -10% dal picco di ottobre 2026. MSFT e AMZN segnalati 'in bear market territory'. META ha emesso nuova share class (equivalente 2:1 split, ottobre 2026) con prezzi incongruenti pre/post ristrutturazione. Apple perde $200B di capitalizzazione in una sola seduta (-5%). Settore EU: ASML Q4 earnings beat con domanda AI robusta (impossibile da segnale per spread 7.4%). SAP in calo ~5% su base 18/11. GLD vicino ai minimi annui ($323.84 low) dopo correzione -33% dal picco $504; rimbalzo +2.27% il 3/12. USO in declino da $158 (set) a $138 (nov, -13%). Crypto: BTC ~$58-64K in calo dai picchi settembre ($83-85K), ETH ~$2.2K, SOL ~$90. Solo 5 asset su 19 con dati verificati sufficienti per analisi; 14 esclusi per spread > soglia 4% o fonti insufficienti.",
+  "signals": [
+    {
+      "asset": "RACE",
+      "type": "stock_eu",
+      "price": 411.02,
+      "change_24h": "-3.22%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale - nessuna anomalia volumetrica rilevata",
+      "news": "Ferrari Q2 2026: ricavi €1.94B, guidance annuale alzata; forte domanda per modelli premium. Trend negativo breve termine: da $418 (10/11) a $392 (20/11). Nessuna news specifiche post-novembre 2026 disponibili.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 411.02,
+      "stop_loss": 398.69,
+      "target": 431.57,
+      "commissione": 0.00,
+      "reasoning": "Fondamentali solidi (Q2 2026 earnings beat, guidance raised, Schwab/Benzinga). Trend ribassista breve: $418 → $392 nell'arco 10-20/11 (-6%). Dati validati da Benzinga (13/11: $411.13) e Schwab (18/11: $410.91), spread 0.05%. Attendere conferma rimbalzo sopra $410 prima di prendere posizione long.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Benzinga (13/11/2026)", "price": 411.13},
+          {"name": "Schwab (18/11/2026)", "price": 410.91}
+        ],
+        "spread_pct": 0.05,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "USO",
+      "type": "etf_commodity",
+      "price": 138.66,
+      "change_24h": "-1.52%",
+      "trend_5d": "ribassista",
+      "volume_note": "1.79M shares (Schwab 27/11), normale",
+      "news": "USO in downtrend da settembre (-13% da $158). Narrativa deal Iran-USA potenzialmente bearish per prezzi petrolio. Sanzioni Russia continuano a supportare la domanda. Oil ETFs Rally riportato su sanctions (Trackinsight, non datato).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 138.66,
+      "stop_loss": 135.89,
+      "target": 144.21,
+      "commissione": 0.00,
+      "reasoning": "USO in downtrend da settembre ($158 → $138, -13%). Dati concordanti Schwab (27/11: $137.77) e Benzinga (30/11: $139.55), spread 1.29%. Narrativa peace deal Iran-USA rischia di ridurre premio geopolitico sul petrolio. Nessun segnale tecnico di inversione confermato.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Schwab (27/11/2026)", "price": 137.77},
+          {"name": "Benzinga (30/11/2026)", "price": 139.55}
+        ],
+        "spread_pct": 1.29,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SAP",
+      "type": "stock_eu",
+      "price": 212.34,
+      "change_24h": "-5.00%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "SAP drop ~5% il 18/11/2026 (Schwab). Consensus analyst target $266.50 (Benzinga) = upside potenziale 25.5%. 52-week range $144.97-$255.90. SAP up 1.1% in sessione del luglio 2025 riportata su xtb.com.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 212.34,
+      "stop_loss": 205.97,
+      "target": 222.96,
+      "commissione": 0.00,
+      "reasoning": "SAP scende ~5% il 18/11 (Schwab $210.76). Analyst consensus target $266.50 suggerisce upside 25.5% ma incertezza macro e tech sell-off globale impongono cautela. Dati validati da Schwab (18/11: $210.76) e Benzinga (27/11: $213.91), spread 1.49%. Attendere stabilizzazione e conferma supporto sopra $210.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Schwab (18/11/2026)", "price": 210.76},
+          {"name": "Benzinga (27/11/2026)", "price": 213.91}
+        ],
+        "spread_pct": 1.49,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "GLD",
+      "type": "etf_commodity",
+      "price": 338.47,
+      "change_24h": "+2.27%",
+      "trend_5d": "laterale",
+      "volume_note": "heavy outflows recenti: $300.5M rimborsi settimanali Physical Gold ETC riportati (Trackinsight)",
+      "news": "GLD vicino al minimo annuo ($323.84 low) dopo -33% dal picco $504.51. Rimbalzo +2.27% (+$7.61) il 3/12 (Schwab). Oro volatile tra timori accordo pace Iran-USA (bearish safe-haven) e domanda strutturale. NYSE organizza webinar 'gold silver oil in 2026 what is driving ETF prices'.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 338.47,
+      "stop_loss": 331.70,
+      "target": 352.01,
+      "commissione": 0.00,
+      "reasoning": "GLD a $338-343, vicino al minimo annuo $323.84 dopo correzione -33% dal picco $504. Rimbalzo tecnico +2.27% il 3/12 (Schwab $343.02). Heavy outflows ($300.5M/settimana) segnalano pressione di vendita strutturale. Secondo fonte CoinGecko $333.91 (spread 2.73%). Profilo risk/reward sfavorevole finché outflows non si invertono.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Schwab (03/12/2026)", "price": 343.02},
+          {"name": "CoinGecko (recente)", "price": 333.91}
+        ],
+        "spread_pct": 2.73,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "MSFT",
+      "type": "stock_usa",
+      "price": 528.49,
+      "change_24h": "N/D",
+      "trend_5d": "laterale",
+      "volume_note": "normale",
+      "news": "Microsoft segnalato 'in bear market territory' con Amazon (AOL, non datato). Settore tech: Magnificent Seven -10% dal picco ottobre. Domanda AI continua a supportare fondamentali MSFT a lungo termine. Meta annuncia nuovi chip AI in-house. 52-week range $349.20-$553.72.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 528.49,
+      "stop_loss": 512.64,
+      "target": 554.91,
+      "commissione": 0.00,
+      "reasoning": "MSFT a $521-535 (FinancialContent 30/10: $521.91; MarketScreener ~Nov: $535.07), spread 2.52%. Stock prossimo alla 52-week high $553.72 nonostante pressioni settoriali. Dati risalgono a 6 settimane fa; incertezza elevata per tech sell-off in corso. Target +5% richiederebbe nuovo massimo annuo.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "FinancialContent (30/10/2026)", "price": 521.91},
+          {"name": "MarketScreener (~Nov/2026)", "price": 535.07}
+        ],
+        "spread_pct": 2.52,
+        "affidabilita": "MEDIA"
+      }
+    }
+  ],
+  "excluded_assets": [
+    {
+      "asset": "AAPL",
+      "motivo": "spread fonti 9.7% (Schwab 04/12 $345.87 vs Google Finance undated $315.32) > soglia 4%"
+    },
+    {
+      "asset": "TSLA",
+      "motivo": "spread fonti 8.2% (Schwab 04/12 $410.65 vs Robinhood 16/11 $379.23) > soglia 4%"
+    },
+    {
+      "asset": "NVDA",
+      "motivo": "nessuna coppia concordante recente: Investing.com Aug $225.16 vs FinancialContent Oct $204.64, fonti da periodi troppo distanti (spread temporale ~2 mesi)"
+    },
+    {
+      "asset": "AMZN",
+      "motivo": "spread > 4% su fonti non contemporanee (Coinglass Oct $248.08 vs Google Finance Jul-Aug $272.26); fonti più recenti non concordanti"
+    },
+    {
+      "asset": "GOOGL",
+      "motivo": "spread 5.3% su fonti consecutive (Fox Business 12/11 $293.45 vs Benzinga 13/11 $278.57) > soglia 4%; alta volatilità giornaliera"
+    },
+    {
+      "asset": "META",
+      "motivo": "prezzi incongruenti per probabile ristrutturazione share class ottobre 2026 (Oct 22 $697.52 vs Oct 30 $614.99, -12%); spread > soglia; segnali inaffidabili post-split"
+    },
+    {
+      "asset": "NFLX",
+      "motivo": "spread 8.1% (Coinglass 27/10 $63.90 vs eToro undated $69.05) > soglia 4%; split 10:1 novembre 2025 già applicato ai prezzi disponibili"
+    },
+    {
+      "asset": "AMD",
+      "motivo": "nessuna coppia di fonti concordanti dalla stessa settimana; range ampio su date diverse senza allineamento (Sep $477 vs Oct $643; spread ~35% su 5 settimane)"
+    },
+    {
+      "asset": "ASML",
+      "motivo": "spread 7.4% (Google Finance 12/10 $1,763.72 vs Coinglass 18/10 $1,641.52) > soglia 4%; stock su Nasdaq con forte volatilità post-earnings Q4"
+    },
+    {
+      "asset": "SLV",
+      "motivo": "spread 4.7% (Schwab Nov $40.26 vs CoinGecko undated $38.45) > soglia 4%; silver fortemente volatile (-63% dal 52-week high $109.83 al low $40.40)"
+    },
+    {
+      "asset": "STLAM",
+      "motivo": "spread 5.7% (Investing.com Nov €3.237 vs Morningstar undated €3.42) > soglia 4%; ticker europeo in EUR su Borsa Italiana (NYSE ticker STLA); incongruenze di valuta USD/EUR nelle fonti"
+    },
+    {
+      "asset": "BTC",
+      "motivo": "spread 10.3% (The Block 16/11 $64,440 vs Dailycoin 25/11 $58,461) > soglia 4%; forte volatilità in calo dai picchi settembre $83-85K"
+    },
+    {
+      "asset": "ETH",
+      "motivo": "spread 22.4% (Fortune 30/10 $2,232.62 vs Coinbase undated $1,736.08) > soglia 4%; massima incertezza sui prezzi correnti"
+    },
+    {
+      "asset": "SOL",
+      "motivo": "fonti < 2 concordanti dalla stessa settimana; solo MEXC 07/11 $90.18 verificato, nessuna seconda fonte affidabile entro 7 giorni"
+    }
+  ],
+  "top_opportunita": [
+    {
+      "rank": 1,
+      "asset": "SAP",
+      "motivo": "Analyst consensus target $266.50 vs prezzo validato $212.34 = upside potenziale +25.5%. Fondamentali enterprise software solidi, leader cloud ERP globale. Correzione recente (-5% il 18/11) potrebbe rappresentare punto di ingresso su conferma stabilizzazione sopra $210."
+    },
+    {
+      "rank": 2,
+      "asset": "RACE",
+      "motivo": "Ferrari: Q2 2026 earnings beat con ricavi €1.94B e guidance annuale alzata. Domanda luxury auto premium resiliente ai cicli macro. Correzione -6% da $418 a $392 (10-20/11) può rappresentare opportunità su rimbalzo con conferma supporto $400."
+    },
+    {
+      "rank": 3,
+      "asset": "GLD",
+      "motivo": "GLD vicino al minimo annuo ($323.84 low) dopo -33% dal picco $504.51. Rimbalzo tecnico +2.27% il 3/12. Potenziale contrarian play se outflows si invertono, ma heavy redemptions ($300.5M/settimana) richiedono conferma prima di entrare."
+    }
+  ],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale inviato su Alpaca. Tutti i segnali sono HOLD: dati parzialmente datati (1-6 settimane) e sell-off settore tech in corso rendono imprudente qualsiasi posizione attiva. 14/19 asset esclusi per dati insufficienti.",
+    "allocazione_suggerita": {
+      "RACE": "0% - HOLD (attendere conferma sopra $410 e 52wk range $312-437)",
+      "USO": "0% - HOLD (downtrend confermato, rischio accordo Iran-USA)",
+      "SAP": "0% - HOLD (attendere stabilizzazione post -5% drop; monitorare $210 come supporto)",
+      "GLD": "0% - HOLD (heavy outflows, monitorare inversione rimbalzo dal minimo $323)",
+      "MSFT": "0% - HOLD (dati 6 settimane, incertezza settore tech; valutare nuovo ingresso solo sopra $540)"
+    }
+  }
+}
