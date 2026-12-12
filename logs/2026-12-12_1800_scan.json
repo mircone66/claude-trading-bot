@@ -1,0 +1,529 @@
+{
+  "timestamp": "2026-12-12T18:13:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "prezzi_riferimento": "chiusura venerdì 11/12/2026 (ultimo giorno di borsa; sabato 12/12 mercati azionari chiusi); crypto: prezzi live sabato mattina 12/12/2026",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.00,
+    "etf": 0.00,
+    "crypto": 0.00,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "12 dicembre 2026 (sabato) — Mercato azionario chiuso. Ultimo close venerdì 11 dicembre 2026. La Fed ha alzato i tassi +25bps mercoledì 10/12, causando forte selloff giovedì con Nasdaq -3% e S&P 500 -3%. Recovery parziale venerdì guidata da META (+5.85%, endorsement istituzionale AI), NFLX (+3.17%, diritti FIFA World Cup 2030/2034), ASML (+5.3%), STLA (+3.7%, piano Brampton). NVDA ha toccato nuovo minimo 52-settimane ($123.88) prima di rimbalzare a $127.53. Oil ETF (USO) -5.47% per forza dollaro e atteggiamento hawkish Fed. Oro in lieve recupero (+0.78%) dopo crollo -4.13% del 10/12. BTC rimbalzo sopra $47,900 (+2.36%) dopo 9 settimane consecutive di perdite settimanali.",
+  "signals": [
+    {
+      "asset": "AAPL",
+      "type": "stock_usa",
+      "price": 338.65,
+      "change_24h": "-0.81%",
+      "trend_5d": "ribassista",
+      "volume_note": "41.3M azioni (nella norma, leggermente sotto media)",
+      "news": "Apple parte del sell-off tech innescato da preoccupazioni sul finanziamento AI e rialzo Fed. Nessun catalizzatore specifico. Rimane relativamente difensiva vs peers.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 338.65,
+      "stop_loss": 328.49,
+      "target": 355.58,
+      "commissione": 0.00,
+      "reasoning": "Trend 5gg ribassista (-2.1% da $345.90 del 4/12). Nessun catalizzatore positivo identificato nel breve termine. Attesa di stabilizzazione prima di eventuale ingresso. Fonte: investor.apple.com, heygotrade.com (chiusura 11/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "heygotrade.com (11/12/2026 close)", "price": 338.65},
+          {"name": "investor.apple.com / StockAnalysis (11/12/2026 close)", "price": 338.65}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "TSLA",
+      "type": "stock_usa",
+      "price": 349.17,
+      "change_24h": "+0.37%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume elevato sulla discesa seguita al crollo del 7/12",
+      "news": "TSLA crollata ~10% il 7/12 dopo la cancellazione delle trattative di fusione tra Tesla e SpaceX. Recovery debole +0.37% venerdì 11/12. 52-week range $297.38 - $498.83.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 349.17,
+      "stop_loss": 338.69,
+      "target": 366.63,
+      "commissione": 0.00,
+      "reasoning": "Calo brutale -14.9% in 5gg dal close 4/12 ($410.65). La bad news (merger cancellato) è già prezzata. Nessun catalizzatore positivo identificato a breve. Attesa di conferma del bottom prima di rientrare. Fonte: StockAnalysis, Yahoo Finance, Finviz (chiusura 11/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis (11/12/2026 close)", "price": 349.17},
+          {"name": "Yahoo Finance / Finviz (11/12/2026 close)", "price": 349.17}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NVDA",
+      "type": "stock_usa",
+      "price": 127.53,
+      "change_24h": "+1.56%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume normale sulla chiusura del 11/12",
+      "news": "NVDA 5ª sessione consecutiva di ribassi, ha toccato il nuovo minimo 52-settimane di $123.88 intraday il 11/12 prima di rimbalzare. Bloomberg: giù -5.5% il 10/12 su preoccupazioni di finanziamento AI buildout e potenziale rialzo tassi. Down >16% nell'arco di una settimana.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 127.53,
+      "stop_loss": 123.70,
+      "target": 133.91,
+      "commissione": 0.00,
+      "reasoning": "Zona di potenziale supporto al minimo 52-settimane ($123.88), ma trend fortemente ribassista. Pressioni strutturali su semiconduttori AI. Prudenza: attendere conferma di inversione (chiusura sopra $135) prima di accumulare. Fonte: Yahoo Finance, Coinglass (11-12/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance (11/12/2026 close)", "price": 127.53},
+          {"name": "Coinglass (12/12/2026 intraday)", "price": 127.46}
+        ],
+        "spread_pct": 0.06,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "MSFT",
+      "type": "stock_usa",
+      "price": 439.91,
+      "change_24h": "-0.38%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume 19.3-26.9M nella norma",
+      "news": "Microsoft relativamente stabile rispetto ai peer tech. CNBC: MSFT +2.1% l'8/12, ma non riesce a consolidare i guadagni. 36 Buy, 1 Hold su 37 analisti. Target medio analisti $601.73.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 439.91,
+      "stop_loss": 426.71,
+      "target": 461.91,
+      "commissione": 0.00,
+      "reasoning": "Meno colpita dal sell-off AI rispetto a NVDA/AMD. Modello di business diversificato (Azure, Copilot). Trend 5gg ribassista ma con rimbalzo relativo. Attendere chiarezza sulla direzione tassi prima di BUY. Fonte: MarketChameleon, StockAnalysis (11/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "MarketChameleon (11/12/2026 close)", "price": 439.91},
+          {"name": "StockAnalysis / Yahoo Finance (11/12/2026 close)", "price": 439.91}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMZN",
+      "type": "stock_usa",
+      "price": 252.39,
+      "change_24h": "+1.00%",
+      "trend_5d": "ribassista",
+      "volume_note": "36.16M azioni, nella norma",
+      "news": "Amazon +1.00% il 11/12 nel rimbalzo generale di venerdì. Motley Fool: fa parte dei pochi guadagni nella giornata di recupero. Sotto la media 50gg di $256.49. ATH close: $284.02 del 3/8/2026.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 252.39,
+      "stop_loss": 244.82,
+      "target": 265.01,
+      "commissione": 0.00,
+      "reasoning": "Lieve rimbalzo ma ancora sotto SMA50. Pressione macro da rialzi tassi impatta valutazioni growth. Recovery potenziale con cambio direzione Fed. Fonte: MarketAlleys, Yahoo Finance (11/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "MarketAlleys (11/12/2026 close)", "price": 252.39},
+          {"name": "Yahoo Finance (11/12/2026 close)", "price": 252.39}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GOOGL",
+      "type": "stock_usa",
+      "price": 268.85,
+      "change_24h": "-1.15%",
+      "trend_5d": "ribassista",
+      "volume_note": "41.66M azioni, nella norma",
+      "news": "Alphabet -1.15% il 11/12, estende il declino. Ex-dividend date 7/12/2026. Fox Business: chiuso a $293.45 il 12/11, ora a $268 = -8.4% in un mese. Nessun catalizzatore positivo identificato.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 268.85,
+      "stop_loss": 260.78,
+      "target": 282.29,
+      "commissione": 0.00,
+      "reasoning": "Trend fortemente ribassista (-8.4% in 4 settimane). Nessun catalizzatore positivo identificato. Rischi regolatori e macro pesano. Fonte: StockAnalysis, Finviz, Investing.com (11/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis / Finviz (11/12/2026 close)", "price": 268.85},
+          {"name": "Investing.com (11/12/2026 close)", "price": 268.85}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "META",
+      "type": "stock_usa",
+      "price": 687.34,
+      "change_24h": "+5.85%",
+      "trend_5d": "rialzista",
+      "volume_note": "Volume elevato sul forte movimento del +5.85%",
+      "news": "META +5.85% il 11/12 dopo endorsement istituzionale dei prodotti AI. 247wallst: META +10% nella settimana in cui S&P500 ha perso -3.16%. Trefis (8/12): 'Buy at $650' con forte caso fondamentale. Meta ex-dividend 14/12/2026 ($0.525/share). Target analisti medio $846.50.",
+      "signal": "BUY",
+      "confidence": "Alto",
+      "entry": 687.34,
+      "stop_loss": 666.72,
+      "target": 721.71,
+      "commissione": 0.00,
+      "reasoning": "Forte forza relativa vs mercato (-3% S&P vs +5.85% META). Endorsement istituzionale AI come differenziatore competitivo. Trend 5gg rialzista (+9.8% da $625.70). Ex-dividend 14/12 aggiunge supporto di breve termine. Fonte: 247wallst, Yahoo Finance (11/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "247wallst / Motley Fool (11/12/2026 close)", "price": 687.34},
+          {"name": "Yahoo Finance / StockAnalysis (11/12/2026 close)", "price": 687.34}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NFLX",
+      "type": "stock_usa",
+      "price": 61.89,
+      "change_24h": "+3.17%",
+      "trend_5d": "rialzista",
+      "volume_note": "Volume sopra media sul movimento +3.17%",
+      "news": "Netflix +3.17% l'11/12 dopo aver vinto i diritti esclusivi di streaming USA per FIFA Men's World Cup 2030 e 2034. Motley Fool: catalizzatore positivo chiaro e tangibile. 52-week range $56.56 - $108.95. Consensus analisti target $87.97.",
+      "signal": "BUY",
+      "confidence": "Alto",
+      "entry": 61.89,
+      "stop_loss": 60.03,
+      "target": 64.98,
+      "commissione": 0.00,
+      "reasoning": "Catalizzatore specifico e forte: diritti FIFA World Cup 2030/2034 aumentano valore del contenuto live e potenziale abbonamenti. Recovery da minimi di periodo. Target analisti $87.97 suggerisce significativo upside strutturale. Fonte: Motley Fool, Finviz, Yahoo Finance (11/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Motley Fool / Yahoo Finance (11/12/2026 close)", "price": 61.89},
+          {"name": "Finviz (11/12/2026 close)", "price": 61.89}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMD",
+      "type": "stock_usa",
+      "price": 420.28,
+      "change_24h": "+3.15%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume nella norma sulla ripresa",
+      "news": "AMD -3.57% il 10/12 su preoccupazioni AI, poi +3.15% l'11/12 nel rimbalzo. Dal close del 4/12 ($451.14) ha perso -6.8%. Massimo 52-settimane $658.52. 52-week range $188.22 - $658.52.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 420.28,
+      "stop_loss": 407.67,
+      "target": 441.29,
+      "commissione": 0.00,
+      "reasoning": "Rimbalzo di breve termine ma trend 5gg ancora ribassista. Settore semiconduttori sotto pressione strutturale da preoccupazioni AI e rialzi tassi. Monitorare per conferma del recupero. Fonte: StockAnalysis/Finviz, Yahoo Finance History (11/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis / Finviz (11/12/2026 close)", "price": 420.28},
+          {"name": "Yahoo Finance history (11/12/2026 close)", "price": 418.58}
+        ],
+        "spread_pct": 0.40,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ASML",
+      "type": "stock_eu",
+      "price": 1313.11,
+      "change_24h": "+5.30%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume in linea con la media giornaliera (MarketBeat)",
+      "news": "ASML +5.3% l'11/12 da zona di oversold. Aveva avvertito di potenziali conseguenze di nuove restrizioni chip bipartisan USA. 41 analisti: rating medio 'Strong Buy'. 52-week range $1,010 - $2,000. Morningstar: GF Score 98/100.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 1313.11,
+      "stop_loss": 1273.72,
+      "target": 1378.77,
+      "commissione": 0.00,
+      "reasoning": "Forte rimbalzo +5.3% da zona oversold (da ~$1,246 il 10/12 a $1,313). 41 analisti Strong Buy, fondamentali eccellenti (GF Score 98). Pressioni da chip curbs USA già in parte prezzate. Rischio residuo da escalation restrizioni. Fonte: MarketBeat, Google Finance/Morningstar (11/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "MarketBeat (11/12/2026 close)", "price": 1313.11},
+          {"name": "Google Finance / Morningstar (11/12/2026 close)", "price": 1313.11}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SAP",
+      "type": "stock_eu",
+      "price": 196.43,
+      "change_24h": "-1.40%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume nella norma",
+      "news": "SAP SE -1.40% l'11/12. Trend discendente da novembre ($213.91 il 27/11 → $196.43 = -8.2%). Nessuna notizia specifica trovata. 52-week range $144.97 - $255.90.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 196.43,
+      "stop_loss": 190.54,
+      "target": 206.25,
+      "commissione": 0.00,
+      "reasoning": "Trend ribassista sostenuto senza catalizzatori positivi identificati. Dollaro forte penalizza ADR europei. Nessun trigger di ingresso. Fonte: Bloomberg, Morningstar (11/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Bloomberg (11/12/2026 close)", "price": 196.43},
+          {"name": "Morningstar (11/12/2026 close)", "price": 196.43}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "RACE",
+      "type": "stock_eu",
+      "price": 409.10,
+      "change_24h": "+2.35%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume nella norma",
+      "news": "Ferrari RACE +2.35% l'11/12. 52-week range $312.57 - $437.15 (ATH 21/8/2026). Stabile nella fascia $405-$410. Marchio luxury difensivo. Nessuna notizia specifica trovata.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 409.10,
+      "stop_loss": 396.83,
+      "target": 429.56,
+      "commissione": 0.00,
+      "reasoning": "Trend 5gg laterale con lieve recupero (+0.9% da $405 del 4/12). Ferrari mostra resilienza rispetto al mercato. Nessun catalizzatore specifico identificato per un ingresso diretto. Fonte: 6ix ($409.04), Morningstar ($409.17) (11/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "6ix (11/12/2026 close)", "price": 409.04},
+          {"name": "Morningstar (11/12/2026 close)", "price": 409.17}
+        ],
+        "spread_pct": 0.03,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "STLA",
+      "type": "stock_eu",
+      "price": 3.34,
+      "change_24h": "+3.73%",
+      "trend_5d": "ribassista",
+      "volume_note": "50-53M azioni, sopra la media (notizia Brampton)",
+      "news": "Stellantis STLA +3.7% l'11/12 dopo che Canada e Ontario hanno confermato fino a C$159M/anno per riqualificare lo stabilimento di Brampton. UBS: downgrade a Sell il 3/12. Stock -69% YTD, vicino a minimo 52-settimane ($3.18). Nota: STLAM è il ticker Milano; NYSE = STLA.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 3.34,
+      "stop_loss": 3.24,
+      "target": 3.51,
+      "commissione": 0.00,
+      "reasoning": "Il singolo catalizzatore (Brampton) non è sufficiente a invertire il trend ribassista strutturale (-69% YTD, sotto tutte le medie mobili). UBS Sell. Attendere segnali di stabilizzazione più robusti. Nota: su NYSE si negozia come STLA. Fonte: Yahoo Finance, MarketChameleon (11/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance (11/12/2026 close)", "price": 3.34},
+          {"name": "MarketChameleon (11/12/2026 close)", "price": 3.34}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GLD",
+      "type": "etf_commodity",
+      "price": 340.79,
+      "change_24h": "+0.78%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume sopra media dopo forte selloff del 10/12",
+      "news": "GLD +0.78% l'11/12 (prev close $338.14) in debole rimbalzo dopo il crollo -4.13% del 10/12 innescato da rialzo tassi Fed +25bps. Fed ha segnalato altri 2 rialzi nel 2027. Oro under pressure da dollaro forte e Treasury yields in rialzo.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 340.79,
+      "stop_loss": 333.97,
+      "target": 354.42,
+      "commissione": 0.00,
+      "reasoning": "Rimbalzo tecnico modesto dopo forte vendita. Environment macro avverso: Fed hawkish, 2 rialzi attesi 2027, dollaro forte. L'oro tipicamente soffre in cicli di tightening. Monitorare per segnali di inversione macro. Fonte: Finviz/Fidelity, Bloomberg (11/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Finviz / Fidelity (11/12/2026 close)", "price": 340.79},
+          {"name": "Bloomberg (11/12/2026 close)", "price": 339.81}
+        ],
+        "spread_pct": 0.29,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SLV",
+      "type": "etf_commodity",
+      "price": 39.32,
+      "change_24h": "+0.13%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume elevato sulla volatilità dell'argento",
+      "news": "SLV -7.62% il 10/12 (da $42.50 a $39.27), il peggior calo in settimana. Lieve rimbalzo +0.13% l'11/12 a $39.32. L'argento amplia le perdite dell'oro in ambiente di rialzi tassi. 52-week range $40.40 - $109.83.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 39.32,
+      "stop_loss": 38.53,
+      "target": 40.89,
+      "commissione": 0.00,
+      "reasoning": "L'argento è più volatile dell'oro e amplifica il movimento ribassista dei metalli preziosi. Fed hawkish e dollaro forte: contesto sfavorevole. Rimbalzo insufficiente per segnale BUY. Monitorare livello $38.53 come supporto critico. Fonte: iShares, Yahoo Finance (11/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "iShares (11/12/2026 close)", "price": 39.32},
+          {"name": "Yahoo Finance (11/12/2026 close)", "price": 39.32}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "USO",
+      "type": "etf_commodity",
+      "price": 128.87,
+      "change_24h": "-5.47%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume anomalo sul forte calo -5.47%",
+      "news": "USO -5.47% l'11/12 da prev close $136.33. Bloomberg/Investing.com confermano chiusura $128.87. Dal 30/11 ($139.55) il calo è -7.7% in 11gg. Fed hawkish + 2 rialzi attesi 2027 + dollaro forte = pressione strutturale su oil futures. Nessun catalizzatore positivo identificato.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 128.87,
+      "stop_loss": 131.45,
+      "target": 123.72,
+      "commissione": 0.00,
+      "reasoning": "Trend ribassista accelerato: -7.7% in 11 giorni. Volume anomalo conferma pressione ribassista. Contesto macro avverso (Fed hawkish, dollaro forte). Rottura supporto $136.33 suggerisce continuazione. Fonte: Bloomberg, Investing.com (11/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Bloomberg (11/12/2026 close)", "price": 128.87},
+          {"name": "Investing.com (11/12/2026 close)", "price": 128.87}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "BTC",
+      "type": "crypto",
+      "price": 47897.00,
+      "change_24h": "+2.36%",
+      "trend_5d": "ribassista-recupero",
+      "volume_note": "ETF spot USA: inflows $571.3M nella settimana fino all'11/12",
+      "news": "Bitcoin in rimbalzo sopra $47,900 il 12/12 dopo 9 settimane consecutive di perdite settimanali (record pari al 2022). CoinDesk: 'chiude in prossimità di spezzare la striscia negativa'. ETF spot cripto: $527M netti la settimana 11/12. Rischio: Anthropic/OpenAI hanno identificato vulnerabilità ECC (crittografia BTC/ETH).",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 47897.00,
+      "stop_loss": 45502.00,
+      "target": 51729.00,
+      "commissione": 0.00,
+      "reasoning": "Segnale di potenziale inversione dopo 9 settimane ribassiste. ETF spot con inflows forti ($571M). Prezzi su Coinglass (12/12 07:52 UTC) e articolo CryptoTicker (12/12 16:45 UTC 'sopra $48,000') concordanti. Rischio principale: vulnerabilità ECC segnalata da AI. Fonte: Coinglass, CryptoTicker/CoinDesk (12/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Coinglass (12/12/2026 07:52 UTC)", "price": 47897.40},
+          {"name": "CryptoTicker / CoinDesk (12/12/2026 ~$48,000)", "price": 48000.00}
+        ],
+        "spread_pct": 0.21,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ETH",
+      "type": "crypto",
+      "price": 1457.73,
+      "change_24h": "-0.76%",
+      "trend_5d": "ribassista",
+      "volume_note": "ETF spot ETH: outflows -$21.7M nella settimana fino all'11/12",
+      "news": "Ethereum a ~$1,457 il 12/12. U.Today 11/12: 'ETH -1.1% a $1,455'. ETF spot con outflows $21.7M nella settimana. Vulnerabilità ECC segnalata da Anthropic/OpenAI pesa sul sentiment. Seguono direttamente la direzione BTC.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 1457.73,
+      "stop_loss": 1384.84,
+      "target": 1574.35,
+      "commissione": 0.00,
+      "reasoning": "Trend ribassista con ETF outflows, non segue il recupero di BTC con la stessa forza. Rischio vulnerabilità ECC. Attendere conferma del rimbalzo BTC prima di accumulare ETH. Fonte: MetaMask, CoinMarketCap (12/12/2026 ~04:00 UTC).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "MetaMask (12/12/2026 03:53 UTC)", "price": 1457.08},
+          {"name": "CoinMarketCap (12/12/2026 02:53 UTC)", "price": 1458.39}
+        ],
+        "spread_pct": 0.09,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SOL",
+      "type": "crypto",
+      "price": 57.32,
+      "change_24h": "-1.24%",
+      "trend_5d": "ribassista",
+      "volume_note": "ETF spot SOL: outflows -$14.6M nella settimana fino all'11/12",
+      "news": "Solana a ~$57.32 il 12/12. Coinglass 12/12: $57.15 (-1.24%). U.Today 11/12: 'SOL -3.9% a $57.46'. ETF con outflows $14.6M nella settimana. Down ~31% in 30 giorni, ~58% da un anno fa. Lontano dall'ATH di $294-295.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 57.32,
+      "stop_loss": 54.45,
+      "target": 61.91,
+      "commissione": 0.00,
+      "reasoning": "Trend ribassista sostenuto con ETF outflows e performance peggiore rispetto a BTC. Nessun catalizzatore positivo identificato. Down 31% in 30 giorni. Monitorare per segnali di inversione prima di eventuali ingressi. Fonte: Coinglass, CoinMarketCap (12/12/2026).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Coinglass (12/12/2026 07:52 UTC)", "price": 57.15},
+          {"name": "CoinMarketCap (12/12/2026 02:53 UTC)", "price": 57.49}
+        ],
+        "spread_pct": 0.59,
+        "affidabilita": "ALTA"
+      }
+    }
+  ],
+  "excluded_assets": [],
+  "top_opportunita": [
+    {
+      "rank": 1,
+      "asset": "META",
+      "motivo": "BUY Alto: +5.85% su endorsement istituzionale AI, forza relativa eccezionale (+10% in settimana vs S&P -3.2%), ex-dividend 14/12 supporta ulteriormente."
+    },
+    {
+      "rank": 2,
+      "asset": "NFLX",
+      "motivo": "BUY Alto: catalizzatore specifico e forte (diritti FIFA World Cup 2030/2034), +3.17%, recovery da minimi di periodo, consensus analisti target $87.97."
+    },
+    {
+      "rank": 3,
+      "asset": "BTC",
+      "motivo": "BUY Medio: potenziale inversione dopo 9 settimane di perdite consecutive, ETF inflows $571M, rimbalzo +2.36%, buyers che rientrano."
+    },
+    {
+      "rank": 4,
+      "asset": "ASML",
+      "motivo": "BUY Medio: +5.3% da zona oversold, 41 analisti Strong Buy, GF Score 98/100, fondamentali eccellenti."
+    },
+    {
+      "rank": 5,
+      "asset": "USO",
+      "motivo": "SELL Medio: -5.47% con volume anomalo, trend ribassista accelerato -7.7% in 11gg, Fed hawkish favorisce dollaro forte e pressione oil."
+    }
+  ],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale",
+    "allocazione_suggerita": {
+      "META_BUY": "20%",
+      "NFLX_BUY": "15%",
+      "BTC_BUY": "20%",
+      "ASML_BUY": "15%",
+      "USO_SELL_SHORT": "10%",
+      "CASH_RISERVA": "20%"
+    }
+  }
+}
