@@ -1,0 +1,520 @@
+{
+  "timestamp": "2026-12-13T18:13:00Z",
+  "scan_note": "Scan domenicale — mercati chiusi. Prezzi basati sull'ultima sessione (ven 11 dic 2026) con aggiornamenti ove disponibili (sab 12 / dom 13 dic per crypto).",
+  "data_source": "web_search triangolazione 2 fonti per asset",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.00,
+    "etf": 0.00,
+    "crypto": 0.00,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF. Crypto: commissioni exchange non incluse."
+  },
+  "market_summary": "Settimana difficile per i mercati tech: Nvidia CEO controversy e filing ritardato (7 dic), AMD -8% il 4 dic su timori AI profitability, Alphabet perde $35B il 8 dic. Tesla crolla -17.7% in 5 giorni dopo collasso negoziazioni fusione SpaceX. Meta rimbalza +5.9% il 11 dic su lancio EU di Muse AI agent. Fed alza tassi +25bps il 10 dic, segnala 2 ulteriori rialzi nel 2027 → pressione su gold/commodities. USO -5.47% il 11 dic (petrolio in calo). ASML +5.3% il 11 dic, rimbalzo forte. Stellantis (STLA) tocca minimo storico, Moody's outlook negativo, -70.2% YTD. Crypto: BTC ~$47.8K (extreme fear), ETH in lieve recupero, SOL ai minimi da 3 anni (toccati il 7 dic).",
+  "signals": [
+    {
+      "asset": "AAPL",
+      "type": "stock_usa",
+      "price": 339.06,
+      "change_24h": "-0.81%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume normale",
+      "news": "Apple flat nella settimana, limitata esposizione alla sell-off AI. Nessun catalyst specifico identificato. 52w range: $243.42–$360.83.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 339.06,
+      "stop_loss": 328.89,
+      "target": 356.01,
+      "commissione": 0.00,
+      "reasoning": "Trend laterale senza catalyst direzionale. Attesa di Fed impact e aggiornamenti macro prima di prendere posizione.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance", "price": 338.65},
+          {"name": "Robinhood", "price": 339.46}
+        ],
+        "spread_pct": 0.24,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "TSLA",
+      "type": "stock_usa",
+      "price": 350.36,
+      "change_24h": "+0.37%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume anomalo — heavy selling dopo collasso negoziazioni fusione SpaceX (10 dic)",
+      "news": "Tesla in calo -17.7% dal 1 dic ($424) al 11 dic ($349). SpaceX merger negotiations collassate il 10 dic. Azioni sotto pressione strutturale. Prossime earnings: 27 gen 2027.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 350.36,
+      "stop_loss": 360.87,
+      "target": 332.84,
+      "commissione": 0.00,
+      "reasoning": "Trend ribassista marcato (-17.7% in 5 sessioni), catalyst negativo (SpaceX news). Nessun rimbalzo tecnico confermato. SL +3% sopra entry, target -5% (Robinhood Dec 12 / Yahoo Finance Dec 11).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance", "price": 349.17},
+          {"name": "Robinhood", "price": 351.54}
+        ],
+        "spread_pct": 0.68,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NVDA",
+      "type": "stock_usa",
+      "price": 127.91,
+      "change_24h": "+2.30%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume anomalo — sell-off istituzionale 4-7 dic (-16% cumulativo in 2 sessioni)",
+      "news": "Nvidia sotto pressione: CEO controversy 7 dic, filing trimestrale ritardato con warning 'material fines'. AMD e NVDA -8% il 4 dic su timori AI profitability. StoneX abbassa target a $200 da $270. Vicino al minimo 52 settimane ($123.88).",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 127.91,
+      "stop_loss": 131.75,
+      "target": 121.51,
+      "commissione": 0.00,
+      "reasoning": "Multipli rischi simultanei: controversia CEO, filing ritardato, timori AI. Rimbalzo del 11 dic insufficiente a invertire il trend. Prossimo supporto tecnico a $123.88 (minimo 52w). Fonte: Google Finance ($127.53) / Robinhood ($128.29).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Google Finance", "price": 127.53},
+          {"name": "Robinhood", "price": 128.29}
+        ],
+        "spread_pct": 0.60,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "MSFT",
+      "type": "stock_usa",
+      "price": 440.70,
+      "change_24h": "-0.38%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume ridotto il 11 dic: 19.3M vs media 29.1M (-33%)",
+      "news": "Microsoft: +4% il 8 dic su news cloud, tutto annullato il 10 dic. Analyst target medio $643 (100% Buy). -9% YTD. 52w: $349.20–$559.15. Market cap $3.27T.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 440.70,
+      "stop_loss": 427.48,
+      "target": 462.74,
+      "commissione": 0.00,
+      "reasoning": "Laterale con bassa convinzione direzionale. Settimana volatile ma nessun breakout. Attesa di conferme macro post-Fed. Fonte: Yahoo Finance ($439.91) / Robinhood ($441.49).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance", "price": 439.91},
+          {"name": "Robinhood", "price": 441.49}
+        ],
+        "spread_pct": 0.36,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMZN",
+      "type": "stock_usa",
+      "price": 252.28,
+      "change_24h": "+1.00%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume normale",
+      "news": "Amazon stabile intorno a $252. TD Cowen alza target da $340 a $360 il 7 dic. 52w: $196–$287. Meno esposta alla sell-off AI della settimana.",
+      "signal": "HOLD",
+      "confidence": "Alto",
+      "entry": 252.28,
+      "stop_loss": 244.71,
+      "target": 264.89,
+      "commissione": 0.00,
+      "reasoning": "Laterale con lieve rimbalzo. Analyst target positivi (consensus $331). Stabile rispetto alla volatilità tech. Nessun catalyst direzionale immediato. Fonte: Yahoo Finance ($252.39) / Benzinga ($252.16).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance", "price": 252.39},
+          {"name": "Benzinga", "price": 252.16}
+        ],
+        "spread_pct": 0.09,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GOOGL",
+      "type": "stock_usa",
+      "price": 269.54,
+      "change_24h": "-1.15%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume elevato il 11 dic: 45M vs media 34M (+32%)",
+      "news": "Alphabet -1.15% il 11 dic, perde $35B market cap il 8 dic. Down 29% dal picco di maggio. 5 sessioni consecutive negative attraverso il 8 dic. 52w: $262.07–$408.61. P/E fwd: 14-18.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 269.54,
+      "stop_loss": 277.63,
+      "target": 256.06,
+      "reasoning": "Trend ribassista sostenuto, 29% sotto il picco, volume in crescita sulla discesa. Pressione macro (Fed hawkish) + pressione competitiva AI. Fonte: Yahoo Finance ($268.85) / Robinhood ($270.22).",
+      "commissione": 0.00,
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance", "price": 268.85},
+          {"name": "Robinhood", "price": 270.22}
+        ],
+        "spread_pct": 0.51,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "META",
+      "type": "stock_usa",
+      "price": 688.42,
+      "change_24h": "+5.85%",
+      "trend_5d": "rialzista",
+      "volume_note": "Volume anomalo — rally istituzionale su lancio AI Dec 11",
+      "news": "Meta +5.9% il 11 dic: lancio EU di Muse AI agent + endorsement istituzionali. Da $650.60 (7 dic) a $687.34 (11 dic). Ex-dividend $0.525 il 14 dic. 52w: $520–$779.82. Momentum positivo confermato.",
+      "signal": "BUY",
+      "confidence": "Alto",
+      "entry": 688.42,
+      "stop_loss": 667.77,
+      "target": 722.84,
+      "commissione": 0.00,
+      "reasoning": "Catalyst concreto (AI product launch EU), movimento +5.9% con volume anomalo. Trend rialzista nella settimana. SL -3% a 667.77, target +5% a 722.84. Fonte: Morningstar ($687.34) / Robinhood ($689.50).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Morningstar", "price": 687.34},
+          {"name": "Robinhood", "price": 689.50}
+        ],
+        "spread_pct": 0.31,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NFLX",
+      "type": "stock_usa",
+      "price": 62.03,
+      "change_24h": "+3.17%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume elevato il 11 dic: 60.8M (sopra media)",
+      "news": "Netflix +3.17% il 11 dic, deal World Cup annunciato il 12 dic. Down -34% YTD (da $108.95 a $61.89). Prossime earnings: 19-26 gen 2027. Analyst target medio: $83.81.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 62.03,
+      "stop_loss": 60.17,
+      "target": 65.13,
+      "commissione": 0.00,
+      "reasoning": "Lieve rimbalzo Dec 11 con news positive (World Cup deal), ma trend YTD fortemente ribassista. Incerto se il rimbalzo sia sostenibile. Attendere conferma sopra $65 prima di BUY. Fonte: Yahoo Finance ($61.89) / Robinhood ($62.17).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance", "price": 61.89},
+          {"name": "Robinhood", "price": 62.17}
+        ],
+        "spread_pct": 0.45,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMD",
+      "type": "stock_usa",
+      "price": 420.99,
+      "change_24h": "+3.15%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume elevato il 11 dic: 24.1M (sopra media)",
+      "news": "AMD -8% il 4 dic su AI profitability concerns. Record: $658.52 (6 ott 2026), ora -36%. Dec 10: -6.94% a $407.45. Dec 11: +3.15% recovery. Analyst target mediano: $650 (54 analisti).",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 420.99,
+      "stop_loss": 408.36,
+      "target": 442.04,
+      "commissione": 0.00,
+      "reasoning": "Recovery del 11 dic (+3.15%) dopo sell-off, ma trend 5d ribassista confermato. Rimbalzo tecnico possibile ma non confermato. Attesa di stabilizzazione prima di prendere posizione long. Fonte: AMD IR ($420.28) / Robinhood ($421.70).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "AMD Investor Relations", "price": 420.28},
+          {"name": "Robinhood", "price": 421.70}
+        ],
+        "spread_pct": 0.34,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ASML",
+      "type": "stock_eu",
+      "price": 1313.11,
+      "change_24h": "+5.30%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume normale il 11 dic: 1.77M",
+      "news": "ASML +5.30% il 11 dic: rimbalzo forte. Rischio export-control USA in aumento (restrizioni su semiconduttori in Cina), ma capacità produttiva vincolata fino al 2028. -14.4% dal mese precedente ma forte recovery. 52w: $1,010–$1,999.96.",
+      "signal": "BUY",
+      "confidence": "Alto",
+      "entry": 1313.11,
+      "stop_loss": 1273.72,
+      "target": 1378.77,
+      "commissione": 0.00,
+      "reasoning": "Rimbalzo tecnico +5.3% confermato da multiple fonti. Supply constrained through 2028, GF Score 98/100 (GuruFocus). -34% dal 52w high offre valutazione interessante. SL -3% a 1273.72, target +5% a 1378.77. Fonte: Yahoo Finance ($1313.11) / Quartz ($1313.11).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance", "price": 1313.11},
+          {"name": "Quartz/GuruFocus", "price": 1313.11}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SAP",
+      "type": "stock_eu",
+      "price": 196.50,
+      "change_24h": "-1.43%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume normale",
+      "news": "SAP in calo dalla settimana: $209 (8 dic) → $196 (11 dic), -1.43% Dec 11. 52w: $144.97–$255.90. Analyst target medio: $284.75 (16 analisti, consensus Buy). Cloud momentum positivo di lungo periodo.",
+      "signal": "HOLD",
+      "confidence": "Alto",
+      "entry": 196.50,
+      "stop_loss": 190.61,
+      "target": 206.33,
+      "commissione": 0.00,
+      "reasoning": "Trend ribassista di breve ma fondamentali solidi. Nessun catalyst negativo specifico identificato. Attesa di stabilizzazione del settore tech europeo. Fonte: Bloomberg ($196.43) / INDmoney ($196.57).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Bloomberg", "price": 196.43},
+          {"name": "INDmoney", "price": 196.57}
+        ],
+        "spread_pct": 0.07,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "RACE",
+      "type": "stock_eu",
+      "price": 404.44,
+      "change_24h": "+2.34%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume normale (dati limitati)",
+      "news": "Ferrari: -3.3% il 10 dic a $399.76 (GuruFocus). Robinhood mostra $409.12 il 13 dic. Up +9.4% YTD, +11.1% su base annua. BofA Securities ribadisce Buy. GF Value: $487.45 (18% undervalued). 52w: $312.51–$437.15. INCERTEZZA DI PREZZO: spread 2.34% tra fonti di date diverse.",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 404.44,
+      "stop_loss": 392.31,
+      "target": 424.66,
+      "commissione": 0.00,
+      "reasoning": "ATTENZIONE: affidabilita MEDIA (spread 2.34% tra GuruFocus Dec 10 e Robinhood Dec 13). Trend laterale, fondamentali positivi. Confidence segnale ridotta per incertezza prezzo. Fonte: GuruFocus ($399.76 Dec 10) / Robinhood ($409.12 Dec 13).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "GuruFocus (10 dic)", "price": 399.76},
+          {"name": "Robinhood (13 dic)", "price": 409.12}
+        ],
+        "spread_pct": 2.34,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "STLAM",
+      "type": "stock_eu",
+      "price": 3.35,
+      "change_24h": "-2.99%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume elevato — news-driven selling (Moody's, record low)",
+      "news": "Stellantis (NYSE: STLA) tocca minimo storico aziendale il 9 dic (-2.99% a $3.24). -70.2% YTD. Moody's taglia outlook a negative (rischio perdita investment grade). UBS downgrade a Sell. Accordo plant Brampton (Ontario) preserva proprietà. Market cap: ~$9.7B.",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 3.35,
+      "stop_loss": 3.45,
+      "target": 3.18,
+      "commissione": 0.00,
+      "reasoning": "Record low storico, Moody's negative outlook, UBS downgrade a Sell, -70.2% YTD. Momentum strutturalmente negativo. Nessun catalyst di inversione identificato. SL +3% a 3.45, target -5% a 3.18. Fonte: Yahoo Finance ($3.34) / Robinhood ($3.36). [Nota: STLAM = ticker Milano; NYSE: STLA]",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance (NYSE: STLA)", "price": 3.34},
+          {"name": "Robinhood (NYSE: STLA)", "price": 3.36}
+        ],
+        "spread_pct": 0.60,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GLD",
+      "type": "etf_commodity",
+      "price": 341.21,
+      "change_24h": "+0.78%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume normale",
+      "news": "GLD +0.78% il 11 dic (recovery intraday) ma contesto ribassista: gold ETF globali outflow $1.6B in novembre. Fed +25bps il 10 dic + 2 rialzi attesi 2027 → pressione sull'oro. Dollaro forte. After-hours: $341.47. 52w: $313.96–$509.70.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 341.21,
+      "stop_loss": 348.03,
+      "target": 327.56,
+      "commissione": 0.00,
+      "reasoning": "Contesto macro negativo per oro: Fed hawkish, dollaro forte, ETF outflows. Recovery intrasessione Dec 11 non cambia il trend medio. SL +2% a 348.03, target -4% a 327.56. Fonte: StockAnalysis ($340.79) / CNBC ($341.62 after-hours).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis", "price": 340.79},
+          {"name": "CNBC", "price": 341.62}
+        ],
+        "spread_pct": 0.24,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SLV",
+      "type": "etf_commodity",
+      "price": 39.32,
+      "change_24h": "-4.40%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume normale",
+      "news": "Silver ETF -4.4% il 11 dic. Gold-silver ratio salito a 86 (argento relativamente a sconto su oro fisico). Spot silver ~$43/oz con gold ~$3,700. Stesso contesto macro negativo di GLD (Fed hawkish). 52w: $34.48–$109.83.",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 39.32,
+      "stop_loss": 40.11,
+      "target": 37.75,
+      "commissione": 0.00,
+      "reasoning": "SLV -4.4% Dec 11, underperforming anche l'oro. Fed hawkish + dollaro forte penalizzano metals. Trend ribassista confermato da multiple fonti. SL +2% a 40.11, target -4% a 37.75. Fonte: CNBC ($39.32) / Fidelity ($39.32).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "CNBC", "price": 39.32},
+          {"name": "Fidelity", "price": 39.32}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "USO",
+      "type": "etf_commodity",
+      "price": 128.87,
+      "change_24h": "-5.47%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume normale: 4.7M il 11 dic",
+      "news": "USO -5.47% il 11 dic — oil in forte calo. Sessione range: $126.79–$129.80. 52w: $65.99–$171.82. Fed hawkish + timori recessione → domanda petrolio sotto pressione. After-hours: $129.30. Trend settimanale fortemente ribassista.",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 128.87,
+      "stop_loss": 131.45,
+      "target": 123.72,
+      "commissione": 0.00,
+      "reasoning": "Calo brutale -5.47% Dec 11, contesto macro bearish (Fed hawkish, rallentamento domanda). Trend ribassista confermato da CNBC e Bloomberg con prezzi identici. SL +2% a 131.45, target -4% a 123.72. Fonte: CNBC ($128.87) / Bloomberg ($128.87).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "CNBC", "price": 128.87},
+          {"name": "Bloomberg", "price": 128.87}
+        ],
+        "spread_pct": 0.00,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "BTC",
+      "type": "crypto",
+      "price": 47831.00,
+      "change_24h": "-0.76%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume normale: $18.51B 24h (Bybit/CoinGecko)",
+      "news": "BTC ~$47.8K il 13 dic (extreme fear). ATH: $126,198 (ott 2025). Bitcoin ETF outflow $41M il 10 dic (fine 3-day inflow streak). Funding rates negativi Dec 12. Range 24h: $47,387–$48,721. Rischio quantum computing in discussione (curva ellittica). Segnali contrarian possibili a questi livelli.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 47831.00,
+      "stop_loss": 45439.45,
+      "target": 51657.48,
+      "commissione": 0.00,
+      "reasoning": "Extreme fear zone = possibile segnale contrarian. BTC down 62% da ATH, ETF outflows ma Ethereum ETF + SOL ETF con inflows. Volatilità alta — HOLD preferito a SELL dato rischio rimbalzo tecnico. SL -5% a 45439, target +8% a 51657. Fonte: Bitcoin.com ($47,838 Dec 13 16:16 UTC) / Coinbase ($47,824).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Bitcoin.com (13 dic 16:16 UTC)", "price": 47838.00},
+          {"name": "Coinbase (13 dic)", "price": 47824.00}
+        ],
+        "spread_pct": 0.03,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ETH",
+      "type": "crypto",
+      "price": 1485.17,
+      "change_24h": "+2.16%",
+      "trend_5d": "laterale",
+      "volume_note": "Volume normale: $16.71B 24h (Coinbase)",
+      "news": "ETH ~$1,485 il 13 dic, +2.16% 24h. ETF inflow $19M il 10 dic (BlackRock ETHA: $86.42M). Bybit: -23.96% su 30gg ma outperforming BTC nella settimana. Quantum computing concerns (Tom Lee: ETH più preparata su quantum vs BTC). 24h range: $1,442–$1,480.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 1485.17,
+      "stop_loss": 1410.91,
+      "target": 1603.98,
+      "commissione": 0.00,
+      "reasoning": "Lieve recupero +2.16% con ETF inflows. Outperformance relativa vs BTC suggerisce rotazione. Ma contesto macro crypto rimane debole (extreme fear). HOLD — attesa di conferma di tendenza. SL -5% a 1410.91, target +8% a 1603.98. Fonte: Coinbase ($1,489.46) / Bybit ($1,480.87).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Coinbase (13 dic)", "price": 1489.46},
+          {"name": "Bybit (13 dic)", "price": 1480.87}
+        ],
+        "spread_pct": 0.58,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SOL",
+      "type": "crypto",
+      "price": 57.84,
+      "change_24h": "+1.50%",
+      "trend_5d": "ribassista",
+      "volume_note": "Volume normale: $1.94B 24h (Crypto.com)",
+      "news": "SOL ai minimi da 3 anni il 7 dic. Dec 13: ~$58, 24h range: $57.08–$58.43 (06:05 UTC). SOL ETF inflow $6.8M (totale $821.44M). Anza: terzo rent cut live su mainnet, altri 2 pianificati. Funding rates positivi (SOL leads). Coinbase: $57.63.",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 57.84,
+      "stop_loss": 60.73,
+      "target": 53.21,
+      "commissione": 0.00,
+      "reasoning": "Minimo da 3 anni raggiunto il 7 dic. Lieve recovery Dec 13 (+1.5%) insufficiente per invertire il trend. Contesto crypto debole (extreme fear). Nonostante ETF inflows, pressione strutturale al ribasso. SL +5% a 60.73, target -8% a 53.21. Fonte: Coinbase ($57.63) / Ad-hoc-news ($58.05 Dec 13 06:05 UTC).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Coinbase (13 dic)", "price": 57.63},
+          {"name": "Ad-hoc-news (13 dic 06:05 UTC)", "price": 58.05}
+        ],
+        "spread_pct": 0.73,
+        "affidabilita": "ALTA"
+      }
+    }
+  ],
+  "excluded_assets": [],
+  "top_opportunita": [
+    {
+      "rank": 1,
+      "asset": "META",
+      "motivo": "BUY Alto — lancio EU Muse AI agent il 11 dic catalizza +5.9% con volume anomalo. Momentum confermato da istituzionali. Entry $688.42, target $722.84 (+5%)."
+    },
+    {
+      "rank": 2,
+      "asset": "ASML",
+      "motivo": "BUY Alto — rimbalzo +5.3% Dec 11 con supply constrained through 2028. GF Score 98/100. -34% dal 52w high offre entry attraente a $1,313. Target $1,378."
+    },
+    {
+      "rank": 3,
+      "asset": "USO",
+      "motivo": "SELL Alto — oil -5.47% Dec 11, Fed hawkish, rallentamento domanda. Trend ribassista forte. Entry $128.87, target $123.72 (-4%)."
+    }
+  ],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale inviato su Alpaca",
+    "allocazione_suggerita": {
+      "META_BUY": "20% — massima conviction, AI catalyst confermato",
+      "ASML_BUY": "20% — supply story solida, valutazione attraente",
+      "USO_SELL": "15% — bearish commodities, macro supporta posizione",
+      "SLV_SELL": "10% — silver underperformance vs gold",
+      "GLD_SELL": "10% — Fed hawkish penalizza metals",
+      "TSLA_SELL": "10% — SpaceX news breakdown",
+      "CASH_RISERVA": "15% — attesa stabilizzazione post-Fed per posizioni tech"
+    }
+  }
+}
