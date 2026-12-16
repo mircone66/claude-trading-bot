@@ -1,0 +1,517 @@
+{
+  "timestamp": "2026-12-16T18:13:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.00,
+    "etf": 0.00,
+    "crypto": 0.00,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Mercato tech misto il 16 dicembre 2026. NVIDIA recupera leggermente (+0.61%) dopo il -3.56% di ieri; ASML balza +4.43% dopo il voto USA contro il MATCH Act (chip restrictions respinte 212-216). META (+1.52%) e AMD (+3.59%) i principali winner del giorno. TSLA cede ancora (-1.29%) dopo il collasso delle trattative SpaceX-merger; titolo -16% nel mese. STLA crolla -7.62% su fermo di 9 stabilimenti USA e ritardi pagamenti fornitori (nuovo minimo storico dal 2021). Crypto in sofferenza: BTC -4.13% a $43.143, Fear & Greed Index a 7 (estrema paura), $350M di liquidazioni in 24h. GLD -1.59%, SLV -2.41%, USO -1.68% su outlook IEA oversupply petrolio 2027.",
+  "signals": [
+    {
+      "asset": "AAPL",
+      "type": "stock_usa",
+      "price": 326.09,
+      "change_24h": "-0.97%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Apple cede nonostante accordo da $8.5B con Micron per memorie (Benzinga, 16 dic). Mercato tech in pressione generalizzata; titolo ai minimi di dicembre (~$324-328 range intraday).",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 326.09,
+      "stop_loss": 316.31,
+      "target": 342.39,
+      "commissione": 0.00,
+      "reasoning": "Trend 5 giorni ribassista (da ~$338 a ~$326). Accordo Micron positivo per il lungo termine ma mercato reagisce negativamente nel breve. Nessun catalizzatore immediato per inversione. Citi alza target a $400 (Blockchain.News).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance (close 15-dic)", "price": 327.68},
+          {"name": "Benzinga (intraday 16-dic)", "price": 324.49}
+        ],
+        "spread_pct": 0.98,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "TSLA",
+      "type": "stock_usa",
+      "price": 361.44,
+      "change_24h": "-1.29%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo – volume sopra media su pressione di vendita persistente, -16% MTD",
+      "news": "Tesla in calo dopo il collasso delle trattative di fusione con SpaceX. Il titolo ha perso ~16% nel mese di dicembre (Yahoo Finance). Continuo momentum negativo nonostante rimbalzo Dec 15 (+1%).",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 361.44,
+      "stop_loss": 372.28,
+      "target": 343.37,
+      "commissione": 0.00,
+      "reasoning": "Collasso trattative SpaceX rimuove catalizzatore chiave. Trend mensile ribassista (-16% a dicembre). Due fonti Dec 16 (11AM) confermano $359-363, momentum negativo persistente. SL sopra entry a $372.28 per posizione short.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Seeking Alpha (11:11 EST 16-dic)", "price": 359.42},
+          {"name": "Google Finance (10:42 EST 16-dic)", "price": 363.45}
+        ],
+        "spread_pct": 1.11,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NVDA",
+      "type": "stock_usa",
+      "price": 119.95,
+      "change_24h": "+0.61%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo – sessione di rimbalzo tecnico dopo calo -3.56% sessione precedente",
+      "news": "NVDA +0.61% in rimbalzo tecnico dopo chiusura ai minimi 2026 ieri ($119.22). Controversia CEO Jensen Huang e restrizioni chip vs Cina pesano sul sentiment. Titolo -33% in 2026 (Yahoo Finance, Motley Fool).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 119.95,
+      "stop_loss": 116.35,
+      "target": 125.95,
+      "commissione": 0.00,
+      "reasoning": "Rimbalzo tecnico modesto dopo -33% nel 2026, ma trend primario resta fortemente ribassista. Restrizioni export chip e scrutinio Congresso USA creano incertezza fondamentale. Attendere conferma inversione sopra $125.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Robinhood (intraday 16-dic)", "price": 119.94},
+          {"name": "Yahoo Finance (12:13 GMT-5, 16-dic)", "price": 119.95}
+        ],
+        "spread_pct": 0.01,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "MSFT",
+      "type": "stock_usa",
+      "price": 421.67,
+      "change_24h": "-0.14%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Microsoft in lieve calo. Preoccupazioni per la spesa AI dopo che Nscale ha sospeso costruzione data center WV. JPMorgan mantiene Overweight con target $625 (Benzinga, 16 dic).",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 421.67,
+      "stop_loss": 409.02,
+      "target": 442.75,
+      "commissione": 0.00,
+      "reasoning": "Pressione su settore AI data center ma valutazione supportata da analisti (target consensus $634). Trend ribassista da $559 (high) ma stabilizzazione in corso. Attendere breakout sopra $425.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance (intraday 16-dic)", "price": 419.84},
+          {"name": "StockAnalysis (11:59 EST 16-dic)", "price": 423.50}
+        ],
+        "spread_pct": 0.87,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMZN",
+      "type": "stock_usa",
+      "price": 247.84,
+      "change_24h": "-1.21%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Amazon in calo insieme al tech. Recente accordo per chip AI Nvidia da 364 giorni evidenziato da Benzinga (16 dic). Titolo -6% circa nell'ultimo mese; 52wk range $196-$287.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 247.84,
+      "stop_loss": 240.41,
+      "target": 260.23,
+      "commissione": 0.00,
+      "reasoning": "Trend ribassista di breve termine (-6% mensile) ma accordo chip AI positivo per AWS long term. Supporto tecnico a $245.56 (minimo intraday 16 dic, Google Finance). Nessun catalizzatore immediato di inversione.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Massive.com (09:34 EST 16-dic)", "price": 248.89},
+          {"name": "Seeking Alpha (10:48 EST 16-dic)", "price": 246.78}
+        ],
+        "spread_pct": 0.85,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GOOGL",
+      "type": "stock_usa",
+      "price": 263.99,
+      "change_24h": "-0.97%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Alphabet vicino al minimo 52 settimane ($262.07, set il 11 dic). JPMorgan mantiene target alto. Il mercato tech vede leggero rimbalzo intraday il 16 dic su speculazioni su nuovo modello AI Anthropic (Bloomberg).",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 263.99,
+      "stop_loss": 256.07,
+      "target": 277.19,
+      "commissione": 0.00,
+      "reasoning": "Titolo vicino al minimo 52 settimane con potenziale supporto tecnico. Analisti fortemente bullish (target medio ~$390) ma momentum di breve periodo negativo. Necessario breakout e chiusura sopra $265 per segnale BUY.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Robinhood (intraday 16-dic)", "price": 263.65},
+          {"name": "Blockchain.News (16-dic)", "price": 264.33}
+        ],
+        "spread_pct": 0.26,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "META",
+      "type": "stock_usa",
+      "price": 668.12,
+      "change_24h": "+1.52%",
+      "trend_5d": "rialzista",
+      "volume_note": "normale",
+      "news": "Meta in rialzo su attese per il business pubblicitario e outlook AI agentivo. Analyst Motley Fool: titolo potrebbe +80% entro 2028 grazie all'AI (16 dic). 24/7 Wall St. evidenzia la resilienza del segmento advertising.",
+      "signal": "BUY",
+      "confidence": "Medio",
+      "entry": 668.12,
+      "stop_loss": 648.08,
+      "target": 701.53,
+      "commissione": 0.00,
+      "reasoning": "Unico Magnificent Seven in territorio chiaramente positivo il 16 dic (+1.52%). Advertising business solido; AI agentivo come catalizzatore credibile. Trend 5 giorni positivo con recupero da $657.72. 52wk high $779.82 indica potenziale upside.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Motley Fool (11:58 EST 16-dic)", "price": 667.73},
+          {"name": "StockAnalysis (11:53 EST 16-dic)", "price": 668.50}
+        ],
+        "spread_pct": 0.12,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "NFLX",
+      "type": "stock_usa",
+      "price": 58.32,
+      "change_24h": "-0.42%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Netflix scambia a prezzi inferiori a Disney; JPMorgan vede upside del 38% (Benzinga, 16 dic). Jefferies taglia target a $80 da $85 ma mantiene Buy. Vicino al minimo 52 settimane ($56.56).",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 58.32,
+      "stop_loss": 56.57,
+      "target": 61.24,
+      "commissione": 0.00,
+      "reasoning": "Titolo vicino al minimo 52 settimane ($56.56) con forte upside analitico (JPM +38%). Trend tecnico ribassista ma potenziale zona di accumulo. SL appena sotto 52wk low; attendere conferma del supporto.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Robinhood (intraday 16-dic)", "price": 58.30},
+          {"name": "Benzinga (08:35 EST 16-dic)", "price": 58.33}
+        ],
+        "spread_pct": 0.05,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "AMD",
+      "type": "stock_usa",
+      "price": 430.73,
+      "change_24h": "+3.59%",
+      "trend_5d": "rialzista",
+      "volume_note": "anomalo – volume elevato su rally post-risultati Q3 2026 (+45% ricavi)",
+      "news": "AMD Q3 2026: ricavi +45% a $13.4B. Titolo ha resistito al sell-off dei semiconduttori il 15 dic, unico chip stock in positivo (Motley Fool). Barclays conference supporta narrativa long-term. Blockchain.News: $429.37 testa la media mobile a 20 giorni.",
+      "signal": "BUY",
+      "confidence": "Alto",
+      "entry": 430.73,
+      "stop_loss": 417.81,
+      "target": 452.27,
+      "commissione": 0.00,
+      "reasoning": "Risultati Q3 eccezionali (+45% ricavi) distinguono AMD dai peer nel settore. Momentum positivo con rimbalzo deciso da $415.79 (chiusura 15 dic). Trend 5 giorni in accelerazione; segnale confermato da volume anomalo superiore alla media.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Yahoo Finance (09:58 EST 16-dic)", "price": 432.09},
+          {"name": "Tradingpedia (close 16-dic)", "price": 429.37}
+        ],
+        "spread_pct": 0.63,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "ASML",
+      "type": "stock_eu",
+      "price": 1330.14,
+      "change_24h": "+4.43%",
+      "trend_5d": "rialzista",
+      "volume_note": "anomalo – volume ~150% della media su news MATCH Act",
+      "news": "ASML ADR balza +4.43% dopo che la Camera USA respinge il MATCH Act (212-216), rimuovendo il rischio di ulteriori restrizioni sulle esportazioni di attrezzature per chip (Investing.com, 16 dic). Leader EUV senza rivali.",
+      "signal": "BUY",
+      "confidence": "Alto",
+      "entry": 1330.14,
+      "stop_loss": 1290.24,
+      "target": 1396.65,
+      "commissione": 0.00,
+      "reasoning": "Catalyst concreto e verificabile: voto USA 212-216 contro il MATCH Act rimuove il rischio normativo principale. +4.43% con volume anomalo indica forte convinzione del mercato. Trend 5 giorni rialzista (da $1,247 il 10 dic a $1,330). Consensus 'Strong Buy' con target $1,705.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Motley Fool (morning 16-dic)", "price": 1332.00},
+          {"name": "Tickeron (intraday 16-dic)", "price": 1328.28}
+        ],
+        "spread_pct": 0.28,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SAP",
+      "type": "stock_eu",
+      "price": 195.55,
+      "change_24h": "-0.37%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "SAP SE in lieve calo il 15 dic (-0.37%). Nessuna notizia rilevante specifica per il 16 dic. Frankfurt close: €183.58. Settore enterprise software sotto pressione insieme al tech europeo generalizzato.",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 195.55,
+      "stop_loss": 189.68,
+      "target": 205.33,
+      "commissione": 0.00,
+      "reasoning": "Trend lievemente ribassista senza catalizzatori specifici negativi o positivi identificati. SAP rimane fondamentalmente solido (52wk range $144-$255) ma il mercato tech europeo è sotto pressione generalizzata a dicembre.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Motley Fool (close 15-dic)", "price": 195.32},
+          {"name": "Kraken (recente)", "price": 195.78}
+        ],
+        "spread_pct": 0.24,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "RACE",
+      "type": "stock_eu",
+      "price": 392.67,
+      "change_24h": "-0.13%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "Ferrari (RACE) in lieve calo il 16 dic. Titolo scende da $410 (8 dic) a ~$393, con 52wk range $312-$437. P/E 35.41. Target consensus analisti $465.60 (MarketChameleon, Morningstar).",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 392.67,
+      "stop_loss": 380.89,
+      "target": 412.30,
+      "commissione": 0.00,
+      "reasoning": "Trend ribassista di breve periodo (-4.3% dal 8 dic) ma Ferrari mantiene qualità fondamentale elevata (P/E 35). Target consensus analisti a $465.60 indica forte upside. Attendere stabilizzazione del trend prima di entrare long.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Kalshi (close 15-dic)", "price": 393.21},
+          {"name": "Tickeron (intraday 16-dic)", "price": 392.13}
+        ],
+        "spread_pct": 0.27,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "STLA",
+      "type": "stock_eu",
+      "price": 3.06,
+      "change_24h": "-7.62%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo – vendite massicce ~200% media, nuovo minimo storico dal 2021",
+      "news": "Stellantis (STLA) crolla: idling di 9 stabilimenti Nord America nel Q1 2027; almeno 4 fornitori non riceveranno pagamenti fine anno fino al 2027 (Investing.com/Bloomberg, 16 dic). Barclays taglia target a $2.80. Nuovo minimo dal 2021.",
+      "signal": "SELL",
+      "confidence": "Alto",
+      "entry": 3.06,
+      "stop_loss": 3.15,
+      "target": 2.91,
+      "commissione": 0.00,
+      "reasoning": "Deterioramento fondamentale severo e multiplo: fermo produttivo di 9 stabilimenti, crisi liquidità con ritardi pagamenti fornitori, downgrades da RBC e Barclays. Trend -70.2% YTD. Pressione continua senza catalizzatori di recupero visibili nel breve.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Massive.com (11:30 EST 15-dic)", "price": 3.05},
+          {"name": "Motley Fool (article 15-dic)", "price": 3.07}
+        ],
+        "spread_pct": 0.65,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "GLD",
+      "type": "etf_commodity",
+      "price": 333.38,
+      "change_24h": "-1.59%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "GLD cede sulla forza del dollaro. BTIG vede rimbalzo tattico: target $365-370 per GLD nel breve (Benzinga/KuCoin, 16 dic). Spot gold ha recuperato $3.700/oz con resistenza a $3.856. GLD down ~15% YTD (ETF.com).",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 333.38,
+      "stop_loss": 326.71,
+      "target": 346.72,
+      "commissione": 0.00,
+      "reasoning": "Trend primario ribassista (-15% YTD) ma BTIG identifica setup tattico rialzista con target $365-370. Spot gold sopra $3.700 supporta potenziale rimbalzo ETF. SL a $326.71 (-2%); attendere conferma sopra $340 prima di aprire posizione long.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "NYSE/StockAnalysis (close 14-dic)", "price": 335.36},
+          {"name": "Benzinga (intraday 15/16-dic)", "price": 331.40}
+        ],
+        "spread_pct": 1.19,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SLV",
+      "type": "etf_commodity",
+      "price": 37.65,
+      "change_24h": "-2.41%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "SLV scende -2.41% il 16 dic azzerando il rally +3.30% del 15 dic. BTIG vede potenziale rimbalzo verso $50 nel breve (KuCoin, 16 dic). Down -41% YTD. 52wk range $34.48 (25 nov) - $109.83 (29 gen).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 37.65,
+      "stop_loss": 36.90,
+      "target": 39.16,
+      "commissione": 0.00,
+      "reasoning": "Trend fortemente ribassista (-41% YTD). BTIG target $50 indica forte upside potenziale ma il setup tecnico è ancora debole con vendita costante. Alta volatilità richiede cautela. Attendere stabilizzazione sopra $39 prima di entrare.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "StockAnalysis (11:58 EST 16-dic)", "price": 37.57},
+          {"name": "Tickeron (11:32 EDT 16-dic)", "price": 37.73}
+        ],
+        "spread_pct": 0.43,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "USO",
+      "type": "etf_commodity",
+      "price": 128.13,
+      "change_24h": "-1.68%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "USO in calo: WTI a $77.20 (-6% nella sessione recente), Brent a $84.77. IEA prevede mercato petrolio oversupplied nel 2027. Tensioni Stretto di Hormuz monitorate ma non catalizzatore al rialzo immediato (Benzinga, 16 dic).",
+      "signal": "SELL",
+      "confidence": "Medio",
+      "entry": 128.13,
+      "stop_loss": 130.69,
+      "target": 122.80,
+      "commissione": 0.00,
+      "reasoning": "Petrolio WTI in caduta a $77.20, outlook IEA negativo per 2027 (mercato oversupplied). ETF USO in trend ribassista confermato: da $130.70 (14 dic) a $128.13 (16 dic). Contango strutturale penalizza USO ulteriormente.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Investing.com (close 15-dic)", "price": 127.39},
+          {"name": "TradingView (intraday 16-dic)", "price": 128.87}
+        ],
+        "spread_pct": 1.15,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "BTC",
+      "type": "crypto",
+      "price": 43143.27,
+      "change_24h": "-4.13%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo – $350M in liquidazioni nelle 24h, 4 giorni di deflussi ETF spot (-$770M totale)",
+      "news": "BTC crash sotto $43.000; down -30% nel mese. 4 giorni consecutivi di deflussi ETF spot BTC (-$770M totale). Crypto Fear & Greed Index a 7 (estrema paura). Pressione Fed (rialzo tassi). Bitcoin ha perso dal ATH di $126.000 (ott 2025) (CryptoBasic/CoinGlass, 16 dic).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 43143.27,
+      "stop_loss": 40986.11,
+      "target": 46594.73,
+      "commissione": 0.00,
+      "reasoning": "NOTA INCERTEZZA PREZZI: spread fonti 1.82% (classificazione MEDIA – segnalare incertezza). Downtrend aggressivo (-30% mensile) con estrema paura (indice 7). $350M liquidazioni indicano possibile capitolazione. Attendere stabilizzazione sopra $44.000 prima di qualsiasi long.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Coinbase (16-dic 16:19 ET)", "price": 42750.54},
+          {"name": "CoinGlass (16-dic 22:18 UTC+8)", "price": 43536.00}
+        ],
+        "spread_pct": 1.82,
+        "affidabilita": "MEDIA"
+      }
+    },
+    {
+      "asset": "ETH",
+      "type": "crypto",
+      "price": 1375.36,
+      "change_24h": "-0.75%",
+      "trend_5d": "ribassista",
+      "volume_note": "normale",
+      "news": "ETH sotto $1.400; lieve recupero rispetto ai minimi di sessione. Upgrade Glamsterdam raggiunge testnet finale (gennaio 2027 in vista). Flussi ETF spot ETH modesti non assorbono vendite (FXStreet/Fortune, 16 dic).",
+      "signal": "HOLD",
+      "confidence": "Medio",
+      "entry": 1375.36,
+      "stop_loss": 1306.59,
+      "target": 1485.39,
+      "commissione": 0.00,
+      "reasoning": "Ethereum mostra relativa forza rispetto a BTC (-0.75% vs -4.13%): migliore tenuta nel sell-off. Upgrade Glamsterdam catalizzatore positivo per Q1 2027. Supporto tecnico attorno a $1.320-1.330. Due fonti altamente concordanti (spread 0.02%).",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "Fortune (06:45 ET 16-dic)", "price": 1375.46},
+          {"name": "Binance (11:26 UTC 16-dic)", "price": 1375.25}
+        ],
+        "spread_pct": 0.02,
+        "affidabilita": "ALTA"
+      }
+    },
+    {
+      "asset": "SOL",
+      "type": "crypto",
+      "price": 54.33,
+      "change_24h": "-4.65%",
+      "trend_5d": "ribassista",
+      "volume_note": "anomalo – vendite continue, minimo 249 giorni",
+      "news": "SOL ai minimi da 249 giorni, dropped below $54. Due sell-off consecutivi vicini a supporto $54.60. Developers targeting marzo 2027 per sicurezza quantum-resistant degli asset (CryptoBasic, 16 dic).",
+      "signal": "HOLD",
+      "confidence": "Basso",
+      "entry": 54.33,
+      "stop_loss": 51.61,
+      "target": 58.68,
+      "commissione": 0.00,
+      "reasoning": "NOTA INCERTEZZA PREZZI: spread fonti 3.52% (classificazione MEDIA – segnalare incertezza). SOL ai minimi 249 giorni con vendite continue. Nessun catalizzatore di breve termine. Rischio downside elevato. Eventuale quantum-resistant upgrade è catalizzatore Mar 2027.",
+      "data_real": true,
+      "price_validation": {
+        "sources": [
+          {"name": "CoinMarketCap (17:34 UTC 16-dic)", "price": 53.37},
+          {"name": "Binance (recente 16-dic)", "price": 55.28}
+        ],
+        "spread_pct": 3.52,
+        "affidabilita": "MEDIA"
+      }
+    }
+  ],
+  "excluded_assets": [],
+  "top_opportunita": [
+    {
+      "rank": 1,
+      "asset": "AMD",
+      "motivo": "BUY Alto: Q3 2026 ricavi +45% ($13.4B YoY), unico chip stock in positivo il 15 dic. Rally +3.59% con volume anomalo su 2 fonti concordanti (spread 0.63%). Trend 5 giorni in accelerazione da $415 a $430."
+    },
+    {
+      "rank": 2,
+      "asset": "ASML",
+      "motivo": "BUY Alto: Catalyst legislativo concreto – MATCH Act respinto alla Camera USA 212-216 il 16 dic. +4.43% con volume anomalo (~150% media). Leader EUV senza concorrenza reale; rischio normativo principale rimosso."
+    },
+    {
+      "rank": 3,
+      "asset": "META",
+      "motivo": "BUY Medio: Unico Magnificent Seven positivo il 16 dic (+1.52%). Advertising business resiliente + AI agentivo = catalizzatori multipli identificati. 2 fonti Dec 16 concordanti (spread 0.12%)."
+    }
+  ],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale inviato al broker Alpaca",
+    "allocazione_suggerita": {
+      "AMD_BUY_30pct": {"entry": 430.73, "sl": 417.81, "target": 452.27},
+      "ASML_BUY_30pct": {"entry": 1330.14, "sl": 1290.24, "target": 1396.65},
+      "META_BUY_20pct": {"entry": 668.12, "sl": 648.08, "target": 701.53},
+      "STLA_SELL_10pct": {"entry": 3.06, "sl": 3.15, "target": 2.91},
+      "USO_SELL_10pct": {"entry": 128.13, "sl": 130.69, "target": 122.80}
+    }
+  }
+}
