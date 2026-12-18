@@ -1,0 +1,96 @@
+{
+  "timestamp": "2026-12-18T18:03:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.0,
+    "etf": 0.0,
+    "crypto": 0.0,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Nessun segnale generato: le web_search non hanno restituito per alcun asset due quotazioni concordanti datate 18/12/2026 (snapshot vecchi, non datati e in conflitto). Per la regola 'mai inventare prezzi' tutti gli asset sono esclusi. Query notizie (Step 2) non eseguite perche' nessun asset ha affidabilita ALTA/MEDIA. SAP e STLAM: ricerche non eseguite in questo run.",
+  "signals": [],
+  "excluded_assets": [
+    {
+      "asset": "AAPL",
+      "motivo": "Fonti non concordanti/datate: Schwab 345.87 (04/12), Yahoo/Google 253-327 senza data; nessuna quotazione del 18/12"
+    },
+    {
+      "asset": "TSLA",
+      "motivo": "Ultima quotazione datata Robinhood 379.23 (16/11); altre fonti giugno-luglio; nessun dato attuale concordante"
+    },
+    {
+      "asset": "NVDA",
+      "motivo": "Fonti 177.38 (Benzinga 15/12) vs 216-225 (ott-set): spread >20%, nessun dato attuale"
+    },
+    {
+      "asset": "MSFT",
+      "motivo": "Quotazioni 351-532 di date diverse, nessuna del 18/12"
+    },
+    {
+      "asset": "AMZN",
+      "motivo": "Ultimo dato Benzinga 258.44 (03/12), altri ott/ago; nessuna seconda fonte concordante"
+    },
+    {
+      "asset": "GOOGL",
+      "motivo": "Schwab 285.39 (04/12) vs altre 280-400 datate; nessun dato attuale concordante"
+    },
+    {
+      "asset": "META",
+      "motivo": "Dati 578-721 di date diverse, ultimo 30/10; nessun dato attuale"
+    },
+    {
+      "asset": "NFLX",
+      "motivo": "Ultimo dato 59.41 (25/11), altre fonti 61-77 datate diversamente; nessun dato attuale"
+    },
+    {
+      "asset": "AMD",
+      "motivo": "Fonti 209 vs 529-537 (ambiguo anno/data), nessun dato attuale"
+    },
+    {
+      "asset": "ASML",
+      "motivo": "Ultimo snapshot 1641.52 del 18/10; nessuna fonte datata 18/12"
+    },
+    {
+      "asset": "SAP",
+      "motivo": "Non verificabile: ricerche non completate con 2 fonti datate; asset escluso per assenza di dati verificati"
+    },
+    {
+      "asset": "RACE",
+      "motivo": "Schwab 410.91 (18/11), M1 411.41 senza data; nessun dato attuale"
+    },
+    {
+      "asset": "STLAM",
+      "motivo": "Non verificabile: ricerche non completate con 2 fonti datate; asset escluso per assenza di dati verificati"
+    },
+    {
+      "asset": "GLD",
+      "motivo": "Schwab 343.02 (03/12), altre 335-455 senza data; spread >4%"
+    },
+    {
+      "asset": "SLV",
+      "motivo": "Schwab 40.255 (19/11) vs 38-69 senza data; spread >4%"
+    },
+    {
+      "asset": "USO",
+      "motivo": "Fonti 131.00 (16/12), 137.77 (27/11), 143.85 senza data: spread >4%, nessun dato del 18/12"
+    },
+    {
+      "asset": "BTC",
+      "motivo": "Fonti 56,274 (Coinbase, dic) vs 64,440 (11/16) vs 68,981/77,105/83,000: spread >4%"
+    },
+    {
+      "asset": "ETH",
+      "motivo": "Ultimo dato Fortune 2,232.62 (30/10) vs Coinbase 1,736-1,922 senza data: spread >4%"
+    },
+    {
+      "asset": "SOL",
+      "motivo": "MEXC 58.33 (13/12) vs 70.88-91 senza data/anteriori: spread >4%"
+    }
+  ],
+  "top_opportunita": [],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale",
+    "allocazione_suggerita": {}
+  }
+}
