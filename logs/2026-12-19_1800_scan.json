@@ -1,0 +1,98 @@
+{
+  "timestamp": "2026-12-19T18:03:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.0,
+    "etf": 0.0,
+    "crypto": 0.0,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Nessun prezzo validabile: i risultati di ricerca sono snapshot datati e contraddittori, e il 19/12/2026 e sabato (mercati azionari chiusi). Nessun segnale generato. Contesto news non datato/non verificato: indice Mag7 ~-10% dal picco di ottobre (Yahoo Finance); ASML +2.2% dopo i risultati del 14/10 (Trading Economics); ETF metalli/petrolio volatili su sviluppi USA-Iran (Trackinsight, senza data); crypto in calo, BTC ATH ~126k a ott 2025.",
+  "signals": [],
+  "excluded_assets": [
+    {
+      "asset": "AAPL",
+      "motivo": "Fonti non concordanti/non datate: Investing.com 328.86 (chiusura 17/12) vs CoinGecko 326.28 senza data; nessuna quotazione verificata del 19/12 (sabato, mercato chiuso). Affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "BTC",
+      "motivo": "Fonti incompatibili: Coinbase ~56,274 vs CoinGecko ~67,594 vs Binance/Bitget 80-94k con timestamp da gen a ott 2026. Scarto >> 4%, affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "TSLA",
+      "motivo": "Nessuna quotazione verificata a 2 fonti: il web_search restituisce solo snapshot datati/incoerenti (test su AAPL e BTC); sabato 19/12 mercati USA chiusi. Escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "NVDA",
+      "motivo": "Nessuna quotazione verificata a 2 fonti: il web_search restituisce solo snapshot datati/incoerenti (test su AAPL e BTC); sabato 19/12 mercati USA chiusi. Escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "MSFT",
+      "motivo": "Nessuna quotazione verificata a 2 fonti: il web_search restituisce solo snapshot datati/incoerenti (test su AAPL e BTC); sabato 19/12 mercati USA chiusi. Escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "AMZN",
+      "motivo": "Nessuna quotazione verificata a 2 fonti: il web_search restituisce solo snapshot datati/incoerenti (test su AAPL e BTC); sabato 19/12 mercati USA chiusi. Escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "GOOGL",
+      "motivo": "Nessuna quotazione verificata a 2 fonti: il web_search restituisce solo snapshot datati/incoerenti (test su AAPL e BTC); sabato 19/12 mercati USA chiusi. Escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "META",
+      "motivo": "Nessuna quotazione verificata a 2 fonti: il web_search restituisce solo snapshot datati/incoerenti (test su AAPL e BTC); sabato 19/12 mercati USA chiusi. Escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "NFLX",
+      "motivo": "Nessuna quotazione verificata a 2 fonti: il web_search restituisce solo snapshot datati/incoerenti (test su AAPL e BTC); sabato 19/12 mercati USA chiusi. Escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "AMD",
+      "motivo": "Nessuna quotazione verificata a 2 fonti: il web_search restituisce solo snapshot datati/incoerenti (test su AAPL e BTC); sabato 19/12 mercati USA chiusi. Escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "ASML",
+      "motivo": "Nessuna quotazione verificata a 2 fonti: il web_search restituisce solo snapshot datati/incoerenti (test su AAPL e BTC); sabato 19/12 mercati USA chiusi. Escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "SAP",
+      "motivo": "Nessuna quotazione verificata a 2 fonti: il web_search restituisce solo snapshot datati/incoerenti (test su AAPL e BTC); sabato 19/12 mercati USA chiusi. Escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "RACE",
+      "motivo": "Nessuna quotazione verificata a 2 fonti: il web_search restituisce solo snapshot datati/incoerenti (test su AAPL e BTC); sabato 19/12 mercati USA chiusi. Escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "STLAM",
+      "motivo": "Nessuna quotazione verificata a 2 fonti: il web_search restituisce solo snapshot datati/incoerenti (test su AAPL e BTC); sabato 19/12 mercati USA chiusi. Escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "GLD",
+      "motivo": "Nessuna quotazione verificata a 2 fonti: il web_search restituisce solo snapshot datati/incoerenti (test su AAPL e BTC); sabato 19/12 mercati USA chiusi. Escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "SLV",
+      "motivo": "Nessuna quotazione verificata a 2 fonti: il web_search restituisce solo snapshot datati/incoerenti (test su AAPL e BTC); sabato 19/12 mercati USA chiusi. Escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "USO",
+      "motivo": "Nessuna quotazione verificata a 2 fonti: il web_search restituisce solo snapshot datati/incoerenti (test su AAPL e BTC); sabato 19/12 mercati USA chiusi. Escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "ETH",
+      "motivo": "Nessuna quotazione verificata a 2 fonti: il web_search restituisce solo snapshot datati/incoerenti (test su AAPL e BTC); sabato 19/12 mercati USA chiusi. Escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "SOL",
+      "motivo": "Nessuna quotazione verificata a 2 fonti: il web_search restituisce solo snapshot datati/incoerenti (test su AAPL e BTC); sabato 19/12 mercati USA chiusi. Escluso per regola anti-invenzione prezzi"
+    }
+  ],
+  "top_opportunita": [],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale",
+    "allocazione_suggerita": {
+      "cash": "100%"
+    }
+  }
+}
