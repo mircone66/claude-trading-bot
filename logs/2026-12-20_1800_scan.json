@@ -1,0 +1,97 @@
+{
+  "timestamp": "2026-12-20T18:03:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.0,
+    "etf": 0.0,
+    "crypto": 0.0,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Domenica: mercati azionari USA chiusi. Nessun asset ha superato la validazione dei prezzi (le ricerche web restituiscono quote non datate o in conflitto, spesso di settimane/mesi fa). Nessun segnale generato per rispettare la regola 'mai inventare prezzi'. Contesto notizie non confermato per data: tensioni Iran/inflazione, volatilità tech e metalli preziosi.",
+  "data_quality_note": "Eseguite 22 ricerche (prezzi su 9 asset campione + 3 notizie aggregate); le ricerche prezzo per gli altri asset e la query B non sono state eseguite dopo che il campione ha mostrato dati inaffidabili.",
+  "signals": [],
+  "excluded_assets": [
+    {
+      "asset": "AAPL",
+      "motivo": "Investing.com 328.86 (17/12) vs CoinGecko 326.28 vs Google 315.78 non datati; nessuna quotazione odierna"
+    },
+    {
+      "asset": "TSLA",
+      "motivo": "Robinhood 374.75 vs Financial Content ~390-403, entrambi non datati"
+    },
+    {
+      "asset": "NVDA",
+      "motivo": "quotazioni da 176 a 230 USD, ultima datata 17/08/2026"
+    },
+    {
+      "asset": "MSFT",
+      "motivo": "unica quotazione datata 17/12 (439.66), altre fonti 351-496 non datate"
+    },
+    {
+      "asset": "AMZN",
+      "motivo": "ricerca prezzi non eseguita: i test su 9 asset rappresentativi hanno mostrato fonti non datate/discordanti; prezzi non datati/in conflitto tra fonti (web_search non restituisce quote live verificabili); nessuna coppia di fonti concordanti con timestamp odierno"
+    },
+    {
+      "asset": "GOOGL",
+      "motivo": "ricerca prezzi non eseguita: i test su 9 asset rappresentativi hanno mostrato fonti non datate/discordanti; prezzi non datati/in conflitto tra fonti (web_search non restituisce quote live verificabili); nessuna coppia di fonti concordanti con timestamp odierno"
+    },
+    {
+      "asset": "META",
+      "motivo": "ricerca prezzi non eseguita: i test su 9 asset rappresentativi hanno mostrato fonti non datate/discordanti; prezzi non datati/in conflitto tra fonti (web_search non restituisce quote live verificabili); nessuna coppia di fonti concordanti con timestamp odierno"
+    },
+    {
+      "asset": "NFLX",
+      "motivo": "ricerca prezzi non eseguita: i test su 9 asset rappresentativi hanno mostrato fonti non datate/discordanti; prezzi non datati/in conflitto tra fonti (web_search non restituisce quote live verificabili); nessuna coppia di fonti concordanti con timestamp odierno"
+    },
+    {
+      "asset": "AMD",
+      "motivo": "ricerca prezzi non eseguita: i test su 9 asset rappresentativi hanno mostrato fonti non datate/discordanti; prezzi non datati/in conflitto tra fonti (web_search non restituisce quote live verificabili); nessuna coppia di fonti concordanti con timestamp odierno"
+    },
+    {
+      "asset": "ASML",
+      "motivo": "ultimo dato USD datato 18/10; ASML quotata su Nasdaq, non NYSE"
+    },
+    {
+      "asset": "SAP",
+      "motivo": "ricerca prezzi non eseguita: i test su 9 asset rappresentativi hanno mostrato fonti non datate/discordanti; prezzi non datati/in conflitto tra fonti (web_search non restituisce quote live verificabili); nessuna coppia di fonti concordanti con timestamp odierno"
+    },
+    {
+      "asset": "RACE",
+      "motivo": "ricerca prezzi non eseguita: i test su 9 asset rappresentativi hanno mostrato fonti non datate/discordanti; prezzi non datati/in conflitto tra fonti (web_search non restituisce quote live verificabili); nessuna coppia di fonti concordanti con timestamp odierno"
+    },
+    {
+      "asset": "STLAM",
+      "motivo": "ricerca prezzi non eseguita: i test su 9 asset rappresentativi hanno mostrato fonti non datate/discordanti; prezzi non datati/in conflitto tra fonti (web_search non restituisce quote live verificabili); nessuna coppia di fonti concordanti con timestamp odierno"
+    },
+    {
+      "asset": "GLD",
+      "motivo": "ultima quotazione datata 03/12 (343.02), altre da 335 a 423 non datate"
+    },
+    {
+      "asset": "SLV",
+      "motivo": "ricerca prezzi non eseguita: i test su 9 asset rappresentativi hanno mostrato fonti non datate/discordanti; prezzi non datati/in conflitto tra fonti (web_search non restituisce quote live verificabili); nessuna coppia di fonti concordanti con timestamp odierno"
+    },
+    {
+      "asset": "USO",
+      "motivo": "ricerca prezzi non eseguita: i test su 9 asset rappresentativi hanno mostrato fonti non datate/discordanti; prezzi non datati/in conflitto tra fonti (web_search non restituisce quote live verificabili); nessuna coppia di fonti concordanti con timestamp odierno"
+    },
+    {
+      "asset": "BTC",
+      "motivo": "fonti da 56k a 86k USD, non datate; spread >> 4%"
+    },
+    {
+      "asset": "ETH",
+      "motivo": "fonti da 1.471 a 3.000 USD, non datate; spread >> 4%"
+    },
+    {
+      "asset": "SOL",
+      "motivo": "fonti da 58 a 141 USD, non datate; spread >> 4%"
+    }
+  ],
+  "top_opportunita": [],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale",
+    "allocazione_suggerita": {}
+  }
+}
