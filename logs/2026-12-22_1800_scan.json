@@ -1,0 +1,96 @@
+{
+  "timestamp": "2026-12-22T18:05:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.0,
+    "etf": 0.0,
+    "crypto": 0.0,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Nessuna quotazione live/datata oggi (22/12/2026) verificabile da 2 fonti concordanti: risultati web_search senza data, obsoleti o discordanti. Contesto qualitativo (non datato, non verificato): tech sotto pressione con timori inflazione legati a petrolio/guerra Iran; oro/argento volatili con ETF in deflusso; crypto ben sotto i massimi 2025. Nessun segnale generato.",
+  "signals": [],
+  "excluded_assets": [
+    {
+      "asset": "AAPL",
+      "motivo": "fonti <2 valide: Investing.com 328.86 (17/12), Schwab 345.87 (04/12), snapshot non datati; non concordanti/non correnti"
+    },
+    {
+      "asset": "TSLA",
+      "motivo": "fonti <2 valide: Schwab 410.65 (04/12), Robinhood 374.75 non datato; nessun dato odierno"
+    },
+    {
+      "asset": "NVDA",
+      "motivo": "fonti <2 valide: quotazioni 216-230 datate ott/ago 2026 o non datate; M1 119.22 incoerente"
+    },
+    {
+      "asset": "BTC",
+      "motivo": "spread fonti >4%: CoinGecko ~67.6-69k, Coinbase 64.4k/56.3k, Investing 77.1k, Binance.US 83.4k (set); nessuna datata oggi"
+    },
+    {
+      "asset": "GLD",
+      "motivo": "fonti <2 valide: Schwab 343.02 (03/12), snapshot non datati 335-387; non correnti"
+    },
+    {
+      "asset": "ASML",
+      "motivo": "fonti <2 valide: Coinglass 1641.52 (18/10), altri in EUR o non datati"
+    },
+    {
+      "asset": "MSFT",
+      "motivo": "nessuna quotazione verificabile da 2 fonti per oggi: il motore di ricerca restituisce solo snapshot obsoleti/non datati (stesso esito su campione di 6 asset); asset escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "AMZN",
+      "motivo": "nessuna quotazione verificabile da 2 fonti per oggi: il motore di ricerca restituisce solo snapshot obsoleti/non datati (stesso esito su campione di 6 asset); asset escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "GOOGL",
+      "motivo": "nessuna quotazione verificabile da 2 fonti per oggi: il motore di ricerca restituisce solo snapshot obsoleti/non datati (stesso esito su campione di 6 asset); asset escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "META",
+      "motivo": "nessuna quotazione verificabile da 2 fonti per oggi: il motore di ricerca restituisce solo snapshot obsoleti/non datati (stesso esito su campione di 6 asset); asset escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "NFLX",
+      "motivo": "nessuna quotazione verificabile da 2 fonti per oggi: il motore di ricerca restituisce solo snapshot obsoleti/non datati (stesso esito su campione di 6 asset); asset escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "AMD",
+      "motivo": "nessuna quotazione verificabile da 2 fonti per oggi: il motore di ricerca restituisce solo snapshot obsoleti/non datati (stesso esito su campione di 6 asset); asset escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "SAP",
+      "motivo": "nessuna quotazione verificabile da 2 fonti per oggi: il motore di ricerca restituisce solo snapshot obsoleti/non datati (stesso esito su campione di 6 asset); asset escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "RACE",
+      "motivo": "nessuna quotazione verificabile da 2 fonti per oggi: il motore di ricerca restituisce solo snapshot obsoleti/non datati (stesso esito su campione di 6 asset); asset escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "STLAM",
+      "motivo": "nessuna quotazione verificabile da 2 fonti per oggi: il motore di ricerca restituisce solo snapshot obsoleti/non datati (stesso esito su campione di 6 asset); asset escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "SLV",
+      "motivo": "nessuna quotazione verificabile da 2 fonti per oggi: il motore di ricerca restituisce solo snapshot obsoleti/non datati (stesso esito su campione di 6 asset); asset escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "USO",
+      "motivo": "nessuna quotazione verificabile da 2 fonti per oggi: il motore di ricerca restituisce solo snapshot obsoleti/non datati (stesso esito su campione di 6 asset); asset escluso per regola anti-invenzione prezzi"
+    },
+    {
+      "asset": "ETH",
+      "motivo": "nessuna quotazione verificabile da 2 fonti per oggi: ricerche prezzo non eseguite/esaurite perche' il motore restituisce solo snapshot obsoleti (stesso esito osservato su AAPL/TSLA/NVDA/BTC/GLD/ASML); ETH ~1.9k e SOL ~73 solo da ticker non datato crypto.news"
+    },
+    {
+      "asset": "SOL",
+      "motivo": "nessuna quotazione verificabile da 2 fonti per oggi: ricerche prezzo non eseguite/esaurite perche' il motore restituisce solo snapshot obsoleti (stesso esito osservato su AAPL/TSLA/NVDA/BTC/GLD/ASML); ETH ~1.9k e SOL ~73 solo da ticker non datato crypto.news"
+    }
+  ],
+  "top_opportunita": [],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale",
+    "allocazione_suggerita": {}
+  }
+}
