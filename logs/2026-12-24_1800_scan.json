@@ -1,0 +1,96 @@
+{
+  "timestamp": "2026-12-24T18:03:00Z",
+  "data_source": "web_search triangolazione 2 fonti - nessun prezzo corrente validabile",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.0,
+    "etf": 0.0,
+    "crypto": 0.0,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Scan sospeso: nessuna quotazione corrente (24/12/2026) verificabile. Le ricerche (AAPL x2, BTC, notizie tech USA) restituiscono snapshot non datati o vecchi di settimane/mesi e discordanti (AAPL 328.86 del 17/12 vs 345.87 del 04/12; BTC 56k-84k). Nessun segnale generato per rispettare la regola 'mai inventare prezzi'. Gli altri asset esclusi per lo stesso limite strutturale della fonte dati.",
+  "signals": [],
+  "excluded_assets": [
+    {
+      "asset": "AAPL",
+      "motivo": "nessun prezzo corrente (24/12/2026) verificabile da 2 fonti datate; affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "TSLA",
+      "motivo": "nessun prezzo corrente (24/12/2026) verificabile da 2 fonti datate; affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "NVDA",
+      "motivo": "nessun prezzo corrente (24/12/2026) verificabile da 2 fonti datate; affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "MSFT",
+      "motivo": "nessun prezzo corrente (24/12/2026) verificabile da 2 fonti datate; affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "AMZN",
+      "motivo": "nessun prezzo corrente (24/12/2026) verificabile da 2 fonti datate; affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "GOOGL",
+      "motivo": "nessun prezzo corrente (24/12/2026) verificabile da 2 fonti datate; affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "META",
+      "motivo": "nessun prezzo corrente (24/12/2026) verificabile da 2 fonti datate; affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "NFLX",
+      "motivo": "nessun prezzo corrente (24/12/2026) verificabile da 2 fonti datate; affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "AMD",
+      "motivo": "nessun prezzo corrente (24/12/2026) verificabile da 2 fonti datate; affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "ASML",
+      "motivo": "nessun prezzo corrente (24/12/2026) verificabile da 2 fonti datate; affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "SAP",
+      "motivo": "nessun prezzo corrente (24/12/2026) verificabile da 2 fonti datate; affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "RACE",
+      "motivo": "nessun prezzo corrente (24/12/2026) verificabile da 2 fonti datate; affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "STLAM",
+      "motivo": "nessun prezzo corrente (24/12/2026) verificabile da 2 fonti datate; affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "GLD",
+      "motivo": "nessun prezzo corrente (24/12/2026) verificabile da 2 fonti datate; affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "SLV",
+      "motivo": "nessun prezzo corrente (24/12/2026) verificabile da 2 fonti datate; affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "USO",
+      "motivo": "nessun prezzo corrente (24/12/2026) verificabile da 2 fonti datate; affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "BTC",
+      "motivo": "nessun prezzo corrente (24/12/2026) verificabile da 2 fonti datate; affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "ETH",
+      "motivo": "nessun prezzo corrente (24/12/2026) verificabile da 2 fonti datate; affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "SOL",
+      "motivo": "nessun prezzo corrente (24/12/2026) verificabile da 2 fonti datate; affidabilita BASSA, nessun segnale"
+    }
+  ],
+  "top_opportunita": [],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale",
+    "allocazione_suggerita": {}
+  }
+}
