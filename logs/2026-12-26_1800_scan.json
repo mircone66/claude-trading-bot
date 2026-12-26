@@ -1,0 +1,96 @@
+{
+  "timestamp": "2026-12-26T18:03:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.0,
+    "etf": 0.0,
+    "crypto": 0.0,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Prezzi correnti non verificabili: il web_search restituisce solo pagine in cache con date diverse (da mesi fa a ieri) e valori in conflitto (es. BTC 59k-106k, ETH 1.4k-3k, SOL 58-139, GLD 334-423, AAPL 258-351). Nessuna coppia di fonti datate oggi e concordanti. Oggi sabato 26/12/2026: mercati USA chiusi (ultima sessione 24/12, 25/12 festivo); solo crypto negoziabili. Nessun segnale BUY/SELL generato, per regola (MAI inventare prezzi). Le notizie aggregate trovate sono datate o non riferite a oggi.",
+  "signals": [],
+  "excluded_assets": [
+    {
+      "asset": "AAPL",
+      "motivo": "Nessun prezzo corrente verificato da 2 fonti concordanti e datate; risultati in cache con date/valori in conflitto; mercato USA chiuso (sabato)"
+    },
+    {
+      "asset": "TSLA",
+      "motivo": "Nessun prezzo corrente verificato da 2 fonti concordanti e datate; risultati in cache con date/valori in conflitto; mercato USA chiuso (sabato) (asset non cercato individualmente: stessa limitazione degli asset campionati AAPL, NVDA, GLD)"
+    },
+    {
+      "asset": "NVDA",
+      "motivo": "Nessun prezzo corrente verificato da 2 fonti concordanti e datate; risultati in cache con date/valori in conflitto; mercato USA chiuso (sabato)"
+    },
+    {
+      "asset": "MSFT",
+      "motivo": "Nessun prezzo corrente verificato da 2 fonti concordanti e datate; risultati in cache con date/valori in conflitto; mercato USA chiuso (sabato) (asset non cercato individualmente: stessa limitazione degli asset campionati AAPL, NVDA, GLD)"
+    },
+    {
+      "asset": "AMZN",
+      "motivo": "Nessun prezzo corrente verificato da 2 fonti concordanti e datate; risultati in cache con date/valori in conflitto; mercato USA chiuso (sabato) (asset non cercato individualmente: stessa limitazione degli asset campionati AAPL, NVDA, GLD)"
+    },
+    {
+      "asset": "GOOGL",
+      "motivo": "Nessun prezzo corrente verificato da 2 fonti concordanti e datate; risultati in cache con date/valori in conflitto; mercato USA chiuso (sabato) (asset non cercato individualmente: stessa limitazione degli asset campionati AAPL, NVDA, GLD)"
+    },
+    {
+      "asset": "META",
+      "motivo": "Nessun prezzo corrente verificato da 2 fonti concordanti e datate; risultati in cache con date/valori in conflitto; mercato USA chiuso (sabato) (asset non cercato individualmente: stessa limitazione degli asset campionati AAPL, NVDA, GLD)"
+    },
+    {
+      "asset": "NFLX",
+      "motivo": "Nessun prezzo corrente verificato da 2 fonti concordanti e datate; risultati in cache con date/valori in conflitto; mercato USA chiuso (sabato) (asset non cercato individualmente: stessa limitazione degli asset campionati AAPL, NVDA, GLD)"
+    },
+    {
+      "asset": "AMD",
+      "motivo": "Nessun prezzo corrente verificato da 2 fonti concordanti e datate; risultati in cache con date/valori in conflitto; mercato USA chiuso (sabato) (asset non cercato individualmente: stessa limitazione degli asset campionati AAPL, NVDA, GLD)"
+    },
+    {
+      "asset": "ASML",
+      "motivo": "Nessun prezzo corrente verificato da 2 fonti concordanti e datate; risultati in cache con date/valori in conflitto; mercato USA chiuso (sabato) (asset non cercato individualmente: stessa limitazione degli asset campionati AAPL, NVDA, GLD)"
+    },
+    {
+      "asset": "SAP",
+      "motivo": "Nessun prezzo corrente verificato da 2 fonti concordanti e datate; risultati in cache con date/valori in conflitto; mercato USA chiuso (sabato) (asset non cercato individualmente: stessa limitazione degli asset campionati AAPL, NVDA, GLD)"
+    },
+    {
+      "asset": "RACE",
+      "motivo": "Nessun prezzo corrente verificato da 2 fonti concordanti e datate; risultati in cache con date/valori in conflitto; mercato USA chiuso (sabato) (asset non cercato individualmente: stessa limitazione degli asset campionati AAPL, NVDA, GLD)"
+    },
+    {
+      "asset": "STLAM",
+      "motivo": "Nessun prezzo corrente verificato da 2 fonti concordanti e datate; risultati in cache con date/valori in conflitto; mercato USA chiuso (sabato) (asset non cercato individualmente: stessa limitazione degli asset campionati AAPL, NVDA, GLD)"
+    },
+    {
+      "asset": "GLD",
+      "motivo": "Nessun prezzo corrente verificato da 2 fonti concordanti e datate; risultati in cache con date/valori in conflitto; mercato USA chiuso (sabato)"
+    },
+    {
+      "asset": "SLV",
+      "motivo": "Nessun prezzo corrente verificato da 2 fonti concordanti e datate; risultati in cache con date/valori in conflitto; mercato USA chiuso (sabato) (asset non cercato individualmente: stessa limitazione degli asset campionati AAPL, NVDA, GLD)"
+    },
+    {
+      "asset": "USO",
+      "motivo": "Nessun prezzo corrente verificato da 2 fonti concordanti e datate; risultati in cache con date/valori in conflitto; mercato USA chiuso (sabato) (asset non cercato individualmente: stessa limitazione degli asset campionati AAPL, NVDA, GLD)"
+    },
+    {
+      "asset": "BTC",
+      "motivo": "Nessun prezzo corrente verificato da 2 fonti concordanti e datate; fonti con spread >4% e snapshot non datati"
+    },
+    {
+      "asset": "ETH",
+      "motivo": "Nessun prezzo corrente verificato da 2 fonti concordanti e datate; fonti con spread >4% e snapshot non datati"
+    },
+    {
+      "asset": "SOL",
+      "motivo": "Nessun prezzo corrente verificato da 2 fonti concordanti e datate; fonti con spread >4% e snapshot non datati"
+    }
+  ],
+  "top_opportunita": [],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale",
+    "allocazione_suggerita": {}
+  }
+}
