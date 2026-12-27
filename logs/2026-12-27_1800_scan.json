@@ -1,0 +1,98 @@
+{
+  "timestamp": "2026-12-27T18:03:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.0,
+    "etf": 0.0,
+    "crypto": 0.0,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Nessun segnale generato. Domenica 27/12/2026: mercati azionari chiusi e il web_search non ha restituito prezzi correnti verificabili con 2 fonti concordanti per gli asset campionati (AAPL, NVDA, ASML, GLD, BTC, ETH); asset restanti esclusi per coerenza (stesso limite dello strumento). Nessun prezzo inventato. Contesto non verificato: indice Mag7 circa -10% dal picco di ottobre.",
+  "signals": [],
+  "excluded_assets": [
+    {
+      "asset": "AAPL",
+      "motivo": "nessun prezzo datato e verificabile per oggi (2026-12-27, domenica, mercati USA chiusi): le ricerche restituiscono solo quotazioni vecchie/non datate e in conflitto, fonti valide < 2 [ultimi dati: 328.86 (17/12) vs 345.87 (04/12), stale]"
+    },
+    {
+      "asset": "TSLA",
+      "motivo": "nessun prezzo datato e verificabile per oggi (2026-12-27, domenica, mercati USA chiusi): le ricerche restituiscono solo quotazioni vecchie/non datate e in conflitto, fonti valide < 2"
+    },
+    {
+      "asset": "NVDA",
+      "motivo": "nessun prezzo datato e verificabile per oggi (2026-12-27, domenica, mercati USA chiusi): le ricerche restituiscono solo quotazioni vecchie/non datate e in conflitto, fonti valide < 2 [ultimi dati: 225.16 (17/08), stale]"
+    },
+    {
+      "asset": "MSFT",
+      "motivo": "nessun prezzo datato e verificabile per oggi (2026-12-27, domenica, mercati USA chiusi): le ricerche restituiscono solo quotazioni vecchie/non datate e in conflitto, fonti valide < 2"
+    },
+    {
+      "asset": "AMZN",
+      "motivo": "nessun prezzo datato e verificabile per oggi (2026-12-27, domenica, mercati USA chiusi): le ricerche restituiscono solo quotazioni vecchie/non datate e in conflitto, fonti valide < 2"
+    },
+    {
+      "asset": "GOOGL",
+      "motivo": "nessun prezzo datato e verificabile per oggi (2026-12-27, domenica, mercati USA chiusi): le ricerche restituiscono solo quotazioni vecchie/non datate e in conflitto, fonti valide < 2"
+    },
+    {
+      "asset": "META",
+      "motivo": "nessun prezzo datato e verificabile per oggi (2026-12-27, domenica, mercati USA chiusi): le ricerche restituiscono solo quotazioni vecchie/non datate e in conflitto, fonti valide < 2"
+    },
+    {
+      "asset": "NFLX",
+      "motivo": "nessun prezzo datato e verificabile per oggi (2026-12-27, domenica, mercati USA chiusi): le ricerche restituiscono solo quotazioni vecchie/non datate e in conflitto, fonti valide < 2"
+    },
+    {
+      "asset": "AMD",
+      "motivo": "nessun prezzo datato e verificabile per oggi (2026-12-27, domenica, mercati USA chiusi): le ricerche restituiscono solo quotazioni vecchie/non datate e in conflitto, fonti valide < 2"
+    },
+    {
+      "asset": "ASML",
+      "motivo": "nessun prezzo datato e verificabile per oggi (2026-12-27, domenica, mercati USA chiusi): le ricerche restituiscono solo quotazioni vecchie/non datate e in conflitto, fonti valide < 2 [ultimo dato USD 1641.52 (18/10), stale]"
+    },
+    {
+      "asset": "SAP",
+      "motivo": "nessun prezzo datato e verificabile per oggi (2026-12-27, domenica, mercati USA chiusi): le ricerche restituiscono solo quotazioni vecchie/non datate e in conflitto, fonti valide < 2"
+    },
+    {
+      "asset": "RACE",
+      "motivo": "nessun prezzo datato e verificabile per oggi (2026-12-27, domenica, mercati USA chiusi): le ricerche restituiscono solo quotazioni vecchie/non datate e in conflitto, fonti valide < 2"
+    },
+    {
+      "asset": "STLAM",
+      "motivo": "nessun prezzo datato e verificabile per oggi (2026-12-27, domenica, mercati USA chiusi): le ricerche restituiscono solo quotazioni vecchie/non datate e in conflitto, fonti valide < 2"
+    },
+    {
+      "asset": "GLD",
+      "motivo": "nessun prezzo datato e verificabile per oggi (2026-12-27, domenica, mercati USA chiusi): le ricerche restituiscono solo quotazioni vecchie/non datate e in conflitto, fonti valide < 2 [ultimi dati: 343.02 (03/12) vs altre fonti 335-391, stale/conflittuali]"
+    },
+    {
+      "asset": "SLV",
+      "motivo": "nessun prezzo datato e verificabile per oggi (2026-12-27, domenica, mercati USA chiusi): le ricerche restituiscono solo quotazioni vecchie/non datate e in conflitto, fonti valide < 2"
+    },
+    {
+      "asset": "USO",
+      "motivo": "nessun prezzo datato e verificabile per oggi (2026-12-27, domenica, mercati USA chiusi): le ricerche restituiscono solo quotazioni vecchie/non datate e in conflitto, fonti valide < 2"
+    },
+    {
+      "asset": "BTC",
+      "motivo": "nessun prezzo datato e verificabile per oggi (2026-12-27, domenica, mercati USA chiusi): le ricerche restituiscono solo quotazioni vecchie/non datate e in conflitto, fonti valide < 2 [fonti tra 64k e 86k, non datate/conflittuali (spread >> 4%)]"
+    },
+    {
+      "asset": "ETH",
+      "motivo": "nessun prezzo datato e verificabile per oggi (2026-12-27, domenica, mercati USA chiusi): le ricerche restituiscono solo quotazioni vecchie/non datate e in conflitto, fonti valide < 2 [ultimo dato datato 2232.62 (30/10); Coinbase 1736 non datato]"
+    },
+    {
+      "asset": "SOL",
+      "motivo": "nessun prezzo datato e verificabile per oggi (2026-12-27, domenica, mercati USA chiusi): le ricerche restituiscono solo quotazioni vecchie/non datate e in conflitto, fonti valide < 2"
+    }
+  ],
+  "top_opportunita": [],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale",
+    "allocazione_suggerita": {
+      "cash": "100%"
+    }
+  }
+}
