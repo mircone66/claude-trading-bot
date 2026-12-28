@@ -1,0 +1,96 @@
+{
+  "timestamp": "2026-12-28T18:03:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.0,
+    "etf": 0.0,
+    "crypto": 0.0,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Nessun segnale generato. Il web_search non restituisce prezzi correnti verificabili con 2 fonti concordanti (campione testato: AAPL, GLD, BTC; stesso limite dello strumento per gli altri asset, esclusi per coerenza). Notizie aggregate (tech, commodities) solo non datate/obsolete, non usate per segnali. Nessun prezzo inventato.",
+  "signals": [],
+  "excluded_assets": [
+    {
+      "asset": "AAPL",
+      "motivo": "fonti non concordanti e non datate a oggi: 328.86 (Investing, 17/12) vs 345.87 (Schwab, 04/12), scarto ~5% > 4%; nessun prezzo del 28/12"
+    },
+    {
+      "asset": "TSLA",
+      "motivo": "ricerche eseguite non restituiscono prezzo datato 2026-12-28 con 2 fonti concordanti (solo cache vecchie/in conflitto); fonti valide < 2, affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "NVDA",
+      "motivo": "ricerche eseguite non restituiscono prezzo datato 2026-12-28 con 2 fonti concordanti (solo cache vecchie/in conflitto); fonti valide < 2, affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "MSFT",
+      "motivo": "ricerche eseguite non restituiscono prezzo datato 2026-12-28 con 2 fonti concordanti (solo cache vecchie/in conflitto); fonti valide < 2, affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "AMZN",
+      "motivo": "ricerche eseguite non restituiscono prezzo datato 2026-12-28 con 2 fonti concordanti (solo cache vecchie/in conflitto); fonti valide < 2, affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "GOOGL",
+      "motivo": "ricerche eseguite non restituiscono prezzo datato 2026-12-28 con 2 fonti concordanti (solo cache vecchie/in conflitto); fonti valide < 2, affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "META",
+      "motivo": "ricerche eseguite non restituiscono prezzo datato 2026-12-28 con 2 fonti concordanti (solo cache vecchie/in conflitto); fonti valide < 2, affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "NFLX",
+      "motivo": "ricerche eseguite non restituiscono prezzo datato 2026-12-28 con 2 fonti concordanti (solo cache vecchie/in conflitto); fonti valide < 2, affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "AMD",
+      "motivo": "ricerche eseguite non restituiscono prezzo datato 2026-12-28 con 2 fonti concordanti (solo cache vecchie/in conflitto); fonti valide < 2, affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "ASML",
+      "motivo": "ricerche eseguite non restituiscono prezzo datato 2026-12-28 con 2 fonti concordanti (solo cache vecchie/in conflitto); fonti valide < 2, affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "SAP",
+      "motivo": "ricerche eseguite non restituiscono prezzo datato 2026-12-28 con 2 fonti concordanti (solo cache vecchie/in conflitto); fonti valide < 2, affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "RACE",
+      "motivo": "ricerche eseguite non restituiscono prezzo datato 2026-12-28 con 2 fonti concordanti (solo cache vecchie/in conflitto); fonti valide < 2, affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "STLAM",
+      "motivo": "ricerche eseguite non restituiscono prezzo datato 2026-12-28 con 2 fonti concordanti (solo cache vecchie/in conflitto); fonti valide < 2, affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "GLD",
+      "motivo": "nessun prezzo datato oggi: 343.02 (Schwab, 03/12), 404.92 (Yahoo, 12/08), altri 335-423 non datati; scarto >> 4%"
+    },
+    {
+      "asset": "SLV",
+      "motivo": "ricerche eseguite non restituiscono prezzo datato 2026-12-28 con 2 fonti concordanti (solo cache vecchie/in conflitto); fonti valide < 2, affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "USO",
+      "motivo": "ricerche eseguite non restituiscono prezzo datato 2026-12-28 con 2 fonti concordanti (solo cache vecchie/in conflitto); fonti valide < 2, affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "BTC",
+      "motivo": "fonti in conflitto e non datate: 56,274 (Coinbase), 64,441 (The Block, 16/11), 68,981 (CoinGecko), 77,105 (Investing), ~83,500 (Binance.US, 28/09); scarto >> 4%"
+    },
+    {
+      "asset": "ETH",
+      "motivo": "ricerche eseguite non restituiscono prezzo datato 2026-12-28 con 2 fonti concordanti (solo cache vecchie/in conflitto); fonti valide < 2, affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "SOL",
+      "motivo": "ricerche eseguite non restituiscono prezzo datato 2026-12-28 con 2 fonti concordanti (solo cache vecchie/in conflitto); fonti valide < 2, affidabilita BASSA, nessun segnale"
+    }
+  ],
+  "top_opportunita": [],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale",
+    "allocazione_suggerita": {}
+  }
+}
