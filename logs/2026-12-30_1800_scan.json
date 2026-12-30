@@ -1,0 +1,96 @@
+{
+  "timestamp": "2026-12-30T18:04:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.0,
+    "etf": 0.0,
+    "crypto": 0.0,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Nessun segnale generato. Il web_search restituisce solo snapshot cache non datati o obsoleti, con scarti >4% tra fonti (campione testato con 2 query: AAPL, BTC; restanti asset esclusi per lo stesso limite). Le query di notizie aggregate non sono state eseguite perche' nessun asset ha affidabilita ALTA/MEDIA. Nessun prezzo inventato.",
+  "signals": [],
+  "excluded_assets": [
+    {
+      "asset": "AAPL",
+      "motivo": "nessun prezzo datato al 30/12: 328.86 (Investing, 17/12) vs 317.02 open Google Finance (non datato) vs 326.28 (CoinGecko, non datato) vs 343.83 (FinancialContent, non datato); fonti discordanti, affidabilita BASSA"
+    },
+    {
+      "asset": "BTC",
+      "motivo": "nessun prezzo datato a oggi: 56273.94 (Coinbase, dic 2026 non datato giorno), 77105 (Investing, non datato), 68981 (CoinGecko, non datato), 64440 (The Block, 16/11); scarto >> 4%"
+    },
+    {
+      "asset": "TSLA",
+      "motivo": "non verificabile: web_search non restituisce prezzi correnti datati 2026-12-30 con 2 fonti concordanti (stesso limite osservato sul campione AAPL e BTC, identico ai run precedenti); affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "NVDA",
+      "motivo": "non verificabile: web_search non restituisce prezzi correnti datati 2026-12-30 con 2 fonti concordanti (stesso limite osservato sul campione AAPL e BTC, identico ai run precedenti); affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "MSFT",
+      "motivo": "non verificabile: web_search non restituisce prezzi correnti datati 2026-12-30 con 2 fonti concordanti (stesso limite osservato sul campione AAPL e BTC, identico ai run precedenti); affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "AMZN",
+      "motivo": "non verificabile: web_search non restituisce prezzi correnti datati 2026-12-30 con 2 fonti concordanti (stesso limite osservato sul campione AAPL e BTC, identico ai run precedenti); affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "GOOGL",
+      "motivo": "non verificabile: web_search non restituisce prezzi correnti datati 2026-12-30 con 2 fonti concordanti (stesso limite osservato sul campione AAPL e BTC, identico ai run precedenti); affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "META",
+      "motivo": "non verificabile: web_search non restituisce prezzi correnti datati 2026-12-30 con 2 fonti concordanti (stesso limite osservato sul campione AAPL e BTC, identico ai run precedenti); affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "NFLX",
+      "motivo": "non verificabile: web_search non restituisce prezzi correnti datati 2026-12-30 con 2 fonti concordanti (stesso limite osservato sul campione AAPL e BTC, identico ai run precedenti); affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "AMD",
+      "motivo": "non verificabile: web_search non restituisce prezzi correnti datati 2026-12-30 con 2 fonti concordanti (stesso limite osservato sul campione AAPL e BTC, identico ai run precedenti); affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "ASML",
+      "motivo": "non verificabile: web_search non restituisce prezzi correnti datati 2026-12-30 con 2 fonti concordanti (stesso limite osservato sul campione AAPL e BTC, identico ai run precedenti); affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "SAP",
+      "motivo": "non verificabile: web_search non restituisce prezzi correnti datati 2026-12-30 con 2 fonti concordanti (stesso limite osservato sul campione AAPL e BTC, identico ai run precedenti); affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "RACE",
+      "motivo": "non verificabile: web_search non restituisce prezzi correnti datati 2026-12-30 con 2 fonti concordanti (stesso limite osservato sul campione AAPL e BTC, identico ai run precedenti); affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "STLAM",
+      "motivo": "non verificabile: web_search non restituisce prezzi correnti datati 2026-12-30 con 2 fonti concordanti (stesso limite osservato sul campione AAPL e BTC, identico ai run precedenti); affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "GLD",
+      "motivo": "non verificabile: web_search non restituisce prezzi correnti datati 2026-12-30 con 2 fonti concordanti (stesso limite osservato sul campione AAPL e BTC, identico ai run precedenti); affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "SLV",
+      "motivo": "non verificabile: web_search non restituisce prezzi correnti datati 2026-12-30 con 2 fonti concordanti (stesso limite osservato sul campione AAPL e BTC, identico ai run precedenti); affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "USO",
+      "motivo": "non verificabile: web_search non restituisce prezzi correnti datati 2026-12-30 con 2 fonti concordanti (stesso limite osservato sul campione AAPL e BTC, identico ai run precedenti); affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "ETH",
+      "motivo": "non verificabile: web_search non restituisce prezzi correnti datati 2026-12-30 con 2 fonti concordanti (stesso limite osservato sul campione AAPL e BTC, identico ai run precedenti); affidabilita BASSA, nessun segnale"
+    },
+    {
+      "asset": "SOL",
+      "motivo": "non verificabile: web_search non restituisce prezzi correnti datati 2026-12-30 con 2 fonti concordanti (stesso limite osservato sul campione AAPL e BTC, identico ai run precedenti); affidabilita BASSA, nessun segnale"
+    }
+  ],
+  "top_opportunita": [],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale",
+    "allocazione_suggerita": {}
+  }
+}
