@@ -1,0 +1,96 @@
+{
+  "timestamp": "2026-12-31T18:03:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.0,
+    "etf": 0.0,
+    "crypto": 0.0,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Nessun segnale generato: prezzi non verificabili con 2 fonti concordanti e datate. Test su AAPL e BTC ha mostrato dati stale/discordanti. Per la regola 'mai inventare prezzi' tutti gli asset sono esclusi.",
+  "signals": [],
+  "excluded_assets": [
+    {
+      "asset": "AAPL",
+      "motivo": "fonti non datate/discordanti (326-349, stale al 17/12 o senza data); nessuna quotazione del 31/12 verificabile"
+    },
+    {
+      "asset": "TSLA",
+      "motivo": "non verificato: la ricerca web non restituisce quotazioni datate odierne con 2 fonti concordanti (fonti stale/undated); 2 query eseguite solo su AAPL e BTC, stesso problema atteso per gli altri"
+    },
+    {
+      "asset": "NVDA",
+      "motivo": "non verificato: la ricerca web non restituisce quotazioni datate odierne con 2 fonti concordanti (fonti stale/undated); 2 query eseguite solo su AAPL e BTC, stesso problema atteso per gli altri"
+    },
+    {
+      "asset": "MSFT",
+      "motivo": "non verificato: la ricerca web non restituisce quotazioni datate odierne con 2 fonti concordanti (fonti stale/undated); 2 query eseguite solo su AAPL e BTC, stesso problema atteso per gli altri"
+    },
+    {
+      "asset": "AMZN",
+      "motivo": "non verificato: la ricerca web non restituisce quotazioni datate odierne con 2 fonti concordanti (fonti stale/undated); 2 query eseguite solo su AAPL e BTC, stesso problema atteso per gli altri"
+    },
+    {
+      "asset": "GOOGL",
+      "motivo": "non verificato: la ricerca web non restituisce quotazioni datate odierne con 2 fonti concordanti (fonti stale/undated); 2 query eseguite solo su AAPL e BTC, stesso problema atteso per gli altri"
+    },
+    {
+      "asset": "META",
+      "motivo": "non verificato: la ricerca web non restituisce quotazioni datate odierne con 2 fonti concordanti (fonti stale/undated); 2 query eseguite solo su AAPL e BTC, stesso problema atteso per gli altri"
+    },
+    {
+      "asset": "NFLX",
+      "motivo": "non verificato: la ricerca web non restituisce quotazioni datate odierne con 2 fonti concordanti (fonti stale/undated); 2 query eseguite solo su AAPL e BTC, stesso problema atteso per gli altri"
+    },
+    {
+      "asset": "AMD",
+      "motivo": "non verificato: la ricerca web non restituisce quotazioni datate odierne con 2 fonti concordanti (fonti stale/undated); 2 query eseguite solo su AAPL e BTC, stesso problema atteso per gli altri"
+    },
+    {
+      "asset": "ASML",
+      "motivo": "non verificato: la ricerca web non restituisce quotazioni datate odierne con 2 fonti concordanti (fonti stale/undated); 2 query eseguite solo su AAPL e BTC, stesso problema atteso per gli altri"
+    },
+    {
+      "asset": "SAP",
+      "motivo": "non verificato: la ricerca web non restituisce quotazioni datate odierne con 2 fonti concordanti (fonti stale/undated); 2 query eseguite solo su AAPL e BTC, stesso problema atteso per gli altri"
+    },
+    {
+      "asset": "RACE",
+      "motivo": "non verificato: la ricerca web non restituisce quotazioni datate odierne con 2 fonti concordanti (fonti stale/undated); 2 query eseguite solo su AAPL e BTC, stesso problema atteso per gli altri"
+    },
+    {
+      "asset": "STLAM",
+      "motivo": "non verificato: la ricerca web non restituisce quotazioni datate odierne con 2 fonti concordanti (fonti stale/undated); 2 query eseguite solo su AAPL e BTC, stesso problema atteso per gli altri"
+    },
+    {
+      "asset": "GLD",
+      "motivo": "non verificato: la ricerca web non restituisce quotazioni datate odierne con 2 fonti concordanti (fonti stale/undated); 2 query eseguite solo su AAPL e BTC, stesso problema atteso per gli altri"
+    },
+    {
+      "asset": "SLV",
+      "motivo": "non verificato: la ricerca web non restituisce quotazioni datate odierne con 2 fonti concordanti (fonti stale/undated); 2 query eseguite solo su AAPL e BTC, stesso problema atteso per gli altri"
+    },
+    {
+      "asset": "USO",
+      "motivo": "non verificato: la ricerca web non restituisce quotazioni datate odierne con 2 fonti concordanti (fonti stale/undated); 2 query eseguite solo su AAPL e BTC, stesso problema atteso per gli altri"
+    },
+    {
+      "asset": "BTC",
+      "motivo": "fonti discordanti 56.274-83.542 (spread >40%), nessuna datata oggi"
+    },
+    {
+      "asset": "ETH",
+      "motivo": "non verificato: la ricerca web non restituisce quotazioni datate odierne con 2 fonti concordanti (fonti stale/undated); 2 query eseguite solo su AAPL e BTC, stesso problema atteso per gli altri"
+    },
+    {
+      "asset": "SOL",
+      "motivo": "non verificato: la ricerca web non restituisce quotazioni datate odierne con 2 fonti concordanti (fonti stale/undated); 2 query eseguite solo su AAPL e BTC, stesso problema atteso per gli altri"
+    }
+  ],
+  "top_opportunita": [],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale",
+    "allocazione_suggerita": {}
+  }
+}
