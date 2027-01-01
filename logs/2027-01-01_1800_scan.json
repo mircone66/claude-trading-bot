@@ -1,0 +1,96 @@
+{
+  "timestamp": "2027-01-01T18:03:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.0,
+    "etf": 0.0,
+    "crypto": 0.0,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Mercati USA chiusi (Capodanno 2027). Le web_search non hanno restituito quotazioni datate e concordanti per alcun asset testato (AAPL, TSLA, GLD, BTC con 2 query ciascuno; spread e date incompatibili). Per disciplina sui dati nessun segnale generato. Contesto notizie (non datato): Magnificent Seven ~-10% dal picco di ottobre; metalli/petrolio volatili per tensioni Iran.",
+  "signals": [],
+  "excluded_assets": [
+    {
+      "asset": "AAPL",
+      "motivo": "fonti in conflitto non datate (315.32-345.90; ultimo dato datato 328.86 del 17/12/2026); mercato USA chiuso 01/01"
+    },
+    {
+      "asset": "TSLA",
+      "motivo": "quotazioni non datate/obsolete (361-433), nessuna fonte con data corrente"
+    },
+    {
+      "asset": "NVDA",
+      "motivo": "non verificato: stesso limite delle ricerche web (quotazioni non datate/obsolete, mercato USA chiuso per festivo 01/01/2027); nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "MSFT",
+      "motivo": "non verificato: stesso limite delle ricerche web (quotazioni non datate/obsolete, mercato USA chiuso per festivo 01/01/2027); nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "AMZN",
+      "motivo": "non verificato: stesso limite delle ricerche web (quotazioni non datate/obsolete, mercato USA chiuso per festivo 01/01/2027); nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "GOOGL",
+      "motivo": "non verificato: stesso limite delle ricerche web (quotazioni non datate/obsolete, mercato USA chiuso per festivo 01/01/2027); nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "META",
+      "motivo": "non verificato: stesso limite delle ricerche web (quotazioni non datate/obsolete, mercato USA chiuso per festivo 01/01/2027); nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "NFLX",
+      "motivo": "non verificato: stesso limite delle ricerche web (quotazioni non datate/obsolete, mercato USA chiuso per festivo 01/01/2027); nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "AMD",
+      "motivo": "non verificato: stesso limite delle ricerche web (quotazioni non datate/obsolete, mercato USA chiuso per festivo 01/01/2027); nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "ASML",
+      "motivo": "non verificato: stesso limite delle ricerche web (quotazioni non datate/obsolete, mercato USA chiuso per festivo 01/01/2027); nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "SAP",
+      "motivo": "non verificato: stesso limite delle ricerche web (quotazioni non datate/obsolete, mercato USA chiuso per festivo 01/01/2027); nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "RACE",
+      "motivo": "non verificato: stesso limite delle ricerche web (quotazioni non datate/obsolete, mercato USA chiuso per festivo 01/01/2027); nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "STLAM",
+      "motivo": "non verificato: stesso limite delle ricerche web (quotazioni non datate/obsolete, mercato USA chiuso per festivo 01/01/2027); nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "GLD",
+      "motivo": "quotazioni in conflitto 335-423, ultimo dato datato 343.02 del 03/12/2026"
+    },
+    {
+      "asset": "SLV",
+      "motivo": "non verificato: stesso limite delle ricerche web (quotazioni non datate/obsolete, mercato USA chiuso per festivo 01/01/2027); nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "USO",
+      "motivo": "non verificato: stesso limite delle ricerche web (quotazioni non datate/obsolete, mercato USA chiuso per festivo 01/01/2027); nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "BTC",
+      "motivo": "fonti in conflitto 56,274-87,000, nessuna datata oggi; spread >> 4%"
+    },
+    {
+      "asset": "ETH",
+      "motivo": "non verificato: stesso limite delle ricerche web (quotazioni non datate/obsolete, mercato USA chiuso per festivo 01/01/2027); nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "SOL",
+      "motivo": "non verificato: stesso limite delle ricerche web (quotazioni non datate/obsolete, mercato USA chiuso per festivo 01/01/2027); nessuna doppia fonte concordante"
+    }
+  ],
+  "top_opportunita": [],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale",
+    "allocazione_suggerita": {}
+  }
+}
