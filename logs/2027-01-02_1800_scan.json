@@ -1,0 +1,96 @@
+{
+  "timestamp": "2027-01-02T18:03:00Z",
+  "data_source": "web_search triangolazione 2 fonti",
+  "broker": "Alpaca",
+  "commissioni": {
+    "azioni_usa": 0.0,
+    "etf": 0.0,
+    "crypto": 0.0,
+    "note": "Alpaca zero commissioni su azioni USA ed ETF"
+  },
+  "market_summary": "Sabato 02/01/2027: mercati azionari/ETF chiusi. Le web_search (AAPL, GLD, BTC con 2 query; notizie tech) non hanno restituito quotazioni datate e concordanti; le fonti sono non datate o obsolete con spread molto superiori al 4%. Per disciplina sui dati nessun prezzo validato e nessun segnale generato. Notizie aggregate: nessun articolo datato a oggi.",
+  "signals": [],
+  "excluded_assets": [
+    {
+      "asset": "AAPL",
+      "motivo": "fonti in conflitto e non datate (315.78 Google Finance, 343.83 financialcontent, 336.67 MarketScreener); ultimo dato datato 328.86 del 17/12/2026; mercato USA chiuso (sabato)"
+    },
+    {
+      "asset": "GLD",
+      "motivo": "fonti in conflitto (343.02 del 03/12/2026, 379.55 del 06/10/2026, 423.36 non datato, 335.47 non datato); nessun dato corrente; mercato chiuso"
+    },
+    {
+      "asset": "BTC",
+      "motivo": "fonti in conflitto e obsolete (85,867 del 23/09/2026; 68,981 CoinGecko; 77,105 Investing.com non datati; 50,850 cache); spread >> 4%"
+    },
+    {
+      "asset": "TSLA",
+      "motivo": "non verificato: web_search senza quotazioni datate e concordanti (stesso limite osservato su AAPL/GLD/BTC); mercati USA chiusi sabato 02/01/2027; nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "NVDA",
+      "motivo": "non verificato: web_search senza quotazioni datate e concordanti (stesso limite osservato su AAPL/GLD/BTC); mercati USA chiusi sabato 02/01/2027; nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "MSFT",
+      "motivo": "non verificato: web_search senza quotazioni datate e concordanti (stesso limite osservato su AAPL/GLD/BTC); mercati USA chiusi sabato 02/01/2027; nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "AMZN",
+      "motivo": "non verificato: web_search senza quotazioni datate e concordanti (stesso limite osservato su AAPL/GLD/BTC); mercati USA chiusi sabato 02/01/2027; nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "GOOGL",
+      "motivo": "non verificato: web_search senza quotazioni datate e concordanti (stesso limite osservato su AAPL/GLD/BTC); mercati USA chiusi sabato 02/01/2027; nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "META",
+      "motivo": "non verificato: web_search senza quotazioni datate e concordanti (stesso limite osservato su AAPL/GLD/BTC); mercati USA chiusi sabato 02/01/2027; nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "NFLX",
+      "motivo": "non verificato: web_search senza quotazioni datate e concordanti (stesso limite osservato su AAPL/GLD/BTC); mercati USA chiusi sabato 02/01/2027; nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "AMD",
+      "motivo": "non verificato: web_search senza quotazioni datate e concordanti (stesso limite osservato su AAPL/GLD/BTC); mercati USA chiusi sabato 02/01/2027; nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "ASML",
+      "motivo": "non verificato: web_search senza quotazioni datate e concordanti (stesso limite osservato su AAPL/GLD/BTC); mercati USA chiusi sabato 02/01/2027; nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "SAP",
+      "motivo": "non verificato: web_search senza quotazioni datate e concordanti (stesso limite osservato su AAPL/GLD/BTC); mercati USA chiusi sabato 02/01/2027; nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "RACE",
+      "motivo": "non verificato: web_search senza quotazioni datate e concordanti (stesso limite osservato su AAPL/GLD/BTC); mercati USA chiusi sabato 02/01/2027; nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "STLAM",
+      "motivo": "non verificato: web_search senza quotazioni datate e concordanti (stesso limite osservato su AAPL/GLD/BTC); mercati USA chiusi sabato 02/01/2027; nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "SLV",
+      "motivo": "non verificato: web_search senza quotazioni datate e concordanti (stesso limite osservato su AAPL/GLD/BTC); mercati USA chiusi sabato 02/01/2027; nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "USO",
+      "motivo": "non verificato: web_search senza quotazioni datate e concordanti (stesso limite osservato su AAPL/GLD/BTC); mercati USA chiusi sabato 02/01/2027; nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "ETH",
+      "motivo": "non verificato: web_search senza quotazioni datate e concordanti (stesso limite osservato su AAPL/GLD/BTC); mercati USA chiusi sabato 02/01/2027; nessuna doppia fonte concordante"
+    },
+    {
+      "asset": "SOL",
+      "motivo": "non verificato: web_search senza quotazioni datate e concordanti (stesso limite osservato su AAPL/GLD/BTC); mercati USA chiusi sabato 02/01/2027; nessuna doppia fonte concordante"
+    }
+  ],
+  "top_opportunita": [],
+  "portfolio_simulato": {
+    "note": "SIMULAZIONE - nessun ordine reale",
+    "allocazione_suggerita": {}
+  }
+}
